@@ -10,5 +10,6 @@
         </summary>
         <ul>
             <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint_0%5D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4-%EC%A0%9C%EC%95%88-(%EC%A0%95%ED%98%84%EC%A4%80)"> [Sprint_0] 프로젝트 아이디어 제안 (정현준)</a></li>
+            <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint_0%5D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4-%EC%A0%9C%EC%95%88-(%EC%98%A4%ED%95%98%EC%A4%80)"> [Sprint_0] 프로젝트 아이디어 제안 (오하준)</a></li>
         </ul>
     </details>
