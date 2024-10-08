@@ -17,3 +17,6 @@
             <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint_0%5D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4-%EC%A0%9C%EC%95%88-(%EB%B0%95%EC%84%B8%ED%98%84)"> [sprint_0] 프로젝트 아이디어 제안 (박세현)</a></li>
         </ul>
     </details>
+    <ul>
+        <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%EC%9E%90%EA%B8%B0-%EC%86%8C%EA%B0%9C-%EC%88%98%ED%95%A9"> 자기 소개 수합</a></li>
+    </ul>
