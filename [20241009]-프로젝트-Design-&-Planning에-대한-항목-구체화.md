@@ -103,6 +103,8 @@ FPS 게임을 즐기지만 인간형 혹은 기존의 무기가 아닌 새로운
 NPC의 이동의 경우, 아래 내용을 참고합니다. <br/>
 [유니티 강좌 03. 2D 플레이어 추적 AI 만들기](https://torotoblog.tistory.com/90) <br/>
 다만, 장애물이 있을 때 피해서 추적하는 기능은 따로 구현해야 할 것으로 예상합니다. <br/>
+장애물 회피 이동은 다음 내용을 참고합니다. <br/>
+[내비메시 장애물](https://docs.unity3d.com/kr/560/Manual/class-NavMeshObstacle.html)<br/>
 
 
 <br/>
