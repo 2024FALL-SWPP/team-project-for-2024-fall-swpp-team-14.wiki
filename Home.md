@@ -4,6 +4,7 @@
 * Project Proposal 
     * 2024.10.13. Submission
         * [Submission in Link (Google Docs)](https://docs.google.com/document/d/1tFmYl1vbeLqpmF6yWUfys0PddJgfsXizZv9thI0nI9I/edit?usp=sharing) : 10.12. Reviewed
+        * [Submission in File(PDF)](https://drive.google.com/file/d/1Ow3UyeeteJGR3K_4O4rWC-n0NdXen-X4/view?usp=drive_link)
     * 2024.10.20. Submission
         * [Submission in Link (Google Docs)](https://docs.google.com/document/d/1mvqNCWb9VtbZpJd_KXpj9ZQPFVYpGD_7EtUcM6Vohi0/edit?usp=sharing) : TBU
     * 2024.10.23. Presentation
