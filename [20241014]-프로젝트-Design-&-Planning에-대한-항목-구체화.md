@@ -76,6 +76,18 @@
 
 <br/>
 
+#### 논의 결론
+
+* 플레이어 개체: [드론](https://assetstore.unity.com/packages/3d/vehicles/air/military-cargo-aircraft-250943) : 군사적 목적의 드론으로 전투와 어울릴 것 같음<br/>
+* 맵 1(튜토리얼용): [Unity Factory](https://assetstore.unity.com/packages/3d/environments/industrial/unity-factory-276400): 매우 높은 퀄리티의 공장 맵. 튜토리얼 맵에 활용도 높을 것으로 예상하나, 메쉬가 너무 고품질이라 렉 우려 있어 확인 필요.
+* 맵 2(스테이지 구성용): [Sci-Fi Construction Kit (Modular) | 3D Sci-Fi](https://assetstore.unity.com/packages/3d/environments/sci-fi/sci-fi-construction-kit-modular-159280)
+    * 맵에 추가되는 추가 구성 요소는 해당 맵의 톤앤매너에 맞춰서 맵 제작 롤이 꾸미는 것으로 결정
+    * 예시: [Modular Industrial Catwalk Kit [Free]](https://assetstore.unity.com/packages/3d/props/industrial/modular-industrial-catwalk-kit-free-287064)
+    * 맵 제작자가 벽, 바닥 요소 등 모듈도 그에 맞춰 제작
+    * 스테이지 확장 시 해당 맵의 여러 구역을 부분적으로 이용하는 형태로 진행
+    * 배경은 기존 논의되던 에셋 활용: [RPG/FPS Game Assets for PC/Mobile (Industrial Set v3.0)](https://assetstore.unity.com/packages/3d/environments/industrial/rpg-fps-game-assets-for-pc-mobile-industrial-set-v3-0-101429)
+* 레이저 장애물의 경우 맵 제작자 재량에 맡긴다.
+
 ---------
 
 <br/>
