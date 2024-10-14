@@ -2,8 +2,23 @@
 ## 회의 전 준비 사항 확인
 ### 맵 1, 2 해당 에셋 후보군 찾아 업로드
 #### 박세현 님
-* [링크타이틀](링크) : 간략한 설명 및 선정 이유 <br/>
-* [링크타이틀](링크) : 간략한 설명 및 선정 이유 <br/>
+* 드론
+> * [드론](https://free3d.com/3d-model/drone-e58-777923.html) : 테스트용 드론입니다.
+
+* 맵
+> * [창고](https://free3d.com/3d-model/warehouse-116548.html) : 지형지물로 쓸 수 있는 창고입니다. <br/>
+> * [컨테이너](https://free3d.com/3d-model/container-169022.html) : 지형지물로 쓸 수 있는 컨테이너입니다. <br/>
+> * [벽](https://free3d.com/3d-model/brick-wall-51172.html) : 맵에 장식으로 쓸 수 있는 무채색의 벽입니다. <br/>
+> * [창문](https://free3d.com/3d-model/window-29094.html) : 건물에 부착할 창문입니다. <br/>
+
+* NPC
+> * [적대적 로봇](https://free3d.com/3d-model/mech-robot-f-432-354558.html) : 사격이 가능한 적대적 로봇입니다. <br/>
+
+* 상호작용
+> * [노트북](https://free3d.com/3d-model/notebook-low-poly-version-57341.html) : 해킹 등의 미션을 수행할 때 배치 가능할 것 같습니다. <br/>
+> * [터렛](https://free3d.com/3d-model/laser-gun-tower-937110.html) : 레이저 터렛입니다. <br/>
+> * [경보기](https://free3d.com/3d-model/simple-burglar-alarm-24223.html) : 레이저 터렛입니다. <br/>
+
 <br/>
 
 #### 오하준 님
