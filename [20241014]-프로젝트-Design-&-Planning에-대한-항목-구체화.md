@@ -17,8 +17,21 @@
 <br/>
 
 #### 편예빈 님
-* [링크타이틀](링크) : 간략한 설명 및 선정 이유 <br/>
-* [링크타이틀](링크) : 간략한 설명 및 선정 이유 <br/>
+* 적군
+> * [Robot](https://free3d.com/3d-model/free-robot-3d-model-753988.html) : 되도록이면 사람을 죽이는 그래픽이 들어가지 않는 게 좋을 것 같아서 누가봐도 적 같아보이는 로봇을 골라봤습니다. <br/>
+> * [Cam-coptor](https://free3d.com/3d-model/camcopter-81324.html) : 위와 같은 이유로 또 다른 적군의 종류로 골라봤습니다. <br/>
+
+* 배경/환경 : 처음 이 게임의 배경을 설명하실 때 현대/미래 느낌의 배경으로 설명하셔서 저는 SF 느낌의 위주로 배경을 찾아보았습니다.
+> * [Space-Station](https://free3d.com/3d-model/space-station-scene-520279.html)
+> * [SF Downtown City](https://free3d.com/3d-model/sci-fi-downtown-city-53758.html)
+> * [SF Scenery Building](https://free3d.com/3d-model/sci-fi-scenery-building-49329.html)
+> * [Bar](https://free3d.com/3d-model/vega-strike-starship-bar-economy-class-88446.html)
+> * [Geothermal Steam Factory](https://free3d.com/3d-model/geothermal-steam-factory-blender-28-eevee-882230.html) : 얘는 조금 너무 SF 같아보일 수도 있지만, 특이해서 가져와봤습니다.
+
+* Other : 게임의 어려가지 미션을 만들 때 활용할 수 있을 것 같은 에셋들을 가져와봤습니다.
+> * [Generator](https://free3d.com/3d-model/sci-fi-emergency-backup-generator-480843.html) : e.g. 미션 중 전기가 끊겼을 때 플레이어가 이 발전기를 찾아서 가동시킬 수 있게 하는 용도.
+> * [Door](https://free3d.com/3d-model/sci-fi-door-and-key-card-286675.html) : 건물 인테리어로 사용.
+> * [Stairs](https://free3d.com/3d-model/modular-sci-fi-stairs-basic-version-757892.html) : 건물 일테리어로 사용.
 
 <br/>
 
