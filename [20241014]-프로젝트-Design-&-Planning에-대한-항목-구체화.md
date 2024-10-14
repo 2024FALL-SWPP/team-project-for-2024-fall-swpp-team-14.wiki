@@ -83,6 +83,12 @@
 ## 개발 일정
 > 개발 일정 표(TBD) 상에서 작업해 최종 결과를 아래에 이미지 캡처로 업로드
 
+#### Template Created in 10.14.
+[Google Sheet Project Schedule 바로가기](https://docs.google.com/spreadsheets/d/1gqXlHN1e2AbBgPFLfBjoNnpK1d-hxinXr4fRwoZFYCg/edit?usp=sharing)
+
+#### 논의 결과 반영한 스케줄
+(이미지 삽입 예정)
+
 <br/>
 
 ---------
