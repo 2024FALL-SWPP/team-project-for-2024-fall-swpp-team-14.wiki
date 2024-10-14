@@ -22,8 +22,16 @@
 <br/>
 
 #### 오하준 님
-* [링크타이틀](링크) : 간략한 설명 및 선정 이유 <br/>
-* [링크타이틀](링크) : 간략한 설명 및 선정 이유 <br/>
+* 드론
+> * [드론](https://assetstore.unity.com/packages/3d/vehicles/air/military-cargo-aircraft-250943) : 군사적 목적의 드론으로 전투와 어울릴 것 같음<br/>
+
+* 맵
+> * [창고](https://assetstore.unity.com/packages/3d/environments/industrial/unity-warehouse-276394) : 맵이 크고 건물 높이가 높아 한 스테이지 안에서 여러 미션을 할 수 있을 것 같음 <br/>
+> * [공장](https://assetstore.unity.com/packages/3d/environments/industrial/unity-factory-276400) : 맵이 크고 건물 높이가 높아 한 스테이지 안에서 여러 미션을 할 수 있을 것 같음 <br/>
+
+* 적
+> * [터렛](https://assetstore.unity.com/packages/3d/props/weapons/sci-fi-turrets-cannon-69615) : 비슷한 컨셉으로 여러가지가 있어 활용하기 좋을 것 같음 <br/>
+
 <br/>
 
 #### 이민재 님
