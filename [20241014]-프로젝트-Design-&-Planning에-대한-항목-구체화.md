@@ -37,7 +37,7 @@
 > * [무료 팩 전문 무인 비행기 팩 + 무인 항공기 컨트롤러 (VR, PC, 모바일, 게임 패드)](https://assetstore.unity.com/packages/tools/physics/free-pack-117641) : 드론 동작까지 구현 완료된 에셋. 초기 개발에 도움줄 수 있음. 디자인 다소 아쉽.
 
 * 배경/환경
-> * [RPG/FPS Game Assets for PC/Mobile (Industrial Set v3.0)][(https://assetstore.unity.com/packages/3d/environments/industrial/rpg-fps-game-assets-for-pc-mobile-industrial-set-v2-0-86679](https://assetstore.unity.com/packages/3d/environments/industrial/rpg-fps-game-assets-for-pc-mobile-industrial-set-v3-0-101429)): 가장 보편적인 FPS 배경이 높은 퀄리티로 내부까지 구현. 이중 다층 건물을 활용하면 좋을 것으로 예상. (가장 추천)
+> * [RPG/FPS Game Assets for PC/Mobile (Industrial Set v3.0)](https://assetstore.unity.com/packages/3d/environments/industrial/rpg-fps-game-assets-for-pc-mobile-industrial-set-v3-0-101429): 가장 보편적인 FPS 배경이 높은 퀄리티로 내부까지 구현. 이중 다층 건물을 활용하면 좋을 것으로 예상. (가장 추천)
 > * [RPG/FPS Game Assets for PC/Mobile (Industrial Set v2.0)](https://assetstore.unity.com/packages/3d/environments/industrial/rpg-fps-game-assets-for-pc-mobile-industrial-set-v2-0-86679): 앞선 에셋의 전작. 안정성 확보.
 > * [Modular Industrial Catwalk Kit [Free]](https://assetstore.unity.com/packages/3d/props/industrial/modular-industrial-catwalk-kit-free-287064): 혹여 적합한 다층 건물 에셋 없을 경우, 단층 건물 에셋 확대 후 해당 에셋으로 다층화 가능할 것으로 보임. 추구하는 분위기가 유사해 넣음.
 > * [Industrial building/Garage](https://assetstore.unity.com/packages/3d/environments/industrial/free-industrial-building-garage-123146): 생각하는 분위기와 비슷한 보편적 게임 배경. 단 건축물의 디테일이 아쉬움.
