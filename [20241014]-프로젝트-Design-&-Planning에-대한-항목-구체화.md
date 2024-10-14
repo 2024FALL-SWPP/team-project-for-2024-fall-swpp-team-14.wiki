@@ -31,7 +31,7 @@
 * Other : 게임의 어려가지 미션을 만들 때 활용할 수 있을 것 같은 에셋들을 가져와봤습니다.
 > * [Generator](https://free3d.com/3d-model/sci-fi-emergency-backup-generator-480843.html) : e.g. 미션 중 전기가 끊겼을 때 플레이어가 이 발전기를 찾아서 가동시킬 수 있게 하는 용도.
 > * [Door](https://free3d.com/3d-model/sci-fi-door-and-key-card-286675.html) : 건물 인테리어로 사용.
-> * [Stairs](https://free3d.com/3d-model/modular-sci-fi-stairs-basic-version-757892.html) : 건물 일테리어로 사용.
+> * [Stairs](https://free3d.com/3d-model/modular-sci-fi-stairs-basic-version-757892.html) : 건물 인테리어로 사용.
 
 <br/>
 
