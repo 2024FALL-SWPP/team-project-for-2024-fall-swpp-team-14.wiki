@@ -22,4 +22,6 @@
     </details>
     <ul>
         <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%EC%9E%90%EA%B8%B0-%EC%86%8C%EA%B0%9C-%EC%88%98%ED%95%A9"> 자기 소개 수합</a></li>
+        <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/Sprint0-%EC%A0%9C%EC%B6%9C-%EC%82%AC%ED%95%AD-%EC%88%98%ED%95%A9-(%EB%B3%B4%EA%B3%A0%EC%84%9C-%EB%82%B4%EC%9A%A9-&-%EC%B6%94%EA%B0%80-%EC%97%90%EC%85%8B)"> Sprint0 제출 사항 수합 (보고서 내용 & 추가 에셋)
+</a></li>
     </ul>
