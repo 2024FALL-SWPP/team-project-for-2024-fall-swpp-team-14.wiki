@@ -5,6 +5,7 @@
         <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5B20241007%5D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%85%8C%EB%A7%88-%EB%B0%8F-%ED%8C%80%EB%AA%85-%EA%B2%B0%EC%A0%95-%ED%9A%8C%EC%9D%98"> [20241007] 프로젝트 테마 및 팀명 결정 회의</a></li>
         <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5B20241009%5D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-Requirement-&-Specification%EC%97%90-%EB%8C%80%ED%95%9C-%ED%95%AD%EB%AA%A9-%EA%B5%AC%EC%B2%B4%ED%99%94"> [20241009] 프로젝트 Requirement & Specification에 대한 항목 구체화</a></li>
         <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5B20241014%5D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-Design-&-Planning%EC%97%90-%EB%8C%80%ED%95%9C-%ED%95%AD%EB%AA%A9-%EA%B5%AC%EC%B2%B4%ED%99%94"> [20241014] 프로젝트 Design & Planning에 대한 항목 구체화</a></li>
+        <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5B20241016%5D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-Product-Backlog-&-Schedule-Draft"> [20241016] 프로젝트 Product Backlog & Schedule Draft</a></li>
     </ul>
 <h1>Sprint 0</h1>
     <details>
