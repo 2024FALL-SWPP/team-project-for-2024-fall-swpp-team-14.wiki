@@ -35,7 +35,7 @@
 
 #### 이민재 님
 * 배경/환경
-> * [공상 과학 창고 건설 키트](https://assetstore.unity.com/packages/3d/environments/sci-fi/sci-fi-construction-kit-modular-159280) : 간략한 설명 및 선정 이유 <br/>
+> * [공상 과학 창고 건설 키트](https://assetstore.unity.com/packages/3d/environments/sci-fi/sci-fi-construction-kit-modular-159280) : 모듈식 구성이 가능하여 잠입용 맵을 만들어야 하는 우리의 목표에 부합한다. <br/>
 <br/>
 
 #### 정현준 님
