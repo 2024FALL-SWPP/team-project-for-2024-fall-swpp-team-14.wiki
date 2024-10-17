@@ -22,7 +22,7 @@
 P32|Tutorial Mission Planning| 1.5 |중간| 튜토리얼 미션 구성 행위를 명확히 정의합니다.
 P33|Tutorial Map Setting| 2 |중간| 튜토리얼 용 공장 배경 맵을 제작합니다. 레이저 장애물과 상호작용 가능 물체는 제외하고 제작합니다.
 P37|Reflect Laser Obstacle and Interactable Object in Tutorial Map | 1 |낮음| 다른 페어에서 완성한 레이저 장애물과 상호작용 가능 물체를 튜토리얼 맵에 옮겨와 적절히 배치합니다. 
-P38|Main Map Setting (2) Build Laser Obsatcle| 1 |높음| 레이저 장애물 오브젝트를 만듭니다. 
+P38|Main Map Setting (2) Build Laser Obstacle| 1 |높음| 레이저 장애물 오브젝트를 만듭니다. 
 P39|Main Map Mission Planning| 2.5 |중간| 메인 맵 미션 구성 행위를 명확히 정의합니다.
 P40|Main Map Setting (1) Construct Building| 3 |중간| 건축 모듈을 기반으로 미션 행위를 온전히 수행 가능한 건물을 제작합니다.
 P41|Main Map Setting (3) Build Interactable Object| 0.25 |높음| 상호작용 가능 물체를 불러오거나 만듭니다. 
