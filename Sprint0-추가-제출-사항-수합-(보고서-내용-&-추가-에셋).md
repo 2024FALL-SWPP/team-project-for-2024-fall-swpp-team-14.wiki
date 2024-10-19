@@ -5,7 +5,11 @@
 > (적어도 그 머신에서는 원활하게 동작하게 만들겠다는 가정). <br/>
 > 추후에 관련 내용을 수업할 기회가 생기면 그때 다시 업데이트 할 수 있을것 같네요.<br/>
 
-@ 정현준 님이 작성 부탁드립니다.
+PC 환경을 타겟하여 게임을 개발합니다. 구체적으로 데모는, 팀원 중 한명의 노트북인 갤럭시 북3 Pro Core™ i5 / 256 GB NVMe SSD 위에서 진행됩니다. 해당 노트북의 스펙은 대략적으로 다음과 같습니다. <br/>
+
+* 프로세서: Intel® Core™ i5-1340P Processor(1.9 GHz up to 4.6 GHz 12 MB L3 Cache) 
+* 메모리: 16 GB LPDDR5 Memory (On Board 16GB) 
+* 그래픽: Intel® Iris® Xe Graphics
 
 <br/>
 
