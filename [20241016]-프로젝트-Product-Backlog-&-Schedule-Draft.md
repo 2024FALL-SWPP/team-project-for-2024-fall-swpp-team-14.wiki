@@ -89,16 +89,15 @@ P83 | UI Implementation (7) Tutorial Mission UI | 3 |높음| 튜토리얼 맵 �
 
 |코드|백로그|소요 시간|우선순위|설명|
 |:--:|:-----|:-----:|:-----:|:---|
-P91 | UI Test (1) Screen UI | 2 |낮음| 게임 화면 (초기, 메뉴, 게임 오버, 스테이지/맵 클리어 등) UI에 대한 테스트를 진행합니다.
-P92 | UI Test (2) Ingame UI | 2 |높음| 인게임 화면 (체력 표기, 경보 단계 표기 등) UI에 대한 테스트를 진행합니다.
-P93 | Debug in UI | 3 |중간| UI 테스트에서 확인된 버그들을 고칩니다.
-P94 | Mission Test (1) Tutorial | 3 |중간| 튜토리얼 미션 수행 플레이 테스트를 진행합니다.
-P95 | Mission Test (2) Map2 Mission 1 | 3 |낮음| 맵2 미션 1 수행 플레이 테스트를 진행합니다.
-P96 | Mission Test (3) Map2 Mission 2 | 3 |중간| 맵2 미션 2 수행 플레이 테스트를 진행합니다.
-P97 | Debug in Mission (1) | 3 |중간| 튜토리얼 및 맵2 미션 전반부 수행 플레이 테스트에서 확인된 버그들을 고칩니다.
-P98 | Mission Test (4) Map2 Mission 3 | 3 |중간| 맵2 미션 3 수행 플레이 테스트를 진행합니다.
-P99 | Mission Test (5) Map2 Mission 4 | 3 |높음| 맵2 미션 4 수행 플레이 테스트를 진행합니다.
-P100 | Debug in Mission (2) | 3 |높음| 맵2 후반부 수행 플레이 테스트에서 확인된 버그들을 고칩니다.
+P92 | UI Test (1) Screen UI | 1 |낮음| 게임 화면 (초기, 메뉴, 게임 오버, 스테이지/맵 클리어 등) UI에 대한 테스트를 진행합니다.
+P93 | UI Test (2) Ingame UI | 1 |높음| 인게임 화면 (체력 표기, 경보 단계 표기 등) UI에 대한 테스트를 진행합니다.
+P94 | Debug in UI | 2 |중간| UI 테스트에서 확인된 버그들을 고칩니다.
+P95 | Mission Test (1) Tutorial | 1 |중간| 튜토리얼 미션 수행 플레이 테스트를 진행합니다.
+P96 | Mission Test (2) Map2 Mission 1 | 1 |낮음| 맵2 미션 1 수행 플레이 테스트를 진행합니다.
+P97 | Debug in Mission (1) | 2 |중간| 튜토리얼 및 맵2 미션 전반부 수행 플레이 테스트에서 확인된 버그들을 고칩니다.
+P98 | Mission Test (3) Map2 Mission 2 | 1 |중간| 맵2 미션 3 수행 플레이 테스트를 진행합니다.
+P99 | Mission Test (4) Map2 Mission 3 | 1 |높음| 맵2 미션 4 수행 플레이 테스트를 진행합니다.
+P100 | Debug in Mission (2) | 2 |높음| 맵2 후반부 수행 플레이 테스트에서 확인된 버그들을 고칩니다.
 
 
 <br/>
