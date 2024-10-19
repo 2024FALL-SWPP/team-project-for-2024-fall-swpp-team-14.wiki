@@ -11,4 +11,4 @@
         * Presentation Material : TBU
 * [Team Google Drive](https://drive.google.com/drive/folders/1NH4kvL2DRYtv7fztv3aEMyPTlVITXqp6?usp=sharing)
 * [Team Schedule](https://docs.google.com/spreadsheets/d/1gqXlHN1e2AbBgPFLfBjoNnpK1d-hxinXr4fRwoZFYCg/edit?usp=sharing)
-* [Team Coding Principle and Styling Guide](링크를 입력해주세요)
+* [Team Coding Principle and Styling Guide](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/Team-Coding-Principle-and-Styling-Guide)
