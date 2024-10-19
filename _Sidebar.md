@@ -1,4 +1,7 @@
 <h1><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki"> Home</a></h1>
+<ul>
+        <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/Asset-Update-Log"> Asset Update Log</a></li>
+    </ul>
 <h1>Meeting Notes</h1>
     <ul>
         <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5B20241002%5D-%EC%B4%88%EB%8F%84-%EB%AF%B8%ED%8C%85"> [20241002] 초도 미팅</a></li>
