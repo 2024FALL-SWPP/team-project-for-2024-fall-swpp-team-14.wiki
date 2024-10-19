@@ -131,7 +131,7 @@ P100 | Debug in Mission (2) | 2 |높음| 맵2 후반부 수행 플레이 테스�
 <br/>
 
 ## 스프린트 4
-![image](https://github.com/user-attachments/assets/e5f575d6-07ca-4308-900e-5b7e708f2768)
+![image](https://github.com/user-attachments/assets/b1180790-eae0-49be-b66d-0910c8f6cd28)
 
 <br/>
 
