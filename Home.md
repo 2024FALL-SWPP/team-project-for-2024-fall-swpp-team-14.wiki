@@ -7,10 +7,11 @@
         * Submission in File (PDF) : [소개원실 최초 프로젝트 제안서 (10.13.ver) - Google Docs.pdf](https://github.com/user-attachments/files/17348920/10.13.ver.-.Google.Docs.pdf)
     * 2024.10.20. Submission
         * [Submission in Link (Google Docs)](https://docs.google.com/document/d/1-m9StCBMdBu7zw3H2Nb1nrmvQjU3q9q1sd45Oolkh_I/edit?usp=sharing) : Waiting for Team Review
-        * Submission in File (PDF) : [소개원실 프로젝트 제안서 (10.20.ver) - Google Docs.pdf](https://github.com/user-attachments/files/17444908/10.20.ver.-.Google.Docs.pdf)
+        * Submission in File (PDF) : [소개원실 프로젝트 제안서 (10.20.ver) - Google Docs.pdf](https://github.com/user-attachments/files/17450329/10.20.ver.-.Google.Docs.pdf)
 
     * 2024.10.23. Presentation
-        * Presentation Material : TBU
+        * Presentation Material : [소개원실 중간발표자료 (14조).pdf](https://github.com/user-attachments/files/17450330/14.pdf)
+
 * [Team Google Drive](https://drive.google.com/drive/folders/1NH4kvL2DRYtv7fztv3aEMyPTlVITXqp6?usp=sharing)
 * [Team Schedule](https://docs.google.com/spreadsheets/d/1gqXlHN1e2AbBgPFLfBjoNnpK1d-hxinXr4fRwoZFYCg/edit?usp=sharing)
 * [Team Coding Principle and Styling Guide](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/Team-Coding-Principle-and-Styling-Guide)
