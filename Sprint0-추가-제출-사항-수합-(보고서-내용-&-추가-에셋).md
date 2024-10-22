@@ -31,8 +31,17 @@ PC 환경을 타겟하여 게임을 개발합니다. 구체적으로 데모는, 
 # 에셋 수합
 ## 사운드 에셋 수합
 
-* [링크타이틀](링크) : 간략한 설명 및 선정 이유 <br/>
-* [링크타이틀](링크) : 간략한 설명 및 선정 이유 <br/>
+* **배경음악**: 슈팅게임에서는 다른 소리에 집중해야하기 때문에 배경음악이 거의 없다고 들었습니다. 그래서 노래보다는 음향 효과 느낌이 드는 배경 음악을 골라봤습니다. <br/>
+> * [BG1_Hyperspace Drift.wav.zip](https://github.com/user-attachments/files/17474180/BG1_Hyperspace.Drift.wav.zip)
+> * [BG2_Warp Nebula Drones.wav.zip](https://github.com/user-attachments/files/17474184/BG2_Warp.Nebula.Drones.wav.zip)
+> * [BG3_Quantum Cascade.wav.zip](https://github.com/user-attachments/files/17474189/BG3_Quantum.Cascade.wav.zip)
+
+그 외의 사운드: [Sounds.zip](https://github.com/user-attachments/files/17474196/Sounds.zip) <br/>
+* **Menu 배경음악** (menu1.mp3, menu2_chillDrum.mp3) : 게임을 들어가기 전 맵을 고르고 설정을 하는 메뉴에서 틀을 음악입니다. 유저들을 흥분하게 할 만한 음악 하나와 조금 더 비트 위주인 음악 하나를 골라봤습니다. <br/>
+* **UI** (파일명: menu_UI.mp3) : 메뉴에서 창을 닫고 열 때, 또는 게임 안에서 창을 닫고 열 때 사용할 수 있는 심플한 효과음입니다.
+* **Laser** (laser1.mp3, laser2_blunt.mp3,) : 너무 아이들용 게임 같지는 않되, 잠입 액션 게임인 만큼 너무 요란하지도 않은 것 같은 레이져 효과음을 찾아보려고 했습니다. laser1 은 짧은 효과음이고 laser2 는 조금 더 길고 뭉툭한 효과음입니다.
+* **Explosion** (explosion1.mp3, explosion2.mp3) : 폭발물을 넣을지는 확실하진 않지만 가장 무난해보이는 효과음으로 찾아봤습니다. 하나는 작은 폭발음, 두번째는 조금 더 큰 폭발음입니다. 
+* **Reward** (reward1.wav, reward2.mp3, reward3.mp3) : 중간중간에 미션을 성공하거나 무엇을 획득하거나 등등 reward 가 생기는 상황이 발생했을 때 넣을 수 있을만한 효과음으로 찾아보았습니다. 슈팅게임에서 보통 이런 효과음이 사용되는지 잘 모르겠어서 일단은 찾아놓기만 해봤습니다.
 
 @ 편예빈 님이 작성 부탁드립니다.
 
