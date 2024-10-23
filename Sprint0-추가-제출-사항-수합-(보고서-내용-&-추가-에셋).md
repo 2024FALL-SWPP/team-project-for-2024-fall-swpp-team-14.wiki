@@ -50,7 +50,9 @@ PC 환경을 타겟하여 게임을 개발합니다. 구체적으로 데모는, 
 ## 파티클 에셋 수합
 
 * [Unity Particle Pack](https://assetstore.unity.com/packages/vfx/particles/particle-pack-127325) : Unity에서 만든, 화염, 폭발 등의 효과와 기타 SF적인 효과들도 표현할 수 있는 particle pack입니다. 피격/공격 시 필요한 폭발 효과가 포함된 particle pack이라 선정하였습니다. <br/>
-* [HP Particles](https://assetstore.unity.com/packages/tools/particles-effects/hp-particles-21856) : HP 값의 변화를 표시해 줄 수 있는 particle. 피격 시 혹은 회복 시 HP 변화를 이렇게 보여 주어도 좋을 것 같다는 생각에 선정하였습니다. <br/>
+* [War FX](https://assetstore.unity.com/packages/vfx/particles/war-fx-5669) : 총구 화염과 총탄 효과 및 전쟁/전투에서 보여지는 시각적 효과들을 표현할 수 있는 particle입니다. 플레이어 및 적 개체가 공격할 때 필요한 시각적 효과가 포함된 particle 이라 선정하였습니다. <br/>
+* [HP Particles](https://assetstore.unity.com/packages/tools/particles-effects/hp-particles-21856) : HP 값의 변화를 표시해 줄 수 있는 particle입니다. 피격 시 혹은 회복 시 HP 변화를 이렇게 보여 주어도 좋을 것 같다는 생각에 선정하였습니다. <br/>
+* [Hit Impact Effects](https://assetstore.unity.com/packages/vfx/particles/hit-impact-effects-free-218385) : 피격 시의 다양한 효과를 나타낼 수 있는 particle입니다. 피격의 종류별 혹은 피격의 대상별로 다른 다양한 효과를 줄 수 있어 선정하였습니다. <br/>
 
 @ 이민재 님이 작성 부탁드립니다.
 
