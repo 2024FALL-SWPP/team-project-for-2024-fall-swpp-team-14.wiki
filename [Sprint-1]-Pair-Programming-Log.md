@@ -9,6 +9,7 @@
 ### Log Table
 |페어 구성원|백로그 번호|시작일|종료일|소요 시간|Final Commit ID|PP Photo Link|태스크 내용|
 |:---------|:--------:|:------:|:-------:|:------:|:-------------:|:-----------:|:--------|
-박세현, 이민재|P38|10/24/2024|10/24/2024|1.25|-|<img src="https://github.com/user-attachments/assets/ce8dcb89-010e-4ece-8a5e-3522e5c800c5" width="320"><img src="https://github.com/user-attachments/assets/00569661-d3ae-49a6-88a3-c07ad6cbd64b" width="320">|레이저 장애물 에셋 생성
-박세현, 이민재|P39|10/24/2024|10/24/2024|2.25|-|<img src="https://github.com/user-attachments/assets/d394bdb6-e8af-4489-ab68-645726c76fd3" width="320"><img src="https://github.com/user-attachments/assets/2a0c20a1-cf28-41e8-9a8f-2a7a66ee0d23" width="320">|미션 플래닝 및 맵 디자인
-박세현, 이민재|P40|10/24/2024|10/24/2024|작업 중|-|<img src="https://github.com/user-attachments/assets/c7e2e645-1f5d-4b2b-aef3-2bd639e5cc1c" width="320">|맵 건물 제작
+박세현, 이민재|P38|10/24/2024|10/24/2024|1.25|9fc70c7|[링크](https://drive.google.com/file/d/1xhwIyFwI4xBO_eg-RBM1z7XDvr8FQ9NY/view?usp=share_link)<br/>[링크](https://drive.google.com/file/d/1KiZ025dJx4JbBXscRmqkgKP0IPQNCMpt/view?usp=share_link)|레이저 장애물 에셋 생성
+박세현, 이민재|P39|10/24/2024|10/24/2024|2.25|9773878|[링크](https://drive.google.com/file/d/1sUAAr3bLZ38jlhiejKuZ3px4E2TWvoZ1/view?usp=share_link)<br/>[링크](https://drive.google.com/file/d/1kWywCRg39Lr0DfO03ODYS623jorlyWNo/view?usp=share_link)|미션 플래닝 및 맵 디자인
+박세현, 이민재|P40|10/24/2024|10/24/2024|2|-|[링크](https://drive.google.com/file/d/12Bm5J4_4WcYgeQQfVYBRTZ0l1rxco7yn/view?usp=share_link)|맵 건물 제작(진행 중)
+박세현, 이민재|P109|10/24/2024|10/24/2024|0.5|8a5a158|[링크](https://drive.google.com/file/d/1AwLenA5jpfLTNWEIpvETFK-CwrqboUiW/view?usp=share_link)|바닥이 부서진 모듈 등 맵 제작에 필요한 에셋 제작(진행 중)
