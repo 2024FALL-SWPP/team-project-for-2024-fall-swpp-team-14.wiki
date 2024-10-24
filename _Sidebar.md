@@ -1,11 +1,17 @@
 <h1><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki"> Home</a></h1>
-<ul>
+    <ul>
         <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/Asset-Update-Log"> Asset Update Log</a></li>
     </ul>
-<h1>Meeting Notes</h1>
-    <details>
+<h1>Sprint 1</h1>
+    <ul>
+        <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-1%5D-Kickoff-Meeting"> [Sprint 1] Kickoff Meeting </a></li>
+        <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-1%5D-Pair-Programming-Log"> [Sprint 1] Pair Programming Log </a></li>
+        <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-1%5D-Scrum-Meeting-Log"> [Sprint 1] Scrum Meeting Log </a></li>
+    </ul>
+<h1>Sprint 0</h1>
+<details>
         <summary>
-            Sprint 0 Meetings
+            Sprint 0 Meeting Log
         </summary>
         <ul>
         <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5B20241002%5D-%EC%B4%88%EB%8F%84-%EB%AF%B8%ED%8C%85"> [20241002] 초도 미팅</a></li>
@@ -15,15 +21,6 @@
         <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5B20241016%5D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-Product-Backlog-&-Schedule-Draft"> [20241016] 프로젝트 Product Backlog & Schedule Draft</a></li>
     </ul>
     </details>
-    <ul>
-        <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-1%5D-Kickoff-Meeting"> [Sprint 1] Kickoff Meeting </a></li>
-    </ul>
-<h1>Sprint 1</h1>
-    <ul>
-        <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-1%5D-Pair-Programming-Log"> [Sprint 1] Pair Programming Log </a></li>
-        <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-1%5D-Scrum-Meeting-Log"> [Sprint 1] Scrum Meeting Log </a></li>
-    </ul>
-<h1>Sprint 0</h1>
     <details>
         <summary>
             개인 아이디어 제안
