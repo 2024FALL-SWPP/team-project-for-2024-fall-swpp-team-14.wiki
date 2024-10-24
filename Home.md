@@ -11,7 +11,8 @@
 
 <br/>
 
-* Project Proposal 
+# Submissions
+* Sprint 0 
     * [Project Proposal Template](https://docs.google.com/document/d/1jlrWHs664BmMbF1k4-a6UgoxtIFoCsqBhZvgHAIwImA/edit?tab=t.0#heading=h.nscqas8mpr20)
     * 2024.10.13. Submission
         * [Submission in Link (Google Docs)](https://docs.google.com/document/d/1tFmYl1vbeLqpmF6yWUfys0PddJgfsXizZv9thI0nI9I/edit?usp=sharing) : 10.12. Reviewed
