@@ -9,4 +9,6 @@
 ### Log Table
 |페어 구성원|백로그 번호|시작일|종료일|소요 시간|Final Commit ID|PP Photo Link|태스크 내용|
 |:---------|:--------:|:------:|:-------:|:------:|:-------------:|:-----------:|:--------|
-박세현, 이민재|P38|10/24/2024|10/24/2024|?|?|추가 예정|레이저 장애물 에셋 생성
+박세현, 이민재|P38|10/24/2024|10/24/2024|1.25|-|<img src="https://github.com/user-attachments/assets/ce8dcb89-010e-4ece-8a5e-3522e5c800c5" width="320"><img src="https://github.com/user-attachments/assets/00569661-d3ae-49a6-88a3-c07ad6cbd64b" width="320">|레이저 장애물 에셋 생성
+
+
