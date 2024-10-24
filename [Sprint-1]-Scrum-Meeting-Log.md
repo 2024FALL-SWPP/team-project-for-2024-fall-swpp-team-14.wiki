@@ -57,6 +57,7 @@ P34|Drone Movement Implementation| 2 |높음| 드론의 3차원 '이동'을 구�
 |코드|백로그|소요 시간|우선순위|설명|
 |:--:|:-----|:-----:|:-----:|:---|
 P40|Main Map Setting (1) Construct Building| 3 |중간| 건축 모듈을 기반으로 미션 행위를 온전히 수행 가능한 건물을 제작합니다.
+P109|Main Map Setting (1.5) Additional Asset Implementation| 2 |중간| 컨셉 강화를 위한 추가 건축 요소 에셋을 제작합니다. 
 <br/>
 
 ## Pair 1(오하준, 편예빈) 작업 내용 공유
