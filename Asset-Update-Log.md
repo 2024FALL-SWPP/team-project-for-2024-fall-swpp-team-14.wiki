@@ -6,4 +6,4 @@ Asset은 기본적으로 [구글 드라이브에 저장](https://drive.google.co
 # Asset Update Log Table
 |에셋 파일명|수정자|업데이트 일시|수정 내용|
 |:---------|:-----:|:----------:|:--------|
-[예시파일.fbx](파일 링크를 입력합니다.)|홍길동|2024.10.19. 20:24|예시 파일을 업로드하였습니다.
+[LaserTurret.unitypackage](https://drive.google.com/file/d/1MSKKIuDgxkNrF3qt1eErdnnCvTAjcFsV/view?usp=drive_link)|이민재|2024.10.24. 15:44| 레이저 터렛 파일을 업로드하였습니다.
