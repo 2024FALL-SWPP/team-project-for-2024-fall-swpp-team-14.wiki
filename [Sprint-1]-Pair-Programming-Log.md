@@ -11,3 +11,4 @@
 |:---------|:--------:|:------:|:-------:|:------:|:-------------:|:-----------:|:--------|
 박세현, 이민재|P38|10/24/2024|10/24/2024|1.25|-|<img src="https://github.com/user-attachments/assets/ce8dcb89-010e-4ece-8a5e-3522e5c800c5" width="320"><img src="https://github.com/user-attachments/assets/00569661-d3ae-49a6-88a3-c07ad6cbd64b" width="320">|레이저 장애물 에셋 생성
 박세현, 이민재|P39|10/24/2024|10/24/2024|2.25|-|<img src="https://github.com/user-attachments/assets/d394bdb6-e8af-4489-ab68-645726c76fd3" width="320"><img src="https://github.com/user-attachments/assets/2a0c20a1-cf28-41e8-9a8f-2a7a66ee0d23" width="320">|미션 플래닝 및 맵 디자인
+박세현, 이민재|P40|10/24/2024|10/24/2024|작업 중|-|<img src="https://github.com/user-attachments/assets/c7e2e645-1f5d-4b2b-aef3-2bd639e5cc1c" width="320">|맵 건물 제작
