@@ -77,7 +77,7 @@ P37|Reflect Laser Obstacle and Interactable Object in Tutorial Map | 1 |낮음| 
 P38|Main Map Setting (2) Build Laser Obstacle| 1 |높음| 레이저 장애물 오브젝트를 만듭니다. 
 P39|Main Map Mission Planning| 2.5 |중간| 메인 맵 미션 구성 행위를 명확히 정의합니다.
 P40|Main Map Setting (1) Construct Building| 3 |중간| 건축 모듈을 기반으로 미션 행위를 온전히 수행 가능한 건물을 제작합니다.
-P109|Main Map Setting (1.5) Additional Asset Implementation| 2 |중간| 컨셉 강화를 위한 추가 건축 요소 에셋을 제작합니다. 추가 설명이 필요할 경우 @박세현 @이민재 님이 작성합니다.
+P109|Main Map Setting (1.5) Additional Asset Implementation| 2 |중간| 컨셉 강화를 위한 추가 건축 요소 에셋을 제작합니다. 추가적인 Asset의 예시: (1) 파손된(드론이 지나갈 수 있는 구멍이 뚫린) 벽, 파손된 바닥. / (2) 모듈에 없는 형태의 복도(e.g. 모듈에 있는 T자형 복도에는 벽에 문이 존재하지 않는데, T자형 복도를 이루는 각 칸에 문이 달려 있는 object가 필요하면 만들어야 함) / (3) 모듈에 없는 형태의 방(e.g. 한 방에 문이 3갈래로 나 있는 경우. 모듈에는 양쪽에 문이 나 있는 경우만 제공)
 P41|Main Map Setting (3) Build Interactable Object| 0.25 |높음| 상호작용 가능 물체를 불러오거나 만듭니다. 
 P42|Main Map Setting (4) Build Enemy NPC | 2 |높음| 적 NPC 오브젝트를 불러오거나 만듭니다. 동작에 맞는 애니메이션도 포함되도록 합니다.
 P43|Main Map Setting (5) Place Objects in Map | 2 |낮음| 맵에 상기 레이저 장애물, 상호작용 가능 물체, 적 NPC를 배치합니다.
