@@ -9,3 +9,4 @@ Asset은 기본적으로 [구글 드라이브에 저장](https://drive.google.co
 [LaserTurret.unitypackage](https://drive.google.com/file/d/1MSKKIuDgxkNrF3qt1eErdnnCvTAjcFsV/view?usp=drive_link)|이민재|2024.10.24. 15:44| 레이저 터렛 파일을 업로드하였습니다.
 [BrokenFloor.unitypackage](https://drive.google.com/file/d/1JinO9RML3fbyko32rp9p8nvFCkyZmziC/view?usp=drive_link)|박세현|2024.10.24. 21:30| 바닥이 뚫린 건물 모듈 파일을 업로드하였습니다.
 [BrokenFloorV2.unitypackage](https://drive.google.com/file/d/1TnVTLYmyKJwPlqrJhxRITO1ziVgrRBGQ/view?usp=share_link)|박세현|2024.10.25. 13:49| 바닥과 벽면이 뚫린 건물 모듈 파일을 업로드하였습니다.
+[BrokenFloorV3.unitypackage](https://drive.google.com/file/d/1ExAuUEd72qnQnPkAnuyH876cxw-nwO29/view?usp=share_link)|박세현|2024.10.25. 15:05| V2 + 벽면의 일부만 있는 에셋 파일을 추가하였습니다.
