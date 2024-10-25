@@ -13,4 +13,5 @@
 박세현, 이민재|P39|10/24/2024|10/24/2024|2.25|장소를 추가해주세요.|9773878|[링크](https://drive.google.com/file/d/1sUAAr3bLZ38jlhiejKuZ3px4E2TWvoZ1/view?usp=share_link)<br/>[링크](https://drive.google.com/file/d/1kWywCRg39Lr0DfO03ODYS623jorlyWNo/view?usp=share_link)|미션 플래닝 및 맵 디자인
 박세현, 이민재|P40|10/24/2024|10/24/2024|2|장소를 추가해주세요.|-|[링크](https://drive.google.com/file/d/12Bm5J4_4WcYgeQQfVYBRTZ0l1rxco7yn/view?usp=share_link)|맵 건물 제작(진행 중)
 박세현, 이민재|P109|10/24/2024|10/24/2024|0.5|장소를 추가해주세요.|8a5a158|[링크](https://drive.google.com/file/d/1AwLenA5jpfLTNWEIpvETFK-CwrqboUiW/view?usp=share_link)|바닥이 부서진 모듈 등 맵 제작에 필요한 에셋 제작(진행 중)
-오하준, 편예빈|P32|10/25/2024|10/25/2024|0.5|관정 그룹스터디룸|-|[링크](https://drive.google.com/file/d/1-iq-oACEzrA_Y_xMbX7JZGbwil3PJmRI/view?usp=drive_link)|튜토리얼 미션 플래닝
+오하준, 편예빈|P32|10/25/2024|10/25/2024|0.5|관정 그룹스터디룸|4989019|[링크](https://drive.google.com/file/d/1-iq-oACEzrA_Y_xMbX7JZGbwil3PJmRI/view?usp=drive_link)|튜토리얼 미션 플래닝
+오하준, 편예빈|P33|10/25/2024|10/25/2024|1|관정 그룹스터디룸|-|[링크](https://drive.google.com/file/d/1-iq-oACEzrA_Y_xMbX7JZGbwil3PJmRI/view?usp=drive_link)|튜토리얼 용 공장 배경 맵 관련 논의
