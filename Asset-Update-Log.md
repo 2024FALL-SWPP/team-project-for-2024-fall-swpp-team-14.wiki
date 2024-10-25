@@ -10,3 +10,4 @@ Asset은 기본적으로 [구글 드라이브에 저장](https://drive.google.co
 [BrokenFloor.unitypackage](https://drive.google.com/file/d/1JinO9RML3fbyko32rp9p8nvFCkyZmziC/view?usp=drive_link)|박세현|2024.10.24. 21:30| 바닥이 뚫린 건물 모듈 파일을 업로드하였습니다.
 [BrokenFloorV2.unitypackage](https://drive.google.com/file/d/1TnVTLYmyKJwPlqrJhxRITO1ziVgrRBGQ/view?usp=share_link)|박세현|2024.10.25. 13:49| 바닥과 벽면이 뚫린 건물 모듈 파일을 업로드하였습니다.
 [BrokenFloorV3.unitypackage](https://drive.google.com/file/d/1ExAuUEd72qnQnPkAnuyH876cxw-nwO29/view?usp=share_link)|박세현|2024.10.25. 15:05| V2 + 벽면의 일부만 있는 에셋 파일을 추가하였습니다.
+[BrokenFloorV4.unitypackage](https://drive.google.com/file/d/18MSsDnAHri_bJFmWndiSjw5fpRGBdr8B/view?usp=share_link)|박세현|2024.10.25. 15:44| V3 + 드론 전용 이동 통로가 있는 벽 추가, Collider Setting 완료하였습니다.
