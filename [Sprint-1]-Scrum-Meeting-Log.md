@@ -57,7 +57,7 @@ P34|Drone Movement Implementation| 2 |높음| 드론의 3차원 '이동'을 구�
 |코드|백로그|소요 시간|우선순위|설명|
 |:--:|:-----|:-----:|:-----:|:---|
 P40|Main Map Setting (1) Construct Building| 3 |중간| 건축 모듈을 기반으로 미션 행위를 온전히 수행 가능한 건물을 제작합니다.
-P109|Main Map Setting (1.5) Additional Asset Implementation| 2 |중간| 컨셉 강화를 위한 추가 건축 요소 에셋을 제작합니다. 
+P109|Main Map Setting (1.5) Additional Asset Implementation| 2 |중간| 컨셉 강화를 위한 추가 건축 요소 에셋을 제작합니다. 추가적인 Asset의 예시: (1) 파손된(드론이 지나갈 수 있는 구멍이 뚫린) 벽, 파손된 바닥. / (2) 모듈에 없는 형태의 복도(e.g. 모듈에 있는 T자형 복도에는 벽에 문이 존재하지 않는데, T자형 복도를 이루는 각 칸에 문이 달려 있는 object가 필요하면 만들어야 함) / (3) 모듈에 없는 형태의 방(e.g. 한 방에 문이 3갈래로 나 있는 경우. 모듈에는 양쪽에 문이 나 있는 경우만 제공)
 <br/>
 
 ## Pair 1(오하준, 편예빈) 작업 내용 공유
