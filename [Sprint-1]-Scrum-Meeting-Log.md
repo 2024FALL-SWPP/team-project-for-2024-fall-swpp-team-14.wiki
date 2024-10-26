@@ -18,7 +18,7 @@ P109|Main Map Setting (1.5) Additional Asset Implementation| 2 |중간| 컨셉 �
 <br/>
 
 ## Pair 1(오하준, 편예빈) 작업 내용 공유
-> 미팅 사전 확인 시 Asset Update Log 및 구글 드라이브 내 Asset 업로드 현황 확인 불가. 미팅 시 확인 필요. <br/>
+> 미팅 사전 확인 시 Asset Update Log 및 구글 드라이브 내 Asset 업로드 현황 확인 불가. 미팅 시 확인 필요. 현재 drone feat 브랜치의 작업 내용만 확인 가능하나 페어프로그래밍 로그에 관련 커밋 ID 입력되어 있지 않음.<br/>
 > 미팅 사전 확인 시 튜토리얼 맵 세팅은 예상보다 적은 시간 소요, 드론 이동 구현은 예상보다 많은 시간 소요 확인 필요. <br/>
 
 <br/>
