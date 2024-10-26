@@ -15,6 +15,6 @@
 박세현, 이민재|P109|10/24/2024|10/24/2024|0.5|일커피 서울대입구역점|8a5a158|[링크](https://drive.google.com/file/d/1AwLenA5jpfLTNWEIpvETFK-CwrqboUiW/view?usp=share_link)|바닥이 부서진 모듈 등 맵 제작에 필요한 에셋 제작(진행 중)
 오하준, 편예빈|P32|10/25/2024|10/25/2024|0.5|관정 그룹스터디룸|-|[링크](https://drive.google.com/file/d/1D88X5ZuO9yeEF1ie4wn7TNQkXEAnfS-2/view?usp=drive_link)<br/>[링크](https://drive.google.com/file/d/1-iq-oACEzrA_Y_xMbX7JZGbwil3PJmRI/view?usp=drive_link)|튜토리얼 미션 플래닝
 오하준, 편예빈|P33|10/25/2024|10/25/2024|1|관정 그룹스터디룸|-|[링크](https://drive.google.com/file/d/1-iq-oACEzrA_Y_xMbX7JZGbwil3PJmRI/view?usp=drive_link)|튜토리얼 용 공장 배경 맵 관련 논의
-오하준, 편예빈|P34|10/25/2024|작업중|1.66|관정 그룹스터디룸|8a53af5|[링크](https://drive.google.com/drive/u/0/folders/1WCuoNJq5Ap-o-1836mdM9qXuCSA5_bES)|드론의 3차원 이동 구현
+오하준, 편예빈|P34|10/25/2024|10/26/2024|2.75|관정 그룹스터디룸|8a53af5|[링크](https://drive.google.com/drive/folders/1WCuoNJq5Ap-o-1836mdM9qXuCSA5_bES)|드론의 3차원 이동 구현
 박세현, 이민재|P109|10/25/2024|10/25/2024|1.5|토즈 모임센터 서울대입구점|0e7514c|[링크](https://drive.google.com/file/d/1296BsbewFeQQgWowGgJ8RdofZto6TdaR/view?usp=share_link)<br/>[링크](https://drive.google.com/file/d/1gHbaxXXIAic8n_FEZaUxg3o3ppZLOAI4/view?usp=share_link)|뚫린 외벽, 드론이 지나갈 수 있는 벽 등 맵 제작에 필요한 에셋 제작
 박세현, 이민재|P40|10/25/2024|10/25/2024|3.5|토즈 모임센터 서울대입구점|5632eda||맵 건물 제작
