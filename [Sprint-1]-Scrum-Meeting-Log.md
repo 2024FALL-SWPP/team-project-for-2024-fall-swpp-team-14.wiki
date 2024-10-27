@@ -58,13 +58,14 @@ P109|Main Map Setting (1.5) Additional Asset Implementation| 2 |중간| 컨셉 �
 |코드|백로그|소요 시간|우선순위|설명|
 |:--:|:-----|:-----:|:-----:|:---|
 P33|Tutorial Map Setting| 2 |중간| 튜토리얼 용 공장 배경 맵을 제작합니다. 레이저 장애물과 상호작용 가능 물체는 제외하고 제작합니다.
+P35|Drone Animation Implementation| 2 |낮음| 드론의 이동 동작에 맞는 애니메이션을 구현합니다.
 <br/>
 
 ### Pair 2 백로그
 |코드|백로그|소요 시간|우선순위|설명|
 |:--:|:-----|:-----:|:-----:|:---|
-P39|Main Map Mission Planning| 2.5 |중간| 메인 맵 미션 구성 행위를 명확히 정의합니다.
-P40|Main Map Setting (1) Construct Building| 3 |중간| 건축 모듈을 기반으로 미션 행위를 온전히 수행 가능한 건물을 제작합니다.
+P41|Main Map Setting (3) Build Interactable Object| 0.25 |높음| 상호작용 가능 물체를 불러오거나 만듭니다. 
+P42|Main Map Setting (4) Build Enemy NPC | 2 |높음| 적 NPC 오브젝트를 불러오거나 만듭니다. 동작에 맞는 애니메이션도 포함되도록 합니다.
 <br/>
 
 ## Pair 1(오하준, 편예빈) 작업 내용 공유
@@ -122,6 +123,7 @@ P37|Reflect Laser Obstacle and Interactable Object in Tutorial Map | 1 |낮음| 
 P41|Main Map Setting (3) Build Interactable Object| 0.25 |높음| 상호작용 가능 물체를 불러오거나 만듭니다. 
 P42|Main Map Setting (4) Build Enemy NPC | 2 |높음| 적 NPC 오브젝트를 불러오거나 만듭니다. 동작에 맞는 애니메이션도 포함되도록 합니다.
 P43|Main Map Setting (5) Place Objects in Map | 2 |낮음| 맵에 상기 레이저 장애물, 상호작용 가능 물체, 적 NPC를 배치합니다.
+P114|Main Map Setting (2.5) Laser Related User Guide Update | 0.25 |낮음|레이저 관련 초기 설정에 대한 유저 가이드를 작성해 깃헙 레포 readme.md에 반영합니다.
 <br/>
 
 ## Pair 1(오하준, 편예빈) 작업 내용 공유
