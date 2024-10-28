@@ -69,6 +69,8 @@ P42|Main Map Setting (4) Build Enemy NPC | 2 |높음| 적 NPC 오브젝트를 �
 <br/>
 
 ## Pair 1(오하준, 편예빈) 작업 내용 공유
+![image](https://github.com/user-attachments/assets/1bf2d4ac-043b-43ae-8136-8fb3d3c63e0c)
+> 페어 프로그래밍 로그 등 관련 로그 확인되지 않아 확인 필요. 
 <br/>
 
 ## Pair 2(박세현, 이민재) 작업 내용 공유
