@@ -47,8 +47,13 @@ P109|Main Map Setting (1.5) Additional Asset Implementation| 2 |중간| 컨셉 �
 <br/>
 
 ## 미팅 사진
-![image](https://github.com/user-attachments/assets/d398f352-2e4c-473d-aabf-94c2f0152ebd)
-![image](https://github.com/user-attachments/assets/67bc9852-1ae5-4541-87be-757b71a2ecdc)
+<img src="https://github.com/user-attachments/assets/d398f352-2e4c-473d-aabf-94c2f0152ebd" width="800">
+<img src="https://github.com/user-attachments/assets/67bc9852-1ae5-4541-87be-757b71a2ecdc" width="800">
+
+<br/>
+<br/>
+
+-------------------------
 
 <br/>
 
@@ -91,8 +96,15 @@ P42|Main Map Setting (4) Build Enemy NPC | 2 |높음| 적 NPC 오브젝트를 �
 <br/>
 
 ## 미팅 사진
-![image](https://github.com/user-attachments/assets/0f61e3fe-46e2-430f-89c8-dd05b1b918b5)
+<img src="https://github.com/user-attachments/assets/0f61e3fe-46e2-430f-89c8-dd05b1b918b5" width="800">
+
 <br/>
+<br/>
+
+-------------------------
+
+<br/>
+
 
 # 10/31 (Thu) Meeting
 ## 참고용 페어별 백로그
@@ -119,6 +131,11 @@ P109|Main Map Setting (1.5) Additional Asset Implementation| 2 |중간| 컨셉 �
 <br/>
 
 ## 미팅 사진
+
+<br/>
+
+-------------------------
+
 <br/>
 
 # 11/2 (Sat) Meeting
