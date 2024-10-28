@@ -18,3 +18,5 @@
 오하준, 편예빈|P34|10/25/2024|10/26/2024|2.75|관정 그룹스터디룸| e1d00bb(코드)  6d4d544(에셋)|[링크](https://drive.google.com/drive/folders/1WCuoNJq5Ap-o-1836mdM9qXuCSA5_bES)|드론의 3차원 이동 구현
 박세현, 이민재|P109|10/25/2024|10/25/2024|1.5|토즈 모임센터 서울대입구점|0e7514c|[링크](https://drive.google.com/file/d/1296BsbewFeQQgWowGgJ8RdofZto6TdaR/view?usp=share_link)<br/>[링크](https://drive.google.com/file/d/1gHbaxXXIAic8n_FEZaUxg3o3ppZLOAI4/view?usp=share_link)|뚫린 외벽, 드론이 지나갈 수 있는 벽 등 맵 제작에 필요한 에셋 제작
 박세현, 이민재|P40|10/25/2024|10/25/2024|3.5|토즈 모임센터 서울대입구점|5632eda|[링크](https://drive.google.com/file/d/1zG59ZI3BWezJj_fpqKUV3q4_fceGBIc8/view?usp=drive_link)<br/>[링크](https://drive.google.com/file/d/1e54pDcLAtoxeaYCXTyoC3I36yhOMQfO2/view?usp=drive_link)<br/>[링크](https://drive.google.com/file/d/1VZac_4gdN9EVh4xXqRr4SRXC3HJnpKdB/view?usp=drive_link)|맵 건물 제작
+오하준, 편예빈|P35|10/28/2024|10/28/2024|0.25|300동 카페드림|60e9a09|[링크](https://drive.google.com/file/d/10f4tUFj4h5Ub9OGbMrtD4RfZmJH8YayA/view?usp=drive_link)|드론의 프로펠러 회전 애니메이션 구현
+오하준, 편예빈|P36|10/28/2024|10/28/2024|2.5|300동 카페드림|acec569|[링크](https://drive.google.com/file/d/10f4tUFj4h5Ub9OGbMrtD4RfZmJH8YayA/view?usp=drive_link)|드론의 레이저 발사 구현
