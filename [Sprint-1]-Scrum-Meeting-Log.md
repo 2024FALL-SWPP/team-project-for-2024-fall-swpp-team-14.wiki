@@ -59,6 +59,7 @@ P109|Main Map Setting (1.5) Additional Asset Implementation| 2 |중간| 컨셉 �
 |:--:|:-----|:-----:|:-----:|:---|
 P33|Tutorial Map Setting| 2 |중간| 튜토리얼 용 공장 배경 맵을 제작합니다. 레이저 장애물과 상호작용 가능 물체는 제외하고 제작합니다.
 P35|Drone Animation Implementation| 2 |낮음| 드론의 이동 동작에 맞는 애니메이션을 구현합니다.
+P36|Drone Firing Attack Implementation | 1 |중간| 드론이 화면의 정중앙을 향해 발사체를 발사하는 동작을 구현합니다. 잔여 탄알 수의 개념, 장전의 개념도 함께 구현합니다. 발사 시 그에 맞는 음성 효과도 추가합니다. (구체적으로는, 드론 자체의 동작보다는 발사체가 스폰되어 빠르게 조준점을 향해 날아가는 기능을 구현합니다. 발사체는 레이저로 정의합니다. 따라서 레이저 장애물을 구현하는 페어에서 해당 작업을 높은 우선순위로 이르게 작업합니다.)
 <br/>
 
 ### Pair 2 백로그
@@ -69,8 +70,9 @@ P42|Main Map Setting (4) Build Enemy NPC | 2 |높음| 적 NPC 오브젝트를 �
 <br/>
 
 ## Pair 1(오하준, 편예빈) 작업 내용 공유
-![image](https://github.com/user-attachments/assets/1bf2d4ac-043b-43ae-8136-8fb3d3c63e0c)
-> 페어 프로그래밍 로그 등 관련 로그 확인되지 않아 확인 필요. 
+![image](https://github.com/user-attachments/assets/ce7d3fe9-df48-4d4b-98a4-3543722a630b)
+> P35의 시간이 예상에 비해 적게 측정되고, P36의 시간이 예상에 비해 크게 측정된 이유 확인 필요. <br/>
+> P35, 36의 작업 완료 여부 확인 필요 + P33의 일정 계획 지연에 따른 확인 필요. <br/>
 <br/>
 
 ## Pair 2(박세현, 이민재) 작업 내용 공유
