@@ -12,3 +12,4 @@ Asset은 기본적으로 [구글 드라이브에 저장](https://drive.google.co
 [BrokenFloorV3.unitypackage](https://drive.google.com/file/d/1ExAuUEd72qnQnPkAnuyH876cxw-nwO29/view?usp=share_link)|박세현|2024.10.25. 15:05| V2 + 벽면의 일부만 있는 에셋 파일을 추가하였습니다.
 [BrokenFloorV4.unitypackage](https://drive.google.com/file/d/18MSsDnAHri_bJFmWndiSjw5fpRGBdr8B/view?usp=share_link)|박세현|2024.10.25. 15:44| V3 + 드론 전용 이동 통로가 있는 벽 추가, Collider Setting 완료하였습니다.
 [Drone.unitypackage](https://drive.google.com/file/d/1RKoKbgSi5YnaTpATfwU5ksab7N7KIN8W/view?usp=drive_link)|오하준|2024.10.26. 22:22|드론의 3차원 이동, 기울이기를 구현했습니다.
+[Drone_1030.unitypackage](https://drive.google.com/file/d/1cmZvmKINvlfU9OYmEjmCuyzvrf7xegAQ/view?usp=drive_link)|오하준|2024.10.30. 19:33|드론의 레이저 발사, 소리 등을 추가했습니다.
