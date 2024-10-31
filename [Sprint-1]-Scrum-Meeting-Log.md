@@ -123,21 +123,35 @@ P41|Main Map Setting (3) Build Interactable Object| 0.25 |높음| 상호작용 �
 <br/>
 
 ## Pair 1(오하준, 편예빈) 작업 내용 공유
+> P36 완료 여부 확인 필요 <br/>
+> P33 맵 구현 작업 소요 예상 시간 및 예상 시간 초과 원인 분석 필요 <br/>
+
 <br/>
 
 ## Pair 2(박세현, 이민재) 작업 내용 공유
+* 상호작용 물체 탐색 (P41)
+    * [HQ Laptop Computer | 3D Electronics | Unity Asset Store](https://assetstore.unity.com/packages/3d/props/electronics/hq-laptop-computer-42030)
+    * [LowPoly Server Room Props | 3D Environments | Unity Asset Store](https://assetstore.unity.com/packages/3d/environments/lowpoly-server-room-props-197268)
+* Motion
+    * 서 있는 모션 - Idle standing
+    * Patrol 모션 - 2 Hand Walk
+    * 작업 모션 - Gathering
+    * 쫓아오기 - Aim and Run
+    * 조준하기 - Shotgun Aim
+    * 사격하기 - Shotgun Fire
+    * 피격 - Gunslinger_Hit01
+    * 쓰러짐 - Frank RPG 2 Hand Death
+> P41 완료 여부 확인 필요 <br/>
+> 공유된 모션 관련 슬랙 (상기 Motion 항목) 설명 필요 <br/>
+
 <br/>
 
 ## 페어 프로그래밍 관련 논의
 > **[Pair programming 필수요건 관련 공지]** <br/>
 > 어제 수업에서 이야기한대로 모든 개발을 pair programming (PP)으로 하는것이 짧은 시간에 많은 작업을 해야하는 과목의 특성상 일부 비효율성이 있다는 의견이 있었고, 저도 일부 동감합니다. 다만, 제 경험도 그렇고 잘 진행이 되었을때는 분명히 도움이 되는 부분이 있어서, 교육의 관점에서 최소한 어느정도는 경험을 해보는 것도 중요하다고 생각하고 있습니다. 따라서, 아래와같이 절충안을 만들었으니 확인 바랍니다. <br/>
 
-
-
 > 기존 <br/>
 > * 모든 코드 개발 및 에셋 제작을 PP로 진행
-
-
 
 > 절충안 <br/>
 > * 코드개발
@@ -146,6 +160,15 @@ P41|Main Map Setting (3) Build Interactable Object| 0.25 |높음| 상호작용 �
 > * 에셋 제작
 >     * PP강제하지 않음, 자율적으로 진행
 >     * 다만, PP로 하지 않을경우 에셋 관련하여 별도 리뷰를 반드시 수행
+
+
+|개발 팀원|의견|
+|:------:|:---|
+박세현|
+오하준|어제 수업에서 나온 의견들과 같이 페어프로그래밍의 장점과 단점들이 있는 것 같습니다. 어떤 작업은 모여서 회의를 한 후 같이 작업하는게 효율적인 것도 있고, 혼자 하는게 효율적인 작업들도 있는 것 같아 기간 당 N회 의무로 강제 수준이 낮아진다면 각 페어에서 작업을 같이 할지, 각자작업할 부분은 각자 한 후 페어에서 확인하고 마무리할지를 페어에게 할당된 작업들을 보고 페어끼리 논의해 결정하는건 어떨까 하는 의견 드립니다.
+이민재|
+편예빈|
+
 <br/>
 
 ## 기타 논의 필요 사항
