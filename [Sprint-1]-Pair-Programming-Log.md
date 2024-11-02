@@ -21,7 +21,7 @@
 오하준, 편예빈|P35|10/28/2024|10/28/2024|0.25|300동 카페드림|60e9a09|[링크](https://drive.google.com/file/d/10f4tUFj4h5Ub9OGbMrtD4RfZmJH8YayA/view?usp=drive_link)|드론의 프로펠러 회전 애니메이션 구현
 오하준, 편예빈|P36|10/28/2024|10/28/2024|2.5|300동 카페드림|acec569|[링크](https://drive.google.com/file/d/10f4tUFj4h5Ub9OGbMrtD4RfZmJH8YayA/view?usp=drive_link)|드론의 레이저 발사 구현
 오하준, 편예빈|P36|10/30/2024|10/30/2024|0.25|302-311-1|789eac4(코드)  36410cf(에셋)|[링크](https://drive.google.com/file/d/14Es4HF-3p6_dNeTKnUDcwvUYmdULhIIc/view?usp=drive_link)|드론의 레이저 발사 구현에서 레이저 소리 추가
-박세현, 이민재|P41|10/30/2024|10/30/2024|0.25|302-311-1|-|[링크](https://drive.google.com/file/d/1AXnnDr236CQ6TzvLWhmqUf7sAAAth2M1/view?usp=share_link)<br/>[링크](https://drive.google.com/file/d/1dKAgcfBn8meDeEhHMXydYeaTLNEiIttk/view?usp=share_link)|상호작용 물체(노트북, 서버 등) 탐색
+박세현, 이민재|P41|10/30/2024|10/30/2024|0.25|302-311-1|48cf53d|[링크](https://drive.google.com/file/d/1AXnnDr236CQ6TzvLWhmqUf7sAAAth2M1/view?usp=share_link)<br/>[링크](https://drive.google.com/file/d/1dKAgcfBn8meDeEhHMXydYeaTLNEiIttk/view?usp=share_link)|상호작용 물체(노트북, 서버 등) 탐색
 오하준, 편예빈|P33|10/30/2024|10/30/2024|1.5|302-311-1|-|[링크](https://drive.google.com/file/d/14Es4HF-3p6_dNeTKnUDcwvUYmdULhIIc/view?usp=drive_link)|튜토리얼용 맵 구성 회의
-박세현, 이민재|P42|10/30/2024|10/30/2024|1.75|302-311-1|-|-|적 NPC 에셋 생성(모션 포함)
-박세현, 이민재|P43|10/30/2024|10/30/2024|0.75|302-311-1|-|-|맵 내 오브젝트 배치
+박세현, 이민재|P42|10/30/2024|10/30/2024|1.75|302-311-1|48cf53d|[링크](https://drive.google.com/file/d/1K9aiBLkF6whwI8in60S96NZqrvmfzYDq/view?usp=drive_link)|적 NPC 에셋 생성(모션 포함)
+박세현, 이민재|P43|10/30/2024|10/30/2024|0.75|302-311-1|48cf53d|[링크](https://drive.google.com/file/d/1ewE8nWKbf-Y-uxOFzZrgVPcUkNUUTvsi/view?usp=drive_link)|맵 내 오브젝트 배치
