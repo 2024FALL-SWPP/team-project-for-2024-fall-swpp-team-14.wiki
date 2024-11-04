@@ -211,7 +211,7 @@ P37|Reflect Laser Obstacle and Interactable Object in Tutorial Map | 1 |낮음| 
 P41|Main Map Setting (3) Build Interactable Object| 0.25 |높음| 상호작용 가능 물체를 불러오거나 만듭니다. 
 P42|Main Map Setting (4) Build Enemy NPC | 2 |높음| 적 NPC 오브젝트를 불러오거나 만듭니다. 동작에 맞는 애니메이션도 포함되도록 합니다.
 P43|Main Map Setting (5) Place Objects in Map | 2 |낮음| 맵에 상기 레이저 장애물, 상호작용 가능 물체, 적 NPC를 배치합니다.
-P114|Main Map Setting (2.5) Laser Related User Guide Update | 0.25 |낮음|레이저 관련 초기 설정에 대한 유저 가이드를 작성해 깃헙 레포 readme.md에 반영합니다.
+P114|Main Map Setting (2.5) Laser Related User Guide Update | 0.25 |낮음|레이저 관련 초기 설정에 대한 유저 가이드를 작성해 깃헙 레포 readme.md에 반영합니다. (11.04. 확인 결과 자동 설정되는 것으로 확인되어 해당 태스크 종결. readme.md에 미반영)
 
 <br/>
 
