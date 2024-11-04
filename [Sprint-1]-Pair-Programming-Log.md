@@ -26,4 +26,4 @@
 박세현, 이민재|P42|10/30/2024|10/30/2024|1.75|302-311-1|48cf53d|[링크](https://drive.google.com/file/d/1K9aiBLkF6whwI8in60S96NZqrvmfzYDq/view?usp=drive_link)|적 NPC 에셋 생성(모션 포함)
 박세현, 이민재|P43|10/30/2024|10/30/2024|0.75|302-311-1|48cf53d|[링크](https://drive.google.com/file/d/1ewE8nWKbf-Y-uxOFzZrgVPcUkNUUTvsi/view?usp=drive_link)|맵 내 오브젝트 배치
 오하준, 편예빈|P33|10/31/2024|11/01/2024|1| - | - | | 튜토리얼 맵 제작
-오하준, 편예빈|P37|10/31/2024|11/03/2024|0.5| - |c51f3e5| 튜토리얼 맵에 상호작용 에셋 배치
+오하준, 편예빈|P37|10/31/2024|11/03/2024|0.5| - |c51f3e5| |튜토리얼 맵에 상호작용 에셋 배치
