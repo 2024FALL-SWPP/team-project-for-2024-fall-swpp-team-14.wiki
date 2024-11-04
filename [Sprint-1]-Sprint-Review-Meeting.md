@@ -1,5 +1,27 @@
 # 이번 스프린트의 작업 내용 회고
 ## 이번 스프린트에서 작업한 백로그
+### Pair 1 백로그
+|코드|백로그|소요 시간|우선순위|설명|
+|:--:|:-----|:-----:|:-----:|:---|
+P32|Tutorial Mission Planning| 1.5 |중간| 튜토리얼 미션 구성 행위를 명확히 정의합니다.
+P33|Tutorial Map Setting| 2 |중간| 튜토리얼 용 공장 배경 맵을 제작합니다. 레이저 장애물과 상호작용 가능 물체는 제외하고 제작합니다.
+P34|Drone Movement Implementation| 2 |높음| 드론의 3차원 '이동'을 구현합니다. + (변경) 이동에 맞게 자연스럽게 드론이 기울어지는 것도 반영합니다. 
+P35|Drone Animation Implementation| 2 |낮음| 드론의 이동 동작에 맞는 애니메이션을 구현합니다.
+P36|Drone Firing Attack Implementation | 1 |중간| 드론이 화면의 정중앙을 향해 발사체를 발사하는 동작을 구현합니다. 잔여 탄알 수의 개념, 장전의 개념도 함께 구현합니다. 발사 시 그에 맞는 음성 효과도 추가합니다. (구체적으로는, 드론 자체의 동작보다는 발사체가 스폰되어 빠르게 조준점을 향해 날아가는 기능을 구현합니다. 발사체는 레이저로 정의합니다. 따라서 레이저 장애물을 구현하는 페어에서 해당 작업을 높은 우선순위로 이르게 작업합니다.)
+P37|Reflect Laser Obstacle and Interactable Object in Tutorial Map | 1 |낮음| 다른 페어에서 완성한 레이저 장애물과 상호작용 가능 물체를 튜토리얼 맵에 옮겨와 적절히 배치합니다. 
+
+<br/>
+
+### Pair 2 백로그
+|코드|백로그|소요 시간|우선순위|설명|
+|:--:|:-----|:-----:|:-----:|:---|
+P38|Main Map Setting (2) Build Laser Obstacle| 1 |높음| 레이저 장애물 오브젝트를 만듭니다. 
+P39|Main Map Mission Planning| 2.5 |중간| 메인 맵 미션 구성 행위를 명확히 정의합니다.
+P40|Main Map Setting (1) Construct Building| 3 |중간| 건축 모듈을 기반으로 미션 행위를 온전히 수행 가능한 건물을 제작합니다.
+P41|Main Map Setting (3) Build Interactable Object| 0.25 |높음| 상호작용 가능 물체를 불러오거나 만듭니다. 
+P42|Main Map Setting (4) Build Enemy NPC | 2 |높음| 적 NPC 오브젝트를 불러오거나 만듭니다. 동작에 맞는 애니메이션도 포함되도록 합니다.
+P109|Main Map Setting (1.5) Additional Asset Implementation| 2 |중간| 컨셉 강화를 위한 추가 건축 요소 에셋을 제작합니다. 추가적인 Asset의 예시: (1) 파손된(드론이 지나갈 수 있는 구멍이 뚫린) 벽, 파손된 바닥. / (2) 모듈에 없는 형태의 복도(e.g. 모듈에 있는 T자형 복도에는 벽에 문이 존재하지 않는데, T자형 복도를 이루는 각 칸에 문이 달려 있는 object가 필요하면 만들어야 함) / (3) 모듈에 없는 형태의 방(e.g. 한 방에 문이 3갈래로 나 있는 경우. 모듈에는 양쪽에 문이 나 있는 경우만 제공)
+P114|Main Map Setting (2.5) Laser Related User Guide Update | 0.25 |낮음| 레이저 관련 초기 설정에 대한 유저 가이드를 작성해 깃헙 레포 readme.md에 반영합니다. (11.04. 확인 결과 자동 설정되는 것으로 확인되어 해당 태스크 종결. readme.md에 미반영)
 
 <br/>
 
