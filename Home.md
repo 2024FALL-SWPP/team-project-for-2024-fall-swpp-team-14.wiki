@@ -12,6 +12,12 @@
 <br/>
 
 # Submissions
+* Sprint 1
+    * 2024.11.05. Submission
+        * [Sprint Review Report - Submission in Link (Google Docs)](https://docs.google.com/document/d/1z-cDldCMZpHALL9iEYjVUdq7DZT8GU-EIJkItVCJgF0/edit?usp=sharing)
+        * Sprint Review Report - Submission in File (PDF) : [SWPP_team14_sprint1_0_제출 통합 보고서.pdf](https://github.com/user-attachments/files/17628978/SWPP_team14_sprint1_0_.pdf)
+        * [Sprint Review Files.zip - Submission in Link (Google Drive)](https://drive.google.com/file/d/1-QJZSbznWgXUvOpCM02LNVCQ1T41GCXf/view?usp=drive_link)
+    
 * Sprint 0 
     * [Project Proposal Template](https://docs.google.com/document/d/1jlrWHs664BmMbF1k4-a6UgoxtIFoCsqBhZvgHAIwImA/edit?tab=t.0#heading=h.nscqas8mpr20)
     * 2024.10.13. Submission
