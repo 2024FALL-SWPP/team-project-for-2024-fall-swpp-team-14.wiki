@@ -67,6 +67,95 @@ P43|Main Map Setting (5) Place Objects in Map | 2 |낮음| 맵에 상기 레이�
 <br/>
 
 # 프로덕트 백로그 우선순위 조정기록
+## 스프린트 킥오프 당시 백로그
+### Pair 1 (오하준, 편예빈)
+|코드|백로그|소요 시간|우선순위|설명|
+|:--:|:-----|:-----:|:-----:|:---|
+P32|Tutorial Mission Planning| 1.5 |중간| 튜토리얼 미션 구성 행위를 명확히 정의합니다.
+P33|Tutorial Map Setting| 2 |중간| 튜토리얼 용 공장 배경 맵을 제작합니다. 레이저 장애물과 상호작용 가능 물체는 제외하고 제작합니다.
+P34|Drone Movement Implementation| 2 |높음| 드론의 3차원 '이동'을 구현합니다. + (변경) 이동에 맞게 자연스럽게 드론이 기울어지는 것도 반영합니다. 
+P35|Drone Animation Implementation| 2 |낮음| 드론의 이동 동작에 맞는 애니메이션을 구현합니다.
+P36|Drone Firing Attack Implementation | 1 |중간| 드론이 화면의 정중앙을 향해 발사체를 발사하는 동작을 구현합니다. 잔여 탄알 수의 개념, 장전의 개념도 함께 구현합니다. 발사 시 그에 맞는 음성 효과도 추가합니다. (구체적으로는, 드론 자체의 동작보다는 발사체가 스폰되어 빠르게 조준점을 향해 날아가는 기능을 구현합니다. 발사체는 레이저로 정의합니다. 따라서 레이저 장애물을 구현하는 페어에서 해당 작업을 높은 우선순위로 이르게 작업합니다.)
+P37|Reflect Laser Obstacle and Interactable Object in Tutorial Map | 1 |낮음| 다른 페어에서 완성한 레이저 장애물과 상호작용 가능 물체를 튜토리얼 맵에 옮겨와 적절히 배치합니다. 
+
+<br/>
+
+### Pair 2 (박세현, 이민재)
+|코드|백로그|소요 시간|우선순위|설명|
+|:--:|:-----|:-----:|:-----:|:---|
+P38|Main Map Setting (2) Build Laser Obstacle| 1 |높음| 레이저 장애물 오브젝트를 만듭니다. 
+P39|Main Map Mission Planning| 2.5 |중간| 메인 맵 미션 구성 행위를 명확히 정의합니다.
+P40|Main Map Setting (1) Construct Building| 3 |중간| 건축 모듈을 기반으로 미션 행위를 온전히 수행 가능한 건물을 제작합니다.
+P109|Main Map Setting (1.5) Additional Asset Implementation| 2 |중간| 컨셉 강화를 위한 추가 건축 요소 에셋을 제작합니다. 추가적인 Asset의 예시: (1) 파손된(드론이 지나갈 수 있는 구멍이 뚫린) 벽, 파손된 바닥. / (2) 모듈에 없는 형태의 복도(e.g. 모듈에 있는 T자형 복도에는 벽에 문이 존재하지 않는데, T자형 복도를 이루는 각 칸에 문이 달려 있는 object가 필요하면 만들어야 함) / (3) 모듈에 없는 형태의 방(e.g. 한 방에 문이 3갈래로 나 있는 경우. 모듈에는 양쪽에 문이 나 있는 경우만 제공)
+P41|Main Map Setting (3) Build Interactable Object| 0.25 |높음| 상호작용 가능 물체를 불러오거나 만듭니다. 
+P42|Main Map Setting (4) Build Enemy NPC | 2 |높음| 적 NPC 오브젝트를 불러오거나 만듭니다. 동작에 맞는 애니메이션도 포함되도록 합니다.
+P43|Main Map Setting (5) Place Objects in Map | 2 |낮음| 맵에 상기 레이저 장애물, 상호작용 가능 물체, 적 NPC를 배치합니다.
+
+
+<br/>
+
+## 스프린트 진행 중 백로그 조정 사항
+* [P109 Additional Asset Implementation 추가의 건] 
+    * 10/24 회의([킥오프 회의록](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-1%5D-Kickoff-Meeting#%ED%98%84%EC%9E%AC-%EC%83%81%ED%99%A9-%EA%B3%B5%EC%9C%A0) 참고)를 통해 메인 맵 제작 과정에서 커스텀 에셋을 구현해야 하는 이슈가 발생하였습니다. 이에 Unexpected task의 형태로 백로그가 추가되었습니다. 
+* [P114 Main Map Setting (2.5) Laser Related User Guide Update 추가의 건]
+    * 10/26 회의([스크럼 회의록](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-1%5D-Scrum-Meeting-Log#%EA%B8%B0%ED%83%80-%EB%85%BC%EC%9D%98-%ED%95%84%EC%9A%94-%EC%82%AC%ED%95%AD) 참고)를 통해 레이저를 도입하는 과정에서 사전 환경 설정 작업이 필요함을 확인하게 되어, 해당 내용을 프로젝트 검수자 혹은 사용자에게 고지해야 하는지 혹은 레포를 그대로 clone해오면 고지할 필요가 없는지 확인하는 백로그가 추가되었습니다. 
+* 그외 기존 백로그에 대한 소요 예상 시간 변경 혹은 별도 우선순위의 변동 등은 없었습니다.
+
+<br/>
+
+## 스프린트 회고 시점의 조정된 백로그
+### Pair 1 백로그
+|코드|백로그|소요 시간|우선순위|설명|
+|:--:|:-----|:-----:|:-----:|:---|
+P32|Tutorial Mission Planning| 1.5 |중간| 튜토리얼 미션 구성 행위를 명확히 정의합니다.
+P33|Tutorial Map Setting| 2 |중간| 튜토리얼 용 공장 배경 맵을 제작합니다. 레이저 장애물과 상호작용 가능 물체는 제외하고 제작합니다.
+P34|Drone Movement Implementation| 2 |높음| 드론의 3차원 '이동'을 구현합니다. + (변경) 이동에 맞게 자연스럽게 드론이 기울어지는 것도 반영합니다. 
+P35|Drone Animation Implementation| 2 |낮음| 드론의 이동 동작에 맞는 애니메이션을 구현합니다.
+P36|Drone Firing Attack Implementation | 1 |중간| 드론이 화면의 정중앙을 향해 발사체를 발사하는 동작을 구현합니다. 잔여 탄알 수의 개념, 장전의 개념도 함께 구현합니다. 발사 시 그에 맞는 음성 효과도 추가합니다. (구체적으로는, 드론 자체의 동작보다는 발사체가 스폰되어 빠르게 조준점을 향해 날아가는 기능을 구현합니다. 발사체는 레이저로 정의합니다. 따라서 레이저 장애물을 구현하는 페어에서 해당 작업을 높은 우선순위로 이르게 작업합니다.)
+P37|Reflect Laser Obstacle and Interactable Object in Tutorial Map | 1 |낮음| 다른 페어에서 완성한 레이저 장애물과 상호작용 가능 물체를 튜토리얼 맵에 옮겨와 적절히 배치합니다. 
+
+<br/>
+
+### Pair 2 백로그
+|코드|백로그|소요 시간|우선순위|설명|
+|:--:|:-----|:-----:|:-----:|:---|
+P38|Main Map Setting (2) Build Laser Obstacle| 1 |높음| 레이저 장애물 오브젝트를 만듭니다. 
+P39|Main Map Mission Planning| 2.5 |중간| 메인 맵 미션 구성 행위를 명확히 정의합니다.
+P40|Main Map Setting (1) Construct Building| 3 |중간| 건축 모듈을 기반으로 미션 행위를 온전히 수행 가능한 건물을 제작합니다.
+P41|Main Map Setting (3) Build Interactable Object| 0.25 |높음| 상호작용 가능 물체를 불러오거나 만듭니다. 
+P42|Main Map Setting (4) Build Enemy NPC | 2 |높음| 적 NPC 오브젝트를 불러오거나 만듭니다. 동작에 맞는 애니메이션도 포함되도록 합니다.
+P109|Main Map Setting (1.5) Additional Asset Implementation| 2 |중간| 컨셉 강화를 위한 추가 건축 요소 에셋을 제작합니다. 추가적인 Asset의 예시: (1) 파손된(드론이 지나갈 수 있는 구멍이 뚫린) 벽, 파손된 바닥. / (2) 모듈에 없는 형태의 복도(e.g. 모듈에 있는 T자형 복도에는 벽에 문이 존재하지 않는데, T자형 복도를 이루는 각 칸에 문이 달려 있는 object가 필요하면 만들어야 함) / (3) 모듈에 없는 형태의 방(e.g. 한 방에 문이 3갈래로 나 있는 경우. 모듈에는 양쪽에 문이 나 있는 경우만 제공)
+P114|Main Map Setting (2.5) Laser Related User Guide Update | 0.25 |낮음| 레이저 관련 초기 설정에 대한 유저 가이드를 작성해 깃헙 레포 readme.md에 반영합니다. (11.04. 확인 결과 자동 설정되는 것으로 확인되어 해당 태스크 종결. readme.md에 미반영)
+P43|Main Map Setting (5) Place Objects in Map | 2 |낮음| 맵에 상기 레이저 장애물, 상호작용 가능 물체, 적 NPC를 배치합니다.
+
+<br/>
+
+---------------------------------
+
+<br/>
+
+
+# 스프린트 2 킥오프 미팅 전 숙지 사항
+## 스프린트 2부터 추가되는 내용
+* 디자인 패턴 도입이 시작되므로 관련 내용 리서치 및 숙지 필요
+* 페어 프로그래밍 요구사항 조정에 따른 테스크별 페어프로그래밍 여부 할당 & 소요시간 변경 예정되어 있으므로 스프린트 킥오프 이후 11/7(목) 첫 스크럼 전까지 킥오프 때 정해진 각 페어가 할당 태스크에 대한 상기 내용 준비해 공유 필요
+
+<br/>
+
+---------------------------------
+
+<br/>
+
+# 미팅 기록
+![image](https://github.com/user-attachments/assets/7539e910-4a5a-4950-a46d-c1d5682c127a)
+
+<br/>
+
+---------------------------------
+
+<br/>
+
+# 다음 스프린트 백로그에 대한 조정 논의
 ## 리뷰 미팅 전 다음 스프린트 백로그 진행 계획
 ### 드론 기초 동작 구현
 |코드|백로그|소요 시간|우선순위|설명|
@@ -153,22 +242,3 @@ P61 | Destruction sound (NPC, Laser, Drone) | 1.5 |낮음| 장애물/NPC의 체�
 P62 | Destruction particle (NPC, Laser, Drone) | 1.5 |낮음| 장애물/NPC의 체력이 0 이하로 감소 시 파괴될 때 파괴 파티클 효과를 재생합니다.
 
 <br/>
-
----------------------------------
-
-<br/>
-
-
-# 스프린트 2 킥오프 미팅 전 숙지 사항
-## 스프린트 2부터 추가되는 내용
-* 디자인 패턴 도입이 시작되므로 관련 내용 리서치 및 숙지 필요
-* 페어 프로그래밍 요구사항 조정에 따른 테스크별 페어프로그래밍 여부 할당 & 소요시간 변경 예정되어 있으므로 스프린트 킥오프 이후 11/7(목) 첫 스크럼 전까지 킥오프 때 정해진 각 페어가 할당 태스크에 대한 상기 내용 준비해 공유 필요
-
-<br/>
-
----------------------------------
-
-<br/>
-
-# 미팅 기록
-![image](https://github.com/user-attachments/assets/7539e910-4a5a-4950-a46d-c1d5682c127a)
