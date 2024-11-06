@@ -66,7 +66,7 @@
                 * 생성자가 private으로 설정되어 외부에서의 생성자 호출 방지. 
                 * 생성자 대신 getInstance()를 가져오게 해서 유일하게 존재하도록 보장.
                 * 멀티 스레드 환경에서 문제 발생하므로 유의
-                    * synchronized 등으로 Double-check하거나 / volatile 키워드 사용하는 방법 등으로 해결
+                    * synchronized 등으로 조건을 Double-check하거나 / volatile 키워드 사용하는 방법 등으로 해결
         * Structural patterns
         * Behavioral patterns
 
