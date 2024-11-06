@@ -63,12 +63,12 @@ P63 | Main BGM Implementation to Camera | 0.25 |낮음| 카메라에 배경음�
 ### 스크럼 회의 일정 안내
 |회의|일자|요일|시간|방식|비고|
 |:-:|:--:|:--:|:--:|:--:|:--|
-Scrum Meeting (1) | 11/07/2024 | 목 | 오후 10시 |  | 
-Scrum Meeting (2) | 11/09/2024 | 토 | 오후 10시 |  | 
-Scrum Meeting (3) | 11/11/2024 | 월 | 수업 종료 후 |  | 
-Scrum Meeting (4) | 11/14/2024 | 목 | 오후 10시 |  | 
-Scrum Meeting (5) | 11/16/2024 | 토 | 오후 10시 |  | 
-Sprint 2 Review Agenda Setting | 11/18/2024 | 월 | 수업 종료 후 |  | 
+Scrum Meeting (1) | 11/07/2024 | 목 | 오후 10시 | 비대면 | 
+Scrum Meeting (2) | 11/09/2024 | 토 | 오후 10시 | 비대면 | 
+Scrum Meeting (3) | 11/11/2024 | 월 | 수업 종료 후 | 대면 | 
+Scrum Meeting (4) | 11/14/2024 | 목 | 오후 10시 | 비대면 | 
+Scrum Meeting (5) | 11/16/2024 | 토 | 오후 10시 | 비대면 | 
+Sprint 2 Review Agenda Setting | 11/18/2024 | 월 | 수업 종료 후 | 대면 | 
 * 전원 참석 가능한지 확인 부탁드립니다.
 
 <br/>
