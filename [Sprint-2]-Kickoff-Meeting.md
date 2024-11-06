@@ -101,7 +101,7 @@ P54 | Enemy Implementation (3) Stage 2 - Fight with Player | 3 |높음| 적 NPC�
 
 <br/>
 
-### Pair 2 (박세현, 이민재)
+### Pair 2 (OOO, OOO)
 > 전체 구성원 검토 대상 백로그: <br/>
 > 수정된 백로그:  <br/>
 > 추가된 백로그: <br/>
