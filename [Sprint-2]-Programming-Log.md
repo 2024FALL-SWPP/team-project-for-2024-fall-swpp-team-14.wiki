@@ -13,5 +13,5 @@ PP|Pair|김OO, 이OO|P01|10/24/2024|10/24/2024|2|Online|5a9db19|[링크](http://
 |:-----:|:-:|:---------|:--------:|:----:|:---:|:------:|:--:|:-------------:|:-----------:|:--------|
 PP|Pair|박세현, 이민재|P118|11/06/2024|11/06/2024|1.5|302-311-1|553b12b|[링크](https://drive.google.com/file/d/15ElTfKdMK2OS7Ddb4ii8yNHY8PkLhe4q/view?usp=share_link)|레이저 장애물 및 비밀번호 정보 맵에 추가
 개인|Driver|오하준|P57|11/07/2024|11/07/2024|0.25|집|56167de|-|십자 조준선 추가
-PP|Pair|박세현, 이민재|-|11/07/2024|11/07/2024|3|관정 스터디룸, 할리스 서울대입구역점|c7cb41b|[링크](https://drive.google.com/file/d/1nIq09F78WhQ0CB6EEUVb6ypYZ0w4gQF8/view?usp=share_link)|Scene에 적을 생성해주는 오브젝트 추가
+PP|Pair|박세현, 이민재|P126|11/07/2024|11/07/2024|3|관정 스터디룸, 할리스 서울대입구역점|c7cb41b|[링크](https://drive.google.com/file/d/1nIq09F78WhQ0CB6EEUVb6ypYZ0w4gQF8/view?usp=share_link)|Scene에 적을 생성해주는 오브젝트 추가
 PP|Pair|박세현, 이민재|P52|11/07/2024|11/07/2024|1.5|할리스 서울대입구역점|c7cb41b|[링크](https://drive.google.com/file/d/1p0Lv6Eu7OKMW2F0MRZMlMbvCbCJLvw6S/view?usp=share_link)|경보 Base단계 추가
