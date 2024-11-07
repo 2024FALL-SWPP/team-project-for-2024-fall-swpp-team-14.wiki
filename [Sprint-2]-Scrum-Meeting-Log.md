@@ -43,7 +43,9 @@
 ### Pair 1 백로그
 |분류|Driver|코드|백로그|소요 시간|우선순위|설명|
 |:--:|:----:|:--:|:-----|:-----:|:-----:|:---|
-| | | P118 | Main Map Setting (5.5) Additional Implementation| 1 |중간| 시나리오의 필요에 따라 메인 맵에 레이저 장애물을 추가로 배치합니다. 또한, P58의 상호작용에서 사용할 비밀번호를 플레이어가 찾을 수 있도록 메인 맵 내에 관련 에셋을 배치해야 합니다.
+| PP | - | P118 | Main Map Setting (5.5) Additional Implementation| 1 |중간| 시나리오의 필요에 따라 메인 맵에 레이저 장애물을 추가로 배치합니다. 또한, P58의 상호작용에서 사용할 비밀번호를 플레이어가 찾을 수 있도록 메인 맵 내에 관련 에셋을 배치해야 합니다.
+| PP | - | P52 | Enemy Implementation (1) Base - Patrol | 3 |높음| 적 NPC의 기본 상태 행위를 구현합니다. 일정한 경로를 순찰하거나, 제자리에서 경비하도록 합니다. 구현의 단순함을 위해 순찰 경로는 직선으로만 제한합니다. 만약 상위 경보 단계에서 하향되었을 경우, 본래 순찰 경로 혹은 경비 위치로 다시 복귀합니다.
+
 
 <br/>
 
@@ -57,21 +59,35 @@
 
 ## Pair 1(박세현, 이민재) 작업 내용 공유
 > P118 완료 여부 확인 필요. 아직 PR 올라오지 않은 것으로 확인됨. + 예상 시간보다 더 소요된 이유 파악하기.<br/>
-* 작업 내용을 불릿 포인트 형태로 기록합니다.
+> P52 완료 여부 확인 필요. <br/>
+* P118이랑 P52랑 한 브랜치에서 작업했는데, 둘 다 완료는 했으나 PR 아직 안올린 상황. 내일까지 PR하기로 하고, 내일 리뷰 및 머지 진행. 
+* 추가 태스크 발생의 건: 일단 베이스 패트롤 구현을 위해 적들을 배치한 후 움직임을 구현해야 하는데, 원래는 디자인 패턴 이전에는 우선 맵 상에서 이 로봇들의 위치를 우선 두고 움직임 예상하며 naive하게 접근했다가, 적 개체를 비활성 / 순찰 / 작업 중 등 다양한 상태로 나누어 빌더를 만들고 게임 오브젝트 에네미_제네레이터를 만들어 빌더를 활용해 적을 생성하고, 어떤 적을 어디에 생성할 지 관리하는 방향으로 디자인 패턴 적용을 해보려 하다보니, 이를 총괄하는 스크립트를 작성하는 과정에서 어떤 구조로 적 개체 상속 시킬지 코드 구조 짜고 하느라 시간을 3시간 정도 소모되었고, 베이스 패트롤은 1.5만에 잘 마무리됨. 
+    * 추가 태스크로 Unexpected 건으로 생성해야 할듯한데, Design Pattern Implementation - EnemyGenerator 태스크로 명명하고, 소요시간 3으로 잡고, 우선순위를 높음으로 설정해서 추가. 
+
 <br/>
 
 ## Pair 2(오하준, 편예빈) 작업 내용 공유
 > P117 대신 스케줄 상 더 후반부에 위치한 P57을 우선 개인작업으로 진행한 것에 대해 순서 변경 관련 이유 파악하기.<br/>
 * [Pull Request No.7 Chore: .gitignore 적용](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/7)을 통해 지난 스프린트 마감 때 해결된 줄 알았던 Unity VCS 사용 관련 호환성 에러 이슈를 해소함. 
     * (11.07. PM review + Merge 진행 완료)
-* 작업 내용을 불릿 포인트 형태로 기록합니다.
+* 상호작용 구현(P58)을 위해 사전 작업 차원에서 우선 P57을 더 먼저 착수함. P57은 완료함. 다만 PR은 58까지 진행 후 올릴 예정. 
+    * P58은 내일 오전에 작업할 예정. 
+* [오하준] P58 이후 P117의 경우에는 상호작용 우선 작업해보고 진행할 예정. 
+* [편예빈] 불참으로 작업 계획 확인 불가. 
 <br/>
 
 ## 기타 논의 필요 사항
-* 기타 논의 사항을 기록합니다.
+* [페어 1] LF vs CLRF vs Windows 작업 - 엔터의 인코딩 결정 방식 상의 이슈 발생
+    * 에러 발생하지는 않을 것으로 보여서 우선 그냥 진행하기로
+* [페어 1]첨부파일 용량 초과 우려 문제
+    * remote: warning: See https://gh.io/lfs for more information. remote: warning: File Library/ArtifactDB is 64.00 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB remote: warning: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com/. To https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14.git    553b12b0..c7cb41b4  map_laser -> map_laser
+    * 우선 리서치 결과 100MB 이상일 경우 에러 발생하는 것으로 파악되어 우선 유지. 
+    * 라이브러리 폴더에 있는 거라 구글 공용 드라이브를 통한 백업은 좀 힘들 것 같음. 대신 추후 GitHub LFS 사용 필요할지도. 
 <br/>
 
 ## 미팅 사진
+![image](https://github.com/user-attachments/assets/2160d69a-14aa-483f-b567-45293aa94855)
+![image](https://github.com/user-attachments/assets/3fd54de0-9f85-47e2-a04c-5776e39a4221)
 
 <br/>
 
