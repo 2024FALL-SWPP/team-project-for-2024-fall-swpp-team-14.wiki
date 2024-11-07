@@ -171,10 +171,18 @@ P60 | NPC Death and destroy | 0.5 |중간| NPC의 체력이 0 이하로 감소 �
 P61 | Destruction sound (NPC, Laser, Drone) | 1 |낮음| 장애물/NPC의 체력이 0 이하로 감소 시 파괴될 때 파괴 효과음을 재생합니다.
 P62 | Destruction particle (NPC, Laser, Drone) | 1 |낮음| 장애물/NPC의 체력이 0 이하로 감소 시 파괴될 때 파괴 파티클 효과를 재생합니다.
 P63 | Main BGM Implementation to Camera | 0.25 |낮음| 카메라에 배경음악 소스를 포함, 재생하여 게임 시작 시부터 배경음악이 들리도록 합니다. <U>논의에 따라, 게임 초기 화면 및 메뉴 화면에서 들리는 배경음악과, 맵 내에 들어갔을 때의 배경음악을 다르게 할 수 있습니다.<U/>
+P120 | Drone Laser Color Change | 0.25 |낮음| 드론의 적 NPC 및 레이저 장애물과 레이저 색깔이 다르도록 발사체 색깔을 변경합니다.
+
+
+### Sprint3 추가 백로그
+|코드|백로그|소요 시간|우선순위|설명|
+|:--:|:-----|:-----:|:-----:|:---|
+P121 | Tutorial Map Update | 1.5 |중간| 튜토리얼 맵에 상호작용 구현 내용을 추가로 반영합니다. 또한, 적 NPC 구현 내용도 불러옵니다. 이를 바탕으로 튜토리얼 맵의 오브젝트 배치를 조정합니다.
 
 <br/>
 
 # Meeting Log
 ## Meeting Photo
+![image](https://github.com/user-attachments/assets/32e6a40d-7d01-4c18-b76d-cf31ea88f27f)
 
 <br/>
