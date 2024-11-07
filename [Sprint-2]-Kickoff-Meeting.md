@@ -125,8 +125,9 @@ Sprint 2 Review Agenda Setting | 11/18/2024 | 월 | 수업 종료 후 | 대면 |
 ## Reviewing Schedule
 ![image](https://github.com/user-attachments/assets/2ebe6bb3-d124-4f1b-a6cd-eb38d1983596)
 * 개인 일정 상 업데이트가 없는지 확인 부탁드립니다. 
-( [박세현님] 11.12 과제 1개 더 있고, 11.19 과제 1개 더 추가. (구글 캘린더에는 반영 완료) => 스프레드시트 반영 필요.)
+    * [박세현님] 11.12 과제 1개 더 있고, 11.19 과제 1개 더 추가. (구글 캘린더에는 반영 완료) => 스프레드시트 반영 필요.
 ==> 수정 후 이미지 아래 첨부.
+![image](https://github.com/user-attachments/assets/c5c1daf2-1ceb-44f7-90b3-29a6eff8e58d)
 
 <br/>
 
