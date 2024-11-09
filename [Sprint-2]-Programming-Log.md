@@ -15,7 +15,7 @@ PP|Pair|박세현, 이민재|P118|11/06/2024|11/06/2024|1.5|302-311-1|553b12b|[�
 개인|Driver|오하준|P57|11/07/2024|11/07/2024|0.25|집|56167de|-|십자 조준선 추가
 PP|Pair|박세현, 이민재|P126|11/07/2024|11/07/2024|3|관정 스터디룸, 할리스 서울대입구역점|c7cb41b|[링크](https://drive.google.com/file/d/1nIq09F78WhQ0CB6EEUVb6ypYZ0w4gQF8/view?usp=share_link)|Scene에 적을 생성해주는 오브젝트 추가
 PP|Pair|박세현, 이민재|P52|11/07/2024|11/07/2024|1.5|할리스 서울대입구역점|c7cb41b|[링크](https://drive.google.com/file/d/1p0Lv6Eu7OKMW2F0MRZMlMbvCbCJLvw6S/view?usp=share_link)|경보 Base단계 추가
-PP|Pair|오하준, 편예빈|P58|11/08/2024| - |2.75|관정 스터디룸| b6a806f |[링크](https://drive.google.com/file/d/18Txznhlf1ezqSVsNYJc76Gi-CgdHEl-v/view?usp=sharing)|컴퓨터 상호작용 구현: 발광 효과, 시야 조정
+PP|Pair|오하준, 편예빈|P58|11/08/2024| 11/08/2024 |2.75|관정 스터디룸| b6a806f |[링크](https://drive.google.com/file/d/18Txznhlf1ezqSVsNYJc76Gi-CgdHEl-v/view?usp=sharing)|컴퓨터 상호작용 구현: 발광 효과, 시야 조정 (작업중)
 PP|Pair|박세현, 이민재|P53|11/08/2024|11/08/2024|3.75|관정 스터디룸|23bbd98|[링크](https://drive.google.com/file/d/1cl5g3zBtBWtzoIdcBXLV5hoqBNahPiYY/view?usp=drive_link)|경보 1단계 추가 (작업 중)
 개인|Driver|편예빈|P55|11/09/2024|11/09/2024|1|집|32ae805|-|레이져 접촉 시 드론 HP 감소 구현
 PP|Pair|박세현, 이민재|P53|11/09/2024|11/09/2024|3|커피빈 서울대입구역점|a0963b5|[링크](https://drive.google.com/file/d/1XG8RpZQw-xXWMQZpMMejw9idEi_Ma95t/view?usp=share_link)|경보 1단계 추가
