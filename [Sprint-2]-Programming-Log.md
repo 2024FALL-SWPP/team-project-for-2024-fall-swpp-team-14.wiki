@@ -19,3 +19,4 @@ PP|Pair|오하준, 편예빈|P58|11/08/2024| - |2.75|관정 스터디룸| b6a806
 PP|Pair|박세현, 이민재|P53|11/08/2024|11/08/2024|3.75|관정 스터디룸|23bbd98|[링크](https://drive.google.com/file/d/1cl5g3zBtBWtzoIdcBXLV5hoqBNahPiYY/view?usp=drive_link)|경보 1단계 추가 (작업 중)
 개인|Driver|편예빈|P55|11/09/2024|11/09/2024|1|집|32ae805|-|레이져 접촉 시 드론 HP 감소 구현
 PP|Pair|박세현, 이민재|P53|11/09/2024|11/09/2024|3|커피빈 서울대입구역점|-|[링크](https://drive.google.com/file/d/1XG8RpZQw-xXWMQZpMMejw9idEi_Ma95t/view?usp=share_link)|경보 1단계 추가
+PP|Pair|박세현, 이민재|P54|11/09/2024|11/09/2024|2.25|커피빈 서울대입구역점|-|[링크](https://drive.google.com/file/d/1k5G8xFFKxHV4G9YZz5cTjPeTl4Xtn4u9/view?usp=share_link)|경보 2단계 추가
