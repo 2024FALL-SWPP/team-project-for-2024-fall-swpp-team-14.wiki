@@ -20,4 +20,6 @@ PP|Pair|박세현, 이민재|P53|11/08/2024|11/08/2024|3.75|관정 스터디룸|
 개인|Driver|편예빈|P55|11/09/2024|11/09/2024|1|집|32ae805|-|레이져 접촉 시 드론 HP 감소 구현
 PP|Pair|박세현, 이민재|P53|11/09/2024|11/09/2024|3|커피빈 서울대입구역점|a0963b5|[링크](https://drive.google.com/file/d/1XG8RpZQw-xXWMQZpMMejw9idEi_Ma95t/view?usp=share_link)|경보 1단계 추가
 PP|Pair|박세현, 이민재|P54|11/09/2024|11/09/2024|2.25|커피빈 서울대입구역점|a0963b5|[링크](https://drive.google.com/file/d/1k5G8xFFKxHV4G9YZz5cTjPeTl4Xtn4u9/view?usp=share_link)|경보 2단계 추가
+개인|Driver|오하준|P117|11/10/2024|11/11/2024|2.5|집|bc9922d|-|마우스 좌우 이동에 따른 회전(+드론의 관성 관련, 벽 뚫는 현상 관련 버그 수정)
+개인|Driver|오하준|P56|11/10/2024|11/11/2024|0.25|집|bc9922d|-|카메라가 드론을 따라가도록 함
 PP|Pair|오하준, 편예빈|P58|11/11/2024|11/11/2024|2.5|카페드림 300동점|171381e|[링크](https://drive.google.com/file/d/1B67ReO1ThqE80oXMU502KTlmb8m8jy_D/view?usp=sharing)|컴퓨터 상호작용시 컨트롤 중지, 비밀번호 UI 구현 (작업중)
