@@ -31,4 +31,4 @@ PP|Pair|오하준, 편예빈|P58|11/13/2024|11/14/2024|2.75|302동 3층|88ba137|
 개인|Driver|편예빈|P60|11/14/2024|11/14/2024|0.5|집|2e63dab|-|적의 죽음 이벤트 트리거와 시체 사라지는 것 구현
 개인|Driver|오하준|-|11/14/2024|11/15/2024|0.75|집|77bf9c9|-|튜토리얼 맵 렌더링 오류 수정
 개인|Driver|오하준|-|11/15/2024|11/15/2024|0.75|집|c4c7f6a|-|튜토리얼 맵에 collider 추가
-PP|Pair|박세현, 이민재|P128|11/15/2024|11/15/2024|1.5|관정 앞 벤치|-|[링크](https://drive.google.com/file/d/1ZaLU4BO6tO-q_XRPQs0tt_Ksyo_OMowC/view?usp=drive_link)|적 조준방향 상하 조정 방법 탐색
+PP|Pair|박세현, 이민재|P128|11/15/2024|11/15/2024|1.5|중앙도서관 앞 벤치|-|[링크](https://drive.google.com/file/d/1ZaLU4BO6tO-q_XRPQs0tt_Ksyo_OMowC/view?usp=drive_link)|적 조준방향 상하 조정 방법 탐색
