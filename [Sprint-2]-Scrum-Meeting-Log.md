@@ -428,6 +428,8 @@
 <br/>
 
 ## 기타 논의 필요 사항
+![image](https://github.com/user-attachments/assets/5ec03078-5481-4ce2-aae1-285b5404d1bb)
+* [PR11 리뷰] 플레이 기획 상의 드론 사이즈 조정 이슈 논의 필요
 * 기타 논의 사항을 기록합니다.
 <br/>
 
