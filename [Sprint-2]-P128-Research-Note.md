@@ -37,7 +37,7 @@ Pose mode에서 아래 두 개의 객체를 선택하여 수정하면 됨.<br/><
 적 NPC의 팔 각도 지정 : Pose>root>pelvis>spine_01>spine_02>spine_03>clavicle_l<br/>
 총 자체의 위치 지정 : Pose>root>ik_hand_root>ik_hand_gun<br/><br/>
 적 NPC의 손과 총이 Armature 상에서 서로 link되지 않았지만, 두 Armature 객체를 동시 선택한 다음 rotation을 하면 팔 전체가 잘 회전하는 것을 확인함.<br/>
-이를 이용해 Keyframe을 만들고 사용하면 될 것이라 생각함.<br/>
+이를 이용해 Keyframe을 만들고 FBX 형식으로 Export하여 사용하면 될 것이라 생각함.<br/>
 
 ## 소요 시간 예측
 Blender를 사용해 팔의 각도를 수정하여 사용하는 경우 2시간 정도로 예상됨.
