@@ -23,4 +23,21 @@
 <br/>
 
 # 리서치 내용
-여기에 리서치 내용을 입력해주세요
+## 구현 방법
+* 팔이 상하 방향으로 향한 Animation Asset 찾기<br/>
+에셋 포즈 중 팔이 위 방향으로 향한 Animation은 있으나, 팔이 아래 방향으로 향한 Animation을 찾기 힘든 상황임.<br/>
+적절한 자세를 가진 Animation Asset을 찾을 수 있다면 가장 빠른 해결책이 될 것으로 예상됨.<br/>
+
+* Unity 코드 내에서 LateUpdate로 각도를 매 프레임마다 지정해주는 방법<br/>
+객체의 Spine 내에 LateUpdate를 사용한 코드를 넣으면 팔의 각도를 지정할 수 있으나, 왼팔과 머리가 같이 축을 중심으로 회전함.<br/>
+각도가 위/아래 방향으로 30도 이상 회전하면 머리가 몸을 뚫는 등 기존의 발사체 각도로 인한 문제보다 더욱 어색함.<br/>
+
+* Blender로 FBX Animation 파일 수정하기<br/>
+Pose mode에서 아래 두 개의 객체를 선택하여 수정하면 됨.<br/><br/>
+적 NPC의 팔 각도 지정 : Pose>root>pelvis>spine_01>spine_02>spine_03>clavicle_l<br/>
+총 자체의 위치 지정 : Pose>root>ik_hand_root>ik_hand_gun<br/><br/>
+적 NPC의 손과 총이 Armature 상에서 서로 link되지 않았지만, 두 Armature 객체를 동시 선택한 다음 rotation을 하면 팔 전체가 잘 회전하는 것을 확인함.<br/>
+이를 이용해 Keyframe을 만들고 사용하면 될 것이라 생각함.<br/>
+
+## 소요 시간 예측
+Blender를 사용해 팔의 각도를 수정하여 사용하는 경우 2시간 정도로 예상됨.
