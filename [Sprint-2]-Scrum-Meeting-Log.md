@@ -447,6 +447,8 @@
 > [PR11 하준님 개인 작업 PR] Merge 완료<br/>
 > [PR13 상호작용 PR] 민재님, 세현님 일요일 내에 테스트 및 리뷰 진행 대기 중 <br/>
 > [예빈님 개인 작업 PR] PR이 예상과 달리 금일 내에 올라오지 않음 확인. 그러나 [하준님 내비게이션 및 리뷰는 슬랙에서 확인 완료](https://drive.google.com/file/d/1JPRvf2wpE919MXQU_cSiiIm8YfEGLU7S/view?usp=sharing). 해당 내용은 PR 업로드 시 하준님이 댓글로 다시 한번 멘션 및 주요 내용 요약 업로드 필요.<br/>
+> 미팅 사전 확인 시 예빈님 프로그래밍 로그 백로그와 설명 불일치 확인되어 스케줄 업로드할 수 없었음. 확인 필요. <br/>
+![image](https://github.com/user-attachments/assets/955dd47d-4d9a-4731-b8d7-0f2213b21a00)
 * 예빈님 개인 작업 PR 업로드 지연 사유 확인
 * 예빈님 각 태스크 완료 상황 확인(P55, 59~62)
 
