@@ -12,7 +12,7 @@
 <br/>
 
 ### 디자인 패턴 공유 내용 종합
-* Design Patterns 1 (Week 11)
+* Design Patterns
     * 의미) Code-level에서 어떻게 Architecture를 디자인해 재사용성을 높이고, 버그를 줄일 수 있는가
         * 코딩하다보면 나오는 반복적인 문제들(재사용성, 버그, 보안 이슈 등)과 해결방안에 대한 Set
     * **OOP를 위한 SOLID 디자인 원칙**
