@@ -257,10 +257,9 @@ P77 | UI Implementation (5) Stage Clear Screen | 1 |낮음| 플레이어가 현�
 P78 | UI Implementation (6) Map Clear Screen | 1 |낮음| 플레이어가 현재 수행하던 미션을 성공했을 경우, 그 미션이 해당 맵의 최종 미션일 때, 인게임 카메라는 유지하되, 인게임 UI는 사라지고 맵 클리어를 안내하는 UI가 제공됩니다. 맵 클리어 UI에는 메뉴 화면으로 돌아가기 버튼을 제공합니다. 메뉴 화면으로 돌아가기 선택 시 맵에서 벗어나 메뉴 화면으로 이동합니다. 
 P121 | Tutorial Map Update (NPC implementation application) | 1.5 | 중간 | 튜토리얼 맵에 적 NPC 구현 내용을 반영합니다. 이를 바탕으로 튜토리얼 맵의 오브젝트 배치를 조정합니다.
 P131 | NPC Firing Sound | 1 | 낮음 | 적NPC가 발사체를 발사할 때에 효과음을 추가합니다. 드론의 발사 소리와 조금 다르게 톤이 다른 발사 소리로 구현합니다.
-P132 | Debugging (1) NPC Death Animation Wall Pass-through | 시간 | 우선순위 | [PR16에서 확인된, 적NPC의 죽음 이벤트 애니메이션에서 적 개체가 누우면서 벽을 통과하는 문제를 해소합니다.](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/16#issuecomment-2482213943)
 P134 | Interacting Server Indication in Main Map | 시간 | 우선순위 | 메인 맵 내 2층 서버실에 상호작용 대상 서버(가장 안쪽)이 상호작용 가능 대상임을 알 수 있게 하도록, 벽면에 화살표를 붙이는 등의 표식을 추가하는 형태로 구현합니다. 
-P136 | Debugging (2) Interaction Wrong Input Handling | 시간 | 우선순위 | [PR16에서 확인된, 상호작용 진행 시 비밀번호를 잘못 입력한 경우, 이를 초기화하지 못하는 버그를 합니다.](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/16#issuecomment-2482122031) 상호작용을 성공적으로 하지 못할 경우, ESC키를 통해 상호작용 화면에서 벗어났을 때, 화면을 초과하는 텍스트는 보이지 않게 수정합니다. 또한, 아직 상호작용을 해당 물체에 성공한 적이 없다면, 상호작용 화면 진입시마다 입력 값을 초기화하여 처음부터 다시 입력할 수 있도록 합니다. 
-P137 | Debugging (3) Laser Dot Damage Implementation | 시간 | 우선순위 | [PR16에서 확인된, 레이저 장애물을 드론이 접촉할 때, 소량의 지속 데미지(도트 데미지)가 드론에 가해지도록 수정합니다.](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/16#issuecomment-2482213943)
+P132 | Debugging (1) Interaction Wrong Input Handling | 1.5 | 중간 | [PR16에서 확인된, 상호작용 진행 시 비밀번호를 잘못 입력한 경우, 이를 초기화하지 못하는 버그를 해결합니다.](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/16#issuecomment-2482122031) 4자리 이상의 입력이 들어오면, 더이상 입력을 받지 않도록 수정합니다. 또한, 비밀번호 입력 안내 문구를 추가하고, backspace를 통한 삭제 및 ESC를 통한 상호작용 화면 탈출 관련 안내를 제공합니다. 
+P136 | Debugging (2) Laser Dot Damage Implementation | 1 | 중간 | [PR16에서 확인된, 레이저 장애물을 드론이 접촉할 때, 소량의 지속 데미지(도트 데미지)가 드론에 가해지도록 수정합니다.](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/16#issuecomment-2482213943)
 P138 | Drone Death Implementation | 1.5 | 낮음 | 플레이어 드론 개체의 잔여 HP가 0 이하로 감소할 경우 드론에 적절한 효과음, 파티클 효과, 애니메이션(중력 켜기) 등을 부여하여 드론이 파괴되었음을 시각화합니다. (드론을 사라지도록 하지는 않습니다.)
 
 <br/>
@@ -276,6 +275,7 @@ P82 | UI Implementation (3.4) In-game screen left ammo | 1 |높음| 인게임 �
 P83 | UI Implementation (7) Tutorial Mission UI | 3 |높음| 튜토리얼 맵 선택 시, 해당 맵의 최종 미션이 아니라면, 스테이지 클리어 화면을 활용하지 않고, 스테이지를 클리어(미션을 성공)할 때마다, 인게임 UI가 가리지 않는 적정 위치(화면 중앙 상단)에 현재 미션을 클리어했음을 안내하며, 다음 미션을 수행하도록 독려하는 텍스트 문구 형태와, 미션 성공 효과음을 제공하는 형태의 간소화된 UI를 제공합니다. (인게임 UI 좌측 상단 미션 부분은 적절히 업데이트가 병행되어야 합니다.) + 이미지 등을 활용해 사용자 편의성을 높입니다. 
 P130 | NPC Firing Direction Change Animation | 2 | 낮음 | 적 NPC가 플레이어를 공격할 때, 플레이어의 고도가 적NPC보다 매우 높거나 낮을 경우, 적NPC의 발사체 각도는 변화하지만, 적 NPC의 팔 각도는 변하지 않아 생기는 부자연스러움 이슈가 없도록, 플레이어 드론과 적NPC 사이의 각도가 일정 정도로 높거나 낮을 때에 적NPC의 발사체 발사 자세의 팔 각도가 변화하도록 애니메이션 및 NPC 개체 내 발사체 발사 위치를 조정합니다. [구체적인 구현 내용은 P128번 리서치 노트를 참고합니다.](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-2%5D-P128-Research-Note)
 P133 | Main Map Fix (Adding objects to fix bug in PR11 + Object Collider Passthrough Bug in PR16) | 2 | 낮음 | [메인 맵의 1층 광장에서, 드론이 적재물들 뒤로 돌아서 적 개체들의 시야를 피해 가지 못하고 딱맞게 끼여서 앞으로 잘 나가지 못하는 문제](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/11#issuecomment-2478109702)를 해결하기 위한 [맵 내 객체 조정을 진행합니다.](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-2%5D-Scrum-Meeting-Log#%EA%B8%B0%ED%83%80-%EB%85%BC%EC%9D%98-%ED%95%84%EC%9A%94-%EC%82%AC%ED%95%AD-4), [1층 레이저 방에서 노트북 방으로 가는 문(서버 object들로 막혀 있는 것)의 collider가 문의 위쪽 부분에는 적용되어 있지 않아 벽을 뚫고 드론이 이동하는 문제](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/16#issuecomment-2482243008)를 해결하기 위한 수정 작업을 진행합니다.
+P137 | Drone HP Deduction Sound | 1 | 낮음 | 드론의 HP가 감소할 때, 효과음을 발생시킵니다. 효과음은 금속이 부딪치는 소리 위주로 찾아 적용합니다. (작업자의 재량에 맡겨 후보를 슬랙에 공유해주세요.)
 
 <br/>
 
