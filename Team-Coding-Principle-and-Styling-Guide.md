@@ -41,3 +41,10 @@ Feat: 드론의 3차원 이동 구현
     * PR description : 해당 PR이 다루는 백로그 넘버 + 한줄 설명
     * 브랜치 이름 : Commit Convention과 같이 카테고리 사용(ex. feat/~)
     * PR 리뷰: 수정할 사항 없어도 한 줄 의견은 남기기
+
+* PR 관련 코멘트 내용 합의
+    * [합의 회의록 원본 확인하기](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-2%5D-Scrum-Meeting-Log#%EA%B8%B0%ED%83%80-%EB%85%BC%EC%9D%98-%ED%95%84%EC%9A%94-%EC%82%AC%ED%95%AD-1)
+    * 개인 작업일 때, Driver 입장: Conflict 날 경우에는 System으로 인한 어쩔 수 없는 Conflict인지, 아니면 코드 기반 변경이라 Conflict를 resolve하는 방법을 따로 챙겨야 하는지 (따로 챙긴다면, Conflict 발생한 해당 코드를 어떻게 수정해서 merge해야 하는지) 안내
+    * 개인 작업일 때, Navigator 입장: 주된 리뷰어라서, 자기 컴퓨터에서 잘 돌아가는지, 기능 구현 잘 되었는지 확인 + 디자인 패턴 등 각 스프린트에 추가된 구성요소 관련 내용 리뷰 (부족하면 수정 요청)
+    * PP일 때, 둘 중 아무나: 디자인 패턴 등 각 스프린트에 추가되는 구성요소 관점에서 어떤 걸 중점으로 구현 했는지 대략적인 설명 + 개인작업 Driver와 같이 Conflict 해소 내용
+    * 전체 대상이라 참여할 때: 테스트 결과랑 기능 구현 중점으로만
