@@ -95,9 +95,11 @@
 
 ## 디자인 패턴 관련 실제 코드 반영 내용
 > 금번 스프린트에 진행된, PR 10, 11, 13, 16에서 정리된 디자인 패턴 관련 내용을 정리합니다. 해당 태스크를 담당한 개인 혹은 페어가 개발을 진행한 후, 작업자가 속한 페어의 내비게이터가 디자인 패턴이 반영된 부분에 대해 요약 서술하여, PR 리뷰 코멘트를 다는 형태로 작업되었습니다.
+
 ### [PR10] Feat: 레이저 장애물 및 비밀번호 정보 맵에 추가, Scene에 적을 생성해 주는 오브젝트 추가, 경보 Base 단계 추가, 경보 1단계 추가, 경보 2단계 추가
 * 원 글 출처 (GitHub PR 코멘트): https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/10#issuecomment-2467365479
 * 원 글 출처 (구글드라이브 문서): https://drive.google.com/file/d/1Pfs3fRnm-s5SdXXPgk3DM5gfNgOr03sW/view?usp=drive_link
+
 EnemyGenerator.cs에서 Builder 패턴을 사용하여 각 Instance의 Attribute를 다룰 수 있도록 하였다. 구체적으로, EnemyBuilder<TBuilder, Tenemy> 형식을 가진 클래스 탬플릿 (Line 113-146)이 존재하며, 각각의 Class에 해당하는 Builder는 탬플릿에 해당하는 Builder와 Enemy Class를 지정하여 사용하는 방식 (Line 148-197)로 구현하여 Builder들 내에서 중복되는 코드를 제거할 수 있었다. <br/>
 
 또한, 모든 코드에 공통되는 내용으로, Class 내 변수들에 Setter/Getter를 사용하고, 변수를 private으로 지정하여 Encapsulation을 구현하고자 하였다. 단, 현재로서는 개발 과정 중 디버깅을 용이하게 하기 위하여 EnemyController에 해당하는 코드들의 경우 일부 변수가 public으로 설정되어 있다. <br/>
