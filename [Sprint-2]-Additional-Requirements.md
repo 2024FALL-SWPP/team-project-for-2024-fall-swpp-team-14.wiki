@@ -140,7 +140,7 @@ InteractionController 의 서브클래스 LaptopController ServerController가 �
 ### [PR16] Feat: P55, 59, 60, 61, 62 드론과 적 NPC의 HP와, NPC 죽음 구현
 * 원 글 출처 (GitHub PR 코멘트): https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/16#issuecomment-2480586167
 
-전반적으로 간단한 작업들이라 현재는 주목할 만한 디자인 패턴은 사용되지 않았습니다.
+전반적으로 간단한 작업들이라 현재는 주목할 만한 디자인 패턴은 사용되지 않았다.
 
 <br/>
 
