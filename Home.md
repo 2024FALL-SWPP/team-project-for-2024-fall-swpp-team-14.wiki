@@ -14,9 +14,9 @@
 # Submissions
 * Sprint 2
     * 2024.11.20. Submission
-        * [Sprint Review Report - Submission in Link (Google Docs)](https://docs.google.com/document/d/1vog4oD2ygXt7sml9IIwRllRW6ogMraBqfstoEx28Wig/edit?usp=sharing)
-        * Sprint Review Report - Submission in File (PDF) : [SWPP_team14_sprint2_0_제출 통합 보고서.pdf](https://github.com/user-attachments/files/17822869/SWPP_team14_sprint2_0_.pdf)
-        * [Sprint Review Files.zip - Submission in Link (Google Drive)](https://drive.google.com/file/d/1NGB8hlg8fjQQ0e40iUZqZYXAzSSyqzcz/view?usp=drive_link)
+        * [Sprint Review Report - Submission in Link (Google Docs)](https://docs.google.com/document/d/1vog4oD2ygXt7sml9IIwRllRW6ogMraBqfstoEx28Wig/edit?usp=drive_link)
+        * Sprint Review Report - Submission in File (PDF) : [SWPP_team14_sprint2_0_제출 통합 보고서.pdf](https://github.com/user-attachments/files/17822899/SWPP_team14_sprint2_0_.pdf)
+        * [Sprint Review Files.zip - Submission in Link (Google Drive)](https://drive.google.com/file/d/1dKarit6ngRHPQds-Fweejxh3nL8nPxz-/view?usp=drive_link)
 * Sprint 1
     * 2024.11.05. Submission
         * [Sprint Review Report - Submission in Link (Google Docs)](https://docs.google.com/document/d/1z-cDldCMZpHALL9iEYjVUdq7DZT8GU-EIJkItVCJgF0/edit?usp=sharing)
