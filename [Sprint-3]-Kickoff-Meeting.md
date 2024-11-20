@@ -96,17 +96,28 @@ Sprint 3 Review Meeting | 12/2/2024 | 월 | 수업 종료 후 | 대면 |
 1. 추가해야할 만한 태스크가 있다면 논의합니다.
 
 <br/>
+
+### 개인 백로그
+> 추가된 백로그: 11.20일 수업 실습 내용 반영 태스크 추가 <br/>
+|코드|백로그|소요 시간|우선순위|설명|
+|:--:|:-----|:-----:|:-----:|:---|
+P145 | PR template and Linter Reflection | 0.5 | 높음 | PR 템플릿 및 린터 추가.
+
+<br/>
+
 ### 공통 백로그
 > 추가된 백로그: Rive.app 사용 결정에 따라 관련 리서치 백로그 추가 <br/>
 |코드|백로그|소요 시간|우선순위|설명|
 |:--:|:-----|:-----:|:-----:|:---|
 P144 | Rive.app study | 2 | 높음 | UI 구현을 위한 솔루션 Rive.app을 개발팀 각자 공유합니다.
 
+<br/>
+
 ### Pair 1 (편예빈, 오하준)
-> 전체 구성원 검토 대상 백로그:  <br/>
-> 교환된 백로그: 기존 페어1 배정 백로그에서 P121 + 134를 페어2로, 페어2에서 P83을 페어 1으로 백로그 교환 결정. <br/>
-> 수정된 백로그: UI implementation 관련 태스크에 Rive.app 사용에 따라 예상 시간을 각 0.5시간 추가 <br/>
-> 추가된 백로그: <br/>
+> 전체 구성원 검토 대상 백로그: 별도 백로그 단위 전체 구성원 검토 없이 평시 슬랙을 통해 자주 공유하고, 기능 개발 완전히 종료 후 main 브랜치 반영 이후 전체 검토<br/>
+> 교환된 백로그: 기존 페어1 배정 백로그에서 P121 + 134를 페어2로, 페어2에서 P83을 페어 1으로 백로그 교환 결정. + P <br/>
+> 수정된 백로그: UI implementation 관련 태스크에 Rive.app 사용에 따라 예상 시간을 각 0.5시간 추가 + P77 명세를 스테이지 클리어 UI가 버튼 형태나 화면 가리는 형태가 아니고, P79의 연장으로 해석해 수정. <br/>
+> 추가된 백로그: 실습 내용 반<br/>
 
 |코드|백로그|소요 시간|우선순위|설명|
 |:--:|:-----|:-----:|:-----:|:---|
@@ -126,7 +137,7 @@ P138 | Drone Death Implementation | 1.5 | 낮음 | 플레이어 드론 개체의
 ### Pair 2 (박세현, 이민재)
 > 전체 구성원 검토 대상 백로그: <br/>
 > 교환된 백로그: 기존 페어1 배정 백로그에서 P121 + 134를 페어2로, 페어2에서 P83을 페어 1으로 백로그 교환 결정. <br/>
-> 수정된 백로그: P73번 명세 변경. 죽음 이벤트 기반 경보 상태 구현이 아닌, 시나리오 상 서버실 내 서버를 통한 상호작용 행위 이후, 일정 시간 이후에 경보 단계를 최상위로 상향하여, 모든 로봇이 게임 종료까지 계속 플레이어 드론을 향해 이동하도록 강제하여, 시나리오 상 탈출 미션에 대한 게임성을 높이고자 함. + UI implementation 관련 태스크에 Rive.app 사용에 따라 예상 시간을 각 0.5시간 추가 <br/>
+> 수정된 백로그: P73번 명세 변경. 죽음 이벤트 기반 경보 상태 구현이 아닌, 시나리오 상 서버실 내 서버를 통한 상호작용 행위 이후, 일정 시간 이후에 경보 단계를 최상위로 상향하여, 모든 로봇이 게임 종료까지 계속 플레이어 드론을 향해 이동하도록 강제하여, 시나리오 상 탈출 미션에 대한 게임성을 높이고자 함. + UI implementation 관련 태스크에 Rive.app 사용에 따라 예상 시간을 각 0.5시간 추가 + P130번 시간 상향 요청 (지난 스프린트 작업 결과 소요 시간 예측 scale 변경. 현재 가정이 정확히 부합해야만 2시간 구성이라 2에서 3으로 상향) + 메인맵의 벽면 모서리 부분 콜라이더 미적용 이슈 확인해 P133에 관련 명세 추가 및 소요 시간(2.5로 상향) 변경하고 우선순위 중간으로 상향(벽뚫림은 게임성에 치명적이라 판단해 상향)<br/>
 > 추가된 백로그: <br/>
 
 |코드|백로그|소요 시간|우선순위|설명|
@@ -137,8 +148,8 @@ P80 | UI Implementation (3.2) In-game screen alert stage | 1.5 |높음| 인게�
 P81 | UI Implementation (3.3) In-game screen HP | 1.5 |높음| 인게임 화면의 우측 상단에 HP를 표기합니다. 플레이어 드론 개체의 최대 HP, 현재 HP 등의 정보를 제공합니다. 체력바의 형태를 사용합니다.
 P82 | UI Implementation (3.4) In-game screen left ammo | 1.5 |높음| 인게임 화면의 우측 하단에 잔여 탄알 수를 표기합니다. 플레이어 드론 개체의 잔여 탄알 수, 최대 탄알 수를 표기합니다. 플레이어의 발사체 발사 공격 메커니즘 및 장전 메커니즘과 연동된 정보입니다.
 P121 | Tutorial Map Update (NPC implementation application) | 1.5 | 중간 | 튜토리얼 맵에 적 NPC 구현 내용을 반영합니다. 이를 바탕으로 튜토리얼 맵의 오브젝트 배치를 조정합니다.
-P130 | NPC Firing Direction Change Animation | 2 | 낮음 | 적 NPC가 플레이어를 공격할 때, 플레이어의 고도가 적NPC보다 매우 높거나 낮을 경우, 적NPC의 발사체 각도는 변화하지만, 적 NPC의 팔 각도는 변하지 않아 생기는 부자연스러움 이슈가 없도록, 플레이어 드론과 적NPC 사이의 각도가 일정 정도로 높거나 낮을 때에 적NPC의 발사체 발사 자세의 팔 각도가 변화하도록 애니메이션 및 NPC 개체 내 발사체 발사 위치를 조정합니다. [구체적인 구현 내용은 P128번 리서치 노트를 참고합니다.](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-2%5D-P128-Research-Note)
-P133 | Main Map Fix (Adding objects to fix bug in PR11 + Object Collider Passthrough Bug in PR16) | 2 | 낮음 | [메인 맵의 1층 광장에서, 드론이 적재물들 뒤로 돌아서 적 개체들의 시야를 피해 가지 못하고 딱맞게 끼여서 앞으로 잘 나가지 못하는 문제](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/11#issuecomment-2478109702)를 해결하기 위한 [맵 내 객체 조정을 진행합니다.](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-2%5D-Scrum-Meeting-Log#%EA%B8%B0%ED%83%80-%EB%85%BC%EC%9D%98-%ED%95%84%EC%9A%94-%EC%82%AC%ED%95%AD-4), [1층 레이저 방에서 노트북 방으로 가는 문(서버 object들로 막혀 있는 것)의 collider가 문의 위쪽 부분에는 적용되어 있지 않아 벽을 뚫고 드론이 이동하는 문제](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/16#issuecomment-2482243008)를 해결하기 위한 수정 작업을 진행합니다.
+P130 | NPC Firing Direction Change Animation | 3 | 낮음 | 적 NPC가 플레이어를 공격할 때, 플레이어의 고도가 적NPC보다 매우 높거나 낮을 경우, 적NPC의 발사체 각도는 변화하지만, 적 NPC의 팔 각도는 변하지 않아 생기는 부자연스러움 이슈가 없도록, 플레이어 드론과 적NPC 사이의 각도가 일정 정도로 높거나 낮을 때에 적NPC의 발사체 발사 자세의 팔 각도가 변화하도록 애니메이션 및 NPC 개체 내 발사체 발사 위치를 조정합니다. [구체적인 구현 내용은 P128번 리서치 노트를 참고합니다.](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-2%5D-P128-Research-Note)
+P133 | Main Map Fix (Adding objects to fix bug in PR11 + Object Collider Passthrough Bug in PR16) | 2.5 | 중간 | [메인 맵의 1층 광장에서, 드론이 적재물들 뒤로 돌아서 적 개체들의 시야를 피해 가지 못하고 딱맞게 끼여서 앞으로 잘 나가지 못하는 문제](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/11#issuecomment-2478109702)를 해결하기 위한 [맵 내 객체 조정을 진행합니다.](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-2%5D-Scrum-Meeting-Log#%EA%B8%B0%ED%83%80-%EB%85%BC%EC%9D%98-%ED%95%84%EC%9A%94-%EC%82%AC%ED%95%AD-4), [1층 레이저 방에서 노트북 방으로 가는 문(서버 object들로 막혀 있는 것)의 collider가 문의 위쪽 부분에는 적용되어 있지 않아 벽을 뚫고 드론이 이동하는 문제](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/16#issuecomment-2482243008)를 해결하기 위한 수정 작업을 진행합니다. 또한, 메인맵 벽면 모서리 콜라이더 미적용 이슈를 해결합니다.
 P134 | Interacting Server Indication in Main Map | 0.5 | 낮음 | 메인 맵 내 2층 서버실에 상호작용 대상 서버(가장 안쪽)이 상호작용 가능 대상임을 알 수 있게 하도록, 벽면에 화살표를 붙이는 등의 표식을 추가하는 형태로 구현합니다. 
 P137 | Drone HP Deduction Sound | 1 | 낮음 | 드론의 HP가 감소할 때, 효과음을 발생시킵니다. 효과음은 금속이 부딪치는 소리 위주로 찾아 적용합니다. (작업자의 재량에 맡겨 후보를 슬랙에 공유해주세요.)
 
