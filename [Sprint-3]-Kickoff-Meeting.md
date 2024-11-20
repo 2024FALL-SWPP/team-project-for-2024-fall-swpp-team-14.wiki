@@ -68,7 +68,7 @@ Sprint 3 Review Meeting | 12/2/2024 | 월 | 수업 종료 후 | 대면 |
 <br/>
 
 ## Reviewing Schedule
-![image](https://github.com/user-attachments/assets/c214c6e5-9b3a-417a-9bd7-183acb8894e8)
+![image](https://github.com/user-attachments/assets/1616c9a1-3339-4f31-9295-9eb6ddf41506)
 
 * 개인 일정 상 업데이트가 없는지 확인 부탁드립니다. 
 
