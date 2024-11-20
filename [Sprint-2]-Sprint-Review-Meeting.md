@@ -257,7 +257,7 @@ P77 | UI Implementation (5) Stage Clear Screen | 1 |낮음| 플레이어가 현�
 P78 | UI Implementation (6) Map Clear Screen | 1 |낮음| 플레이어가 현재 수행하던 미션을 성공했을 경우, 그 미션이 해당 맵의 최종 미션일 때, 인게임 카메라는 유지하되, 인게임 UI는 사라지고 맵 클리어를 안내하는 UI가 제공됩니다. 맵 클리어 UI에는 메뉴 화면으로 돌아가기 버튼을 제공합니다. 메뉴 화면으로 돌아가기 선택 시 맵에서 벗어나 메뉴 화면으로 이동합니다. 
 P121 | Tutorial Map Update (NPC implementation application) | 1.5 | 중간 | 튜토리얼 맵에 적 NPC 구현 내용을 반영합니다. 이를 바탕으로 튜토리얼 맵의 오브젝트 배치를 조정합니다.
 P131 | NPC Firing Sound | 1 | 낮음 | 적NPC가 발사체를 발사할 때에 효과음을 추가합니다. 드론의 발사 소리와 조금 다르게 톤이 다른 발사 소리로 구현합니다.
-P134 | Interacting Server Indication in Main Map | 시간 | 우선순위 | 메인 맵 내 2층 서버실에 상호작용 대상 서버(가장 안쪽)이 상호작용 가능 대상임을 알 수 있게 하도록, 벽면에 화살표를 붙이는 등의 표식을 추가하는 형태로 구현합니다. 
+P134 | Interacting Server Indication in Main Map | 0.5 | 낮음 | 메인 맵 내 2층 서버실에 상호작용 대상 서버(가장 안쪽)이 상호작용 가능 대상임을 알 수 있게 하도록, 벽면에 화살표를 붙이는 등의 표식을 추가하는 형태로 구현합니다. 
 P132 | Debugging (1) Interaction Wrong Input Handling | 1.5 | 중간 | [PR16에서 확인된, 상호작용 진행 시 비밀번호를 잘못 입력한 경우, 이를 초기화하지 못하는 버그를 해결합니다.](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/16#issuecomment-2482122031) 4자리 이상의 입력이 들어오면, 더이상 입력을 받지 않도록 수정합니다. 또한, 비밀번호 입력 안내 문구를 추가하고, backspace를 통한 삭제 및 ESC를 통한 상호작용 화면 탈출 관련 안내를 제공합니다. 
 P136 | Debugging (2) Laser Dot Damage Implementation | 1 | 중간 | [PR16에서 확인된, 레이저 장애물을 드론이 접촉할 때, 소량의 지속 데미지(도트 데미지)가 드론에 가해지도록 수정합니다.](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/16#issuecomment-2482213943)
 P138 | Drone Death Implementation | 1.5 | 낮음 | 플레이어 드론 개체의 잔여 HP가 0 이하로 감소할 경우 드론에 적절한 효과음, 파티클 효과, 애니메이션(중력 켜기) 등을 부여하여 드론이 파괴되었음을 시각화합니다. (드론을 사라지도록 하지는 않습니다.)
