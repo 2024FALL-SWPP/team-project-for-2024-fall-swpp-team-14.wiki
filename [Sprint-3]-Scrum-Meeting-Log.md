@@ -40,7 +40,7 @@
 |개인|오하준|P136 | Debugging (2) Laser Dot Damage Implementation |11.21|11.21| 1 | 중간 | [PR16에서 확인된, 레이저 장애물을 드론이 접촉할 때, 소량의 지속 데미지(도트 데미지)가 드론에 가해지도록 수정합니다.](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/16#issuecomment-2482213943)
 |개인|편예빈|P137 | Drone HP Deduction Sound |11.28|11.28| 1 | 낮음 | 드론의 HP가 감소할 때, 효과음을 발생시킵니다. 효과음은 금속이 부딪치는 소리 위주로 찾아 적용합니다. (작업자의 재량에 맡겨 후보를 슬랙에 공유해주세요.)
 |개인|오하준|P138 | Drone Death Implementation |11.21|11.21| 1.5 | 낮음 | 플레이어 드론 개체의 잔여 HP가 0 이하로 감소할 경우 드론에 적절한 효과음, 파티클 효과, 애니메이션(중력 켜기) 등을 부여하여 드론이 파괴되었음을 시각화합니다. (드론을 사라지도록 하지는 않습니다.)
-|공통|페어1|P144 | Rive.app study |11.22|11.23| 2 | 높음 | UI 구현을 위한 솔루션 Rive.app을 개발팀 각자 스터디합니다.
+|공통|페어1|P144 | Rive.app study |-|-| 2 | 높음 | UI 구현을 위한 솔루션 Rive.app을 개발팀 각자 스터디합니다.
 
 <br/>
 
