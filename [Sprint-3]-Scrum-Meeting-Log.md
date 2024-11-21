@@ -14,7 +14,7 @@
 
 |분류|Driver|코드|백로그|시작일|종료일|소요 시간|우선순위|설명|
 |:--:|:----:|:--:|:----|:---:|:---:|:-----:|:-----:|:---|
-|공통|-|P145 | PR template and Linter Reflection |-|-| 0.5 | 높음 | PR 템플릿 및 린터 추가.
+|개인|편예빈|P145 | PR template and Linter Reflection |11.20.|11.20.| 0.5 | 높음 | PR 템플릿 및 린터 추가.
 
 <br/>
 
@@ -22,7 +22,7 @@
 
 |분류|Driver|코드|백로그|시작일|종료일|소요 시간|우선순위|설명|
 |:--:|:----:|:--:|:----|:---:|:---:|:-----:|:-----:|:---|
-|||P144 | Rive.app study |-|-| 2 | 높음 | UI 구현을 위한 솔루션 Rive.app을 개발팀 각자 공유합니다.
+|||P144 | Rive.app study |-|-| 2 | 높음 | UI 구현을 위한 솔루션 Rive.app을 개발팀 각자 스터디합니다.
 
 <br/>
 
@@ -40,6 +40,7 @@
 |개인|오하준|P136 | Debugging (2) Laser Dot Damage Implementation |11.21|11.21| 1 | 중간 | [PR16에서 확인된, 레이저 장애물을 드론이 접촉할 때, 소량의 지속 데미지(도트 데미지)가 드론에 가해지도록 수정합니다.](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/16#issuecomment-2482213943)
 |개인|편예빈|P137 | Drone HP Deduction Sound |11.28|11.28| 1 | 낮음 | 드론의 HP가 감소할 때, 효과음을 발생시킵니다. 효과음은 금속이 부딪치는 소리 위주로 찾아 적용합니다. (작업자의 재량에 맡겨 후보를 슬랙에 공유해주세요.)
 |개인|오하준|P138 | Drone Death Implementation |11.21|11.21| 1.5 | 낮음 | 플레이어 드론 개체의 잔여 HP가 0 이하로 감소할 경우 드론에 적절한 효과음, 파티클 효과, 애니메이션(중력 켜기) 등을 부여하여 드론이 파괴되었음을 시각화합니다. (드론을 사라지도록 하지는 않습니다.)
+|공통|페어1|P144 | Rive.app study |11.22|11.23| 2 | 높음 | UI 구현을 위한 솔루션 Rive.app을 개발팀 각자 스터디합니다.
 
 <br/>
 
@@ -57,7 +58,7 @@
 |PP|-|P130 | NPC Firing Direction Change Animation |11.26|11.27| 3 | 낮음 | 적 NPC가 플레이어를 공격할 때, 플레이어의 고도가 적NPC보다 매우 높거나 낮을 경우, 적NPC의 발사체 각도는 변화하지만, 적 NPC의 팔 각도는 변하지 않아 생기는 부자연스러움 이슈가 없도록, 플레이어 드론과 적NPC 사이의 각도가 일정 정도로 높거나 낮을 때에 적NPC의 발사체 발사 자세의 팔 각도가 변화하도록 애니메이션 및 NPC 개체 내 발사체 발사 위치를 조정합니다. [구체적인 구현 내용은 P128번 리서치 노트를 참고합니다.](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-2%5D-P128-Research-Note)
 |PP|-|P133 | Main Map Fix (Adding objects to fix bug in PR11 + Object Collider Passthrough Bug in PR16) |11.21|11.21| 2.5 | 중간 | [메인 맵의 1층 광장에서, 드론이 적재물들 뒤로 돌아서 적 개체들의 시야를 피해 가지 못하고 딱맞게 끼여서 앞으로 잘 나가지 못하는 문제](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/11#issuecomment-2478109702)를 해결하기 위한 [맵 내 객체 조정을 진행합니다.](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-2%5D-Scrum-Meeting-Log#%EA%B8%B0%ED%83%80-%EB%85%BC%EC%9D%98-%ED%95%84%EC%9A%94-%EC%82%AC%ED%95%AD-4), [1층 레이저 방에서 노트북 방으로 가는 문(서버 object들로 막혀 있는 것)의 collider가 문의 위쪽 부분에는 적용되어 있지 않아 벽을 뚫고 드론이 이동하는 문제](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/16#issuecomment-2482243008)를 해결하기 위한 수정 작업을 진행합니다. 또한, 메인맵 벽면 모서리 콜라이더 미적용 이슈를 해결합니다.
 |PP|-|P134 | Interacting Server Indication in Main Map |11.21|11.21| 0.5 | 낮음 | 메인 맵 내 2층 서버실에 상호작용 대상 서버(가장 안쪽)이 상호작용 가능 대상임을 알 수 있게 하도록, 벽면에 화살표를 붙이는 등의 표식을 추가하는 형태로 구현합니다.
-|공통|-|P144 | Rive.app study |11.22|11.23| 2 | 높음 | UI 구현을 위한 솔루션 Rive.app을 개발팀 각자 공유합니다.
+|공통|페어2|P144 | Rive.app study |11.22|11.23| 2 | 높음 | UI 구현을 위한 솔루션 Rive.app을 개발팀 각자 스터디합니다.
 
 <br/>
 (공통 테스크는 이후 작업을 위해 토요일까지 수행하기로 페어 내 합의)
