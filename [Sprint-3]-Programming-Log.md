@@ -22,3 +22,4 @@ PP|Pair|김OO, 이OO|P01|10/24/2024|10/24/2024|2|Online|5a9db19|[링크](http://
 PP|Pair|박세현, 이민재|P134|11/21/2024|11/21/2024|0.5|할리스 서울대입구역점|f7ee3c3|[링크](https://drive.google.com/file/d/1MT9_I_MctCcUcRFSpEAXDijT_196jrbb/view?usp=sharing)|2층 서버실에 상호작용 대상 서버를 알 수 있도록 화살표 부착
 PP|Pair|박세현, 이민재|P133|11/21/2024|11/21/2024|1.5|할리스 서울대입구역점|-|[링크](https://drive.google.com/file/d/1yG18OLBoySiML2eq32DGkU0BhDFXO6uv/view?usp=sharing)|Main Map Fix(적재물 위치 수정, Collider 수정 작업)
 PP|Pair|박세현, 이민재|P73|11/21/2024|11/21/2024|1.5|할리스 서울대입구역점|e2c0870|[링크](https://drive.google.com/file/d/1_nIe13P_GG7LeF7IgFOKyJwePPJX27Np/view?usp=sharing)|서버와의 상호작용 이후 발생하는 Enemy Stage 3 구현
+개인|Driver|오하준|P144|11/21/2024|11/21/2024|1.5|관정도서관|-|-|Rive 공부, 예시를 따라하면서 간단하게 테스트용으로 해보려고 했으나 쉽지 않았음.
