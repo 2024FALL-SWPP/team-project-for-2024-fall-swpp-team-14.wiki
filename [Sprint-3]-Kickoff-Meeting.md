@@ -112,7 +112,7 @@ P145 | PR template and Linter Reflection | 0.5 | 높음 | PR 템플릿 및 린�
 
 |코드|백로그|소요 시간|우선순위|설명|
 |:--:|:-----|:-----:|:-----:|:---|
-P144 | Rive.app study | 2 | 높음 | UI 구현을 위한 솔루션 Rive.app을 개발팀 각자 공유합니다.
+P144 | Rive.app study | 2 | 높음 | UI 구현을 위한 솔루션 Rive.app을 개발팀 각자 스터디합니다.
 
 <br/>
 
