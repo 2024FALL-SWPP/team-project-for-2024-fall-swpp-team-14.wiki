@@ -71,10 +71,17 @@ Sprint 3 Review Meeting | 12/2/2024 | 월 | 수업 종료 후 | 대면 |
 ## Reviewing Schedule
 ![image](https://github.com/user-attachments/assets/1616c9a1-3339-4f31-9295-9eb6ddf41506)
 
+<br/>
+
 * 개인 일정 상 업데이트가 없는지 확인 부탁드립니다. 
     * 박세현: 22, 23일 개인 일정 추가됨 + 과제 21, 26일 + 기말고사 12.3.
     * 편예빈: 과제 25, 28일 추가 + 29일 발표 일정 삭제
     * 오하준: 23일 개인 일정 + 과제 25, 27, 12.2
+
+<br/>
+
+### 수정 완료 스케줄 (11.21. 작성)
+![image](https://github.com/user-attachments/assets/50be2c7b-a04a-4294-ac32-fac95ded3f59)
 
 <br/>
 
