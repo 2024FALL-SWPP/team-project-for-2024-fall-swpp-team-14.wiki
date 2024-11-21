@@ -47,19 +47,20 @@
 
 |분류|Driver|코드|백로그|시작일|종료일|소요 시간|우선순위|설명|
 |:--:|:----:|:--:|:----|:---:|:---:|:-----:|:-----:|:---|
-|||P73 | Enemy Implementation (4) Stage 3 Evacuation |-|-| 3 |높음| 메인 맵의 서버실 내 서버와의 상호작용 행위 이후 일정 시간 경과 시 메인 맵 전체의 모든 적NPC가 플레이어 드론 개체를 향해 계속 이동하도록 합니다. 또한, 적 NPC의 이동이 강제되기 시작되는 시점에, 시각적, 청각적(사이렌 효과음) 효과를 통해 사용자가 현재 탈출해야 하는 급박한 상황에 놓였음을 인지시킵니다. 
-|||P77 | UI Implementation (5) Stage Clear Screen |-|-| 1.5 |낮음| 플레이어가 현재 수행하던 미션을 성공했을 경우, 그 미션이 해당 맵의 최종 미션이 아닐 때, 인게임 카메라는 유지하되, 스테이지 클리어를 안내하는 UI가 제공됩니다. 해당 UI는, P79에서 구현한 미션 옆에 체크박스에 해당 미션이 완수되었을 때 체크 표시가 추가되고, 해당 미션에서 다음 미션으로 전환되는 시각 효과를 구현합니다. 
-|||P79 | UI Implementation (3.1) In-game screen mission |-|-| 2 |높음| 인게임 화면의 좌측 상단에 현재 수행하고 있는 미션을 글 형태로 디스플레이합니다. 
-|||P80 | UI Implementation (3.2) In-game screen alert stage |-|-| 1.5 |높음| 인게임 화면의 우측 상단에 경보 단계를 표기합니다. 현재 들어와 있는 맵의 전체 적 NPC를 대상으로 경보 단계의 최댓값을 표기합니다. 
-|||P81 | UI Implementation (3.3) In-game screen HP |-|-| 1.5 |높음| 인게임 화면의 우측 상단에 HP를 표기합니다. 플레이어 드론 개체의 최대 HP, 현재 HP 등의 정보를 제공합니다. 체력바의 형태를 사용합니다.
-|||P82 | UI Implementation (3.4) In-game screen left ammo |-|-| 1.5 |높음| 인게임 화면의 우측 하단에 잔여 탄알 수를 표기합니다. 플레이어 드론 개체의 잔여 탄알 수, 최대 탄알 수를 표기합니다. 플레이어의 발사체 발사 공격 메커니즘 및 장전 메커니즘과 연동된 정보입니다.
-|||P121 | Tutorial Map Update (NPC implementation application) |-|-| 1.5 | 중간 | 튜토리얼 맵에 적 NPC 구현 내용을 반영합니다. 이를 바탕으로 튜토리얼 맵의 오브젝트 배치를 조정합니다.
-|||P130 | NPC Firing Direction Change Animation |-|-| 3 | 낮음 | 적 NPC가 플레이어를 공격할 때, 플레이어의 고도가 적NPC보다 매우 높거나 낮을 경우, 적NPC의 발사체 각도는 변화하지만, 적 NPC의 팔 각도는 변하지 않아 생기는 부자연스러움 이슈가 없도록, 플레이어 드론과 적NPC 사이의 각도가 일정 정도로 높거나 낮을 때에 적NPC의 발사체 발사 자세의 팔 각도가 변화하도록 애니메이션 및 NPC 개체 내 발사체 발사 위치를 조정합니다. [구체적인 구현 내용은 P128번 리서치 노트를 참고합니다.](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-2%5D-P128-Research-Note)
-|||P133 | Main Map Fix (Adding objects to fix bug in PR11 + Object Collider Passthrough Bug in PR16) |-|-| 2.5 | 중간 | [메인 맵의 1층 광장에서, 드론이 적재물들 뒤로 돌아서 적 개체들의 시야를 피해 가지 못하고 딱맞게 끼여서 앞으로 잘 나가지 못하는 문제](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/11#issuecomment-2478109702)를 해결하기 위한 [맵 내 객체 조정을 진행합니다.](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-2%5D-Scrum-Meeting-Log#%EA%B8%B0%ED%83%80-%EB%85%BC%EC%9D%98-%ED%95%84%EC%9A%94-%EC%82%AC%ED%95%AD-4), [1층 레이저 방에서 노트북 방으로 가는 문(서버 object들로 막혀 있는 것)의 collider가 문의 위쪽 부분에는 적용되어 있지 않아 벽을 뚫고 드론이 이동하는 문제](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/16#issuecomment-2482243008)를 해결하기 위한 수정 작업을 진행합니다. 또한, 메인맵 벽면 모서리 콜라이더 미적용 이슈를 해결합니다.
-|||P134 | Interacting Server Indication in Main Map |-|-| 0.5 | 낮음 | 메인 맵 내 2층 서버실에 상호작용 대상 서버(가장 안쪽)이 상호작용 가능 대상임을 알 수 있게 하도록, 벽면에 화살표를 붙이는 등의 표식을 추가하는 형태로 구현합니다. 
+|PP|-|P73 | Enemy Implementation (4) Stage 3 Evacuation |11.21|11.21| 3 |높음| 메인 맵의 서버실 내 서버와의 상호작용 행위 이후 일정 시간 경과 시 메인 맵 전체의 모든 적NPC가 플레이어 드론 개체를 향해 계속 이동하도록 합니다. 또한, 적 NPC의 이동이 강제되기 시작되는 시점에, 시각적, 청각적(사이렌 효과음) 효과를 통해 사용자가 현재 탈출해야 하는 급박한 상황에 놓였음을 인지시킵니다. 
+|PP|-|P77 | UI Implementation (5) Stage Clear Screen |11.24|11.24| 1.5 |낮음| 플레이어가 현재 수행하던 미션을 성공했을 경우, 그 미션이 해당 맵의 최종 미션이 아닐 때, 인게임 카메라는 유지하되, 스테이지 클리어를 안내하는 UI가 제공됩니다. 해당 UI는, P79에서 구현한 미션 옆에 체크박스에 해당 미션이 완수되었을 때 체크 표시가 추가되고, 해당 미션에서 다음 미션으로 전환되는 시각 효과를 구현합니다. 
+|PP|-|P79 | UI Implementation (3.1) In-game screen mission |11.24|11.24| 2 |높음| 인게임 화면의 좌측 상단에 현재 수행하고 있는 미션을 글 형태로 디스플레이합니다. 
+|PP|-|P80 | UI Implementation (3.2) In-game screen alert stage |11.24|11.24| 1.5 |높음| 인게임 화면의 우측 상단에 경보 단계를 표기합니다. 현재 들어와 있는 맵의 전체 적 NPC를 대상으로 경보 단계의 최댓값을 표기합니다. 
+|PP|-|P81 | UI Implementation (3.3) In-game screen HP |11.26|11.26| 1.5 |높음| 인게임 화면의 우측 상단에 HP를 표기합니다. 플레이어 드론 개체의 최대 HP, 현재 HP 등의 정보를 제공합니다. 체력바의 형태를 사용합니다.
+|PP|-|P82 | UI Implementation (3.4) In-game screen left ammo |11.26|11.26| 1.5 |높음| 인게임 화면의 우측 하단에 잔여 탄알 수를 표기합니다. 플레이어 드론 개체의 잔여 탄알 수, 최대 탄알 수를 표기합니다. 플레이어의 발사체 발사 공격 메커니즘 및 장전 메커니즘과 연동된 정보입니다.
+|PP|-|P121 | Tutorial Map Update (NPC implementation application) |11.26|11.26| 1.5 | 중간 | 튜토리얼 맵에 적 NPC 구현 내용을 반영합니다. 이를 바탕으로 튜토리얼 맵의 오브젝트 배치를 조정합니다.
+|PP|-|P130 | NPC Firing Direction Change Animation |11.26|11.27| 3 | 낮음 | 적 NPC가 플레이어를 공격할 때, 플레이어의 고도가 적NPC보다 매우 높거나 낮을 경우, 적NPC의 발사체 각도는 변화하지만, 적 NPC의 팔 각도는 변하지 않아 생기는 부자연스러움 이슈가 없도록, 플레이어 드론과 적NPC 사이의 각도가 일정 정도로 높거나 낮을 때에 적NPC의 발사체 발사 자세의 팔 각도가 변화하도록 애니메이션 및 NPC 개체 내 발사체 발사 위치를 조정합니다. [구체적인 구현 내용은 P128번 리서치 노트를 참고합니다.](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-2%5D-P128-Research-Note)
+|PP|-|P133 | Main Map Fix (Adding objects to fix bug in PR11 + Object Collider Passthrough Bug in PR16) |11.21|11.21| 2.5 | 중간 | [메인 맵의 1층 광장에서, 드론이 적재물들 뒤로 돌아서 적 개체들의 시야를 피해 가지 못하고 딱맞게 끼여서 앞으로 잘 나가지 못하는 문제](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/11#issuecomment-2478109702)를 해결하기 위한 [맵 내 객체 조정을 진행합니다.](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-2%5D-Scrum-Meeting-Log#%EA%B8%B0%ED%83%80-%EB%85%BC%EC%9D%98-%ED%95%84%EC%9A%94-%EC%82%AC%ED%95%AD-4), [1층 레이저 방에서 노트북 방으로 가는 문(서버 object들로 막혀 있는 것)의 collider가 문의 위쪽 부분에는 적용되어 있지 않아 벽을 뚫고 드론이 이동하는 문제](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/16#issuecomment-2482243008)를 해결하기 위한 수정 작업을 진행합니다. 또한, 메인맵 벽면 모서리 콜라이더 미적용 이슈를 해결합니다.
+|PP|-|P134 | Interacting Server Indication in Main Map |11.21|11.21| 0.5 | 낮음 | 메인 맵 내 2층 서버실에 상호작용 대상 서버(가장 안쪽)이 상호작용 가능 대상임을 알 수 있게 하도록, 벽면에 화살표를 붙이는 등의 표식을 추가하는 형태로 구현합니다.
+|공통|-|P144 | Rive.app study |11.22|11.23| 2 | 높음 | UI 구현을 위한 솔루션 Rive.app을 개발팀 각자 공유합니다.
 
 <br/>
-
+(공통 테스크는 이후 작업을 위해 토요일까지 수행하기로 페어 내 합의)
 <br/>
 
 -------------------------
