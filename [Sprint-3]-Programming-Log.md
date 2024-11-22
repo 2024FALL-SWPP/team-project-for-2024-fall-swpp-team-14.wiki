@@ -23,3 +23,4 @@ PP|Pair|박세현, 이민재|P134|11/21/2024|11/21/2024|0.5|할리스 서울대�
 PP|Pair|박세현, 이민재|P133|11/21/2024|11/21/2024|1.5|할리스 서울대입구역점|-|[링크](https://drive.google.com/file/d/1yG18OLBoySiML2eq32DGkU0BhDFXO6uv/view?usp=sharing)|Main Map Fix(적재물 위치 수정, Collider 수정 작업)
 PP|Pair|박세현, 이민재|P73|11/21/2024|11/21/2024|1.5|할리스 서울대입구역점|e2c0870|[링크](https://drive.google.com/file/d/1_nIe13P_GG7LeF7IgFOKyJwePPJX27Np/view?usp=sharing)|서버와의 상호작용 이후 발생하는 Enemy Stage 3 구현
 개인|Driver|오하준|P144|11/21/2024|11/21/2024|1.5|관정도서관|-|-|Rive 공부, 예시를 따라하면서 간단하게 테스트용으로 해보려고 했으나 쉽지 않았음.
+PP|Pair|오하준, 편예빈|P74|11/22/2024|11/22/2024|0.75|줌|-|[링크](https://drive.google.com/file/d/1oSmCt4ud5zfdfJHiEBViJdWpjTpEPA2B/view?usp=sharing)|임시 초기 화면 구현
