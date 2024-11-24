@@ -29,7 +29,7 @@ PP|Pair|오하준, 편예빈|P74|11/22/2024|11/22/2024|0.75|줌|-|[링크](https
 개인|Driver|편예빈|P144|11/24/2024|11/24/2024|0.5|집|-|-|Rive 스터디. 영상을 시청하고 직접 애니메이션과 State Machine을 작동해보면서 스터디해보았다.
 개인|Driver|편예빈|P75|11/24/2024|11/24/2024|4.8|집|-|-|Rive에서 메뉴 화면 구현 완료, Unity로 import 하는 것은 작업중.
 개인|Driver|박세현|P144|11/24/2024|11/24/2024|1.5|집|-|-|Rive 스터디. (101 영상 시청 및 애니메이션/state machine 예시 따라하기, Unity import 방법 탐색 등)
-PP|Pair|박세현, 이민재|P130|11/24/2024|11/24/2024|1|라치몬트|-|-|적 NPC 발사 방향 조정(작업 중, 팔 각도는 조정되나 Import 시 자세가 틀어짐.)
-PP|Pair|박세현, 이민재|P79|11/24/2024|11/24/2024|1|라치몬트|-|-|인게임 화면의 좌측 상단에 현재 수행하고 있는 미션을 글 형태로 디스플레이.(작업 중, .riv 파일 생성 완료)
-PP|Pair|박세현, 이민재|P77|11/24/2024|11/24/2024|1|라치몬트|-|-|수행하던 미션을 성공했을 경우, 클리어를 안내하는 UI 제공.(작업 중, .riv 파일 생성 완료)
-PP|Pair|박세현, 이민재|P80|11/24/2024|11/24/2024|1|라치몬트|-|-|인게임 화면의 우측 상단에 경보 단계를 표기.(작업 중, .riv 파일 생성 완료)
+PP|Pair|박세현, 이민재|P130|11/24/2024|11/24/2024|1|라치몬트|-|[링크](https://drive.google.com/file/d/1sRTcghzr3DPHn4Opw422MPTl_rhKaHF0/view?usp=sharing)|적 NPC 발사 방향 조정(작업 중, 팔 각도는 조정되나 Import 시 자세가 틀어짐.)
+PP|Pair|박세현, 이민재|P79|11/24/2024|11/24/2024|1|라치몬트|89134e3|[링크](https://drive.google.com/file/d/1_pDxf7Oy9k3guRCeIa_pnqfTBAhc1CXm/view?usp=sharing)|인게임 화면의 좌측 상단에 현재 수행하고 있는 미션을 글 형태로 디스플레이.(작업 중, .riv 파일 생성 완료)
+PP|Pair|박세현, 이민재|P77|11/24/2024|11/24/2024|1|라치몬트|89134e3|[링크](https://drive.google.com/file/d/1tkmAVxIevpw6DaQmGfKRYLt7WKJjm_Ns/view?usp=share_link)|수행하던 미션을 성공했을 경우, 클리어를 안내하는 UI 제공.(작업 중, .riv 파일 생성 완료)
+PP|Pair|박세현, 이민재|P80|11/24/2024|11/24/2024|1|라치몬트|89134e3|[링크](https://drive.google.com/file/d/1ZpbE2DhuEZb_khM7hdUtpTYRRlzo9eqA/view?usp=sharing)|인게임 화면의 우측 상단에 경보 단계를 표기.(작업 중, .riv 파일 생성 완료)
