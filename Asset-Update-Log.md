@@ -22,9 +22,9 @@ Asset은 기본적으로 [구글 드라이브에 저장](https://drive.google.co
 [Air_Raid_Siren_Sound_Effect.mp3](https://drive.google.com/file/d/12f5r25RVTrm76qUcSgLjq4mAkNBGwq06/view?usp=sharing)|박세현|2024.11.21. 15:24|경보 3단계가 발동되었을 때 사용 예정인 사이렌 소리입니다.
 [ServerIsHere.png](https://drive.google.com/file/d/11hzLjzMcFDwyEIjtf14HBgffizTQWy1Q/view?usp=sharing)|박세현|2024.11.21. 17:00|서버의 위치를 표시하기 위한 화살표 이미지입니다.
 [alert.riv](https://drive.google.com/file/d/1tFvmKMbsTB984hD3Tmw-KyCpGiyU99mg/view?usp=sharing)|박세현|2024.11.24. 18:00|경보 단계를 표시하는 UI의 .riv 형식 파일입니다.
-[mission_01.riv](https://drive.google.com/file/d/16OMYo-BbbN0e5WNs7S3VyeNeO_oS9M_V/view?usp=sharing)|박세현|2024.11.24. 18:00|1번째 미션을 표시하는 UI의 .riv 형식 파일입니다.
-[mission_02.riv](https://drive.google.com/file/d/1YRIL_MCOsSAXH29HuobaB0ngtGTFddVl/view?usp=sharing)|박세현|2024.11.24. 18:00|2번째 미션을 표시하는 UI의 .riv 형식 파일입니다.
-[mission_03.riv](https://drive.google.com/file/d/1ViQO8FeKOqtbswxTUM3dioNslTeSOYWx/view?usp=sharing)|박세현|2024.11.24. 18:00|3번째 미션을 표시하는 UI의 .riv 형식 파일입니다.
-[mission_04.riv](https://drive.google.com/file/d/1F4ec7ptfKOHVsFXLbUjUisy_SvAJRfhu/view?usp=sharing)|박세현|2024.11.24. 18:00|4번째 미션을 표시하는 UI의 .riv 형식 파일입니다.
+[mission_01.riv](https://drive.google.com/file/d/16OMYo-BbbN0e5WNs7S3VyeNeO_oS9M_V/view?usp=sharing)|박세현|2024.11.26. 00:42|1번째 미션을 표시하는 UI의 .riv 형식 파일입니다. 미션이 비활성화되었을 때 보이지 않도록 수정되었습니다.
+[mission_02.riv](https://drive.google.com/file/d/1YRIL_MCOsSAXH29HuobaB0ngtGTFddVl/view?usp=sharing)|박세현|2024.11.26. 00:42|2번째 미션을 표시하는 UI의 .riv 형식 파일입니다. 미션이 비활성화되었을 때 보이지 않도록 수정되었습니다.
+[mission_03.riv](https://drive.google.com/file/d/1ViQO8FeKOqtbswxTUM3dioNslTeSOYWx/view?usp=sharing)|박세현|2024.11.26. 00:42|3번째 미션을 표시하는 UI의 .riv 형식 파일입니다. 미션이 비활성화되었을 때 보이지 않도록 수정되었습니다.
+[mission_04.riv](https://drive.google.com/file/d/1F4ec7ptfKOHVsFXLbUjUisy_SvAJRfhu/view?usp=sharing)|박세현|2024.11.26. 00:42|4번째 미션을 표시하는 UI의 .riv 형식 파일입니다. 미션이 비활성화되었을 때 보이지 않도록 수정되었습니다.
 [hp_bar.riv](https://drive.google.com/file/d/1WkE72YGp1CXfvglTDVIIaltjXtslhbg1/view?usp=sharing)|박세현|2024.11.25. 22:23|현재 HP 상황을 표시하는 UI의 .riv 형식 파일입니다.
 [ammo_bar.riv](https://drive.google.com/file/d/10Kq7-S3vjzK1id6rt0FhBNhCqsf89GnP/view?usp=sharing)|박세현|2024.11.26. 00:06|현재 레이저 잔탄을 표시하는 UI의 .riv 형식 파일입니다.
