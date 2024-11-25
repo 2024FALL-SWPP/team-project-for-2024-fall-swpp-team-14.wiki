@@ -26,4 +26,4 @@ Asset은 기본적으로 [구글 드라이브에 저장](https://drive.google.co
 [mission_02.riv](https://drive.google.com/file/d/1YRIL_MCOsSAXH29HuobaB0ngtGTFddVl/view?usp=sharing)|박세현|2024.11.24. 18:00|2번째 미션을 표시하는 UI의 .riv 형식 파일입니다.
 [mission_03.riv](https://drive.google.com/file/d/1ViQO8FeKOqtbswxTUM3dioNslTeSOYWx/view?usp=sharing)|박세현|2024.11.24. 18:00|3번째 미션을 표시하는 UI의 .riv 형식 파일입니다.
 [mission_04.riv](https://drive.google.com/file/d/1F4ec7ptfKOHVsFXLbUjUisy_SvAJRfhu/view?usp=sharing)|박세현|2024.11.24. 18:00|4번째 미션을 표시하는 UI의 .riv 형식 파일입니다.
-[hp_bar.riv](https://drive.google.com/file/d/1WkE72YGp1CXfvglTDVIIaltjXtslhbg1/view?usp=sharing)|박세현|2024.11.25. 22:23|현재 HP 상황을 표시하는 UI입니다.
+[hp_bar.riv](https://drive.google.com/file/d/1WkE72YGp1CXfvglTDVIIaltjXtslhbg1/view?usp=sharing)|박세현|2024.11.25. 22:23|현재 HP 상황을 표시하는 UI의 .riv 형식 파일입니다.
