@@ -34,3 +34,4 @@ PP|Pair|박세현, 이민재|P130|11/24/2024|11/24/2024|1|라치몬트|-|[링크
 PP|Pair|박세현, 이민재|P79|11/24/2024|11/24/2024|1|라치몬트|89134e3|[링크](https://drive.google.com/file/d/1_pDxf7Oy9k3guRCeIa_pnqfTBAhc1CXm/view?usp=sharing)|인게임 화면의 좌측 상단에 현재 수행하고 있는 미션을 글 형태로 디스플레이.(작업 중, .riv 파일 생성 완료)
 PP|Pair|박세현, 이민재|P77|11/24/2024|11/24/2024|1|라치몬트|89134e3|[링크](https://drive.google.com/file/d/1tkmAVxIevpw6DaQmGfKRYLt7WKJjm_Ns/view?usp=share_link)|수행하던 미션을 성공했을 경우, 클리어를 안내하는 UI 제공.(작업 중, .riv 파일 생성 완료)
 PP|Pair|박세현, 이민재|P80|11/24/2024|11/24/2024|1|라치몬트|89134e3|[링크](https://drive.google.com/file/d/1ZpbE2DhuEZb_khM7hdUtpTYRRlzo9eqA/view?usp=sharing)|인게임 화면의 우측 상단에 경보 단계를 표기.(작업 중, .riv 파일 생성 완료)
+개인|Driver|편예빈|P75|11/25/2024|11/25/2024|0.75|집|-|-|Unity에 Rive import 계속 시도 (작업중)
