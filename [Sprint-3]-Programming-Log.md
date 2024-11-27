@@ -51,4 +51,4 @@ PP|Pair|박세현, 이민재|P77,P79~82|11/26/2024|11/26/2024|2.5|구글미팅|4
 개인|Driver|오하준|P76|11/26/2024|11/27/2024|0.5|12동 라운지, 300동 카페드림|6c6ad07|-|게임 오버 UI 발전시킴(맵 클리어 UI와 게임 중 버튼이 보이는 것에서 비슷하다고 생각해 같은 이미지를 이용해 제작함)
 PP|Pair|박세현, 이민재|P80~82,P121|11/27/2024|11/27/2024|2.5|27동|e9bf579|[링크](https://drive.google.com/file/d/1g398IrVgH0nxL8E-Davq7JmwaSK9ZuMk/view?usp=sharing)|Tutorial Map 수정, HP/Ammo/Alert 단계에 맞춰 UI 보이도록 설정
 PP|Pair|박세현, 이민재|P77,P79|11/27/2024|11/27/2024|2|서울대입구역 커피빈|e67c470|[링크](https://drive.google.com/file/d/1XFF6bISCTW7kTC1QQ3OoYhJ-N7edNCJx/view?usp=sharing)|현재 미션 상황에 맞게 미션이 등장하고 사라지도록 UI 설정
-PP|Pair|박세현, 이민재|P130|11/27/2024|11/27/2024|0.25|서울대입구역 커피빈|-|[링크](https://drive.google.com/file/d/1Q3e4IyZCzXNtBvI4QeDK7YDdmr3vUTAV/view?usp=share_link)|(작업 중, 총을 위로/아래로 든 애니메이션 생성 완료/자세별 조건 지정 필요)
+PP|Pair|박세현, 이민재|P130|11/27/2024|11/27/2024|0.25|서울대입구역 커피빈|-|[링크](https://drive.google.com/file/d/1Q3e4IyZCzXNtBvI4QeDK7YDdmr3vUTAV/view?usp=share_link)| 총을 위로/아래로 든 애니메이션 생성 완료 / 자세별 조건 지정 필요(작업 중)
