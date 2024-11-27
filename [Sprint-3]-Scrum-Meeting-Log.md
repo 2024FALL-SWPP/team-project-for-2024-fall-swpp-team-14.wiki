@@ -291,6 +291,44 @@
 <br/>
 
 # 11/28 (Thu) Meeting
+## 테스팅 관련 수업 내용 (from PM)
+### 11/27 (Wed) Testing Week 7
+* Types of testing
+    * Purpose
+        * Functional testing
+        * Performance testing
+        * Usability testing
+        * Acceptance testing
+        * Compatibility testing
+    * Scope
+        * Unit testing
+        * Integrated testing
+        * End-to-end testing
+    * Environments
+        * Local tests
+        * Instrumented tests
+    * Prior Knowledge
+        * White box testing
+        * Black box testing
+    * Subject
+        * Manual test
+        * Automated test
+* Test Strategies
+    * Fault injection
+    * Fuzz testing
+    * Mutation testing
+* Testing for our project
+    * Unit testing
+    * Test doubles
+        * Test Double Types
+            * Dummy
+            * Fake
+            * Stub
+            * Spy
+            * Mock
+
+<br/>
+
 ## 참고용 페어별 백로그
 ### Pair 1 백로그
 |분류|Driver|코드|백로그|시작일|종료일|소요 시간|우선순위|설명|
