@@ -53,4 +53,4 @@ PP|Pair|박세현, 이민재|P80~82,P121|11/27/2024|11/27/2024|2.5|27동|e9bf579
 PP|Pair|박세현, 이민재|P77,P79|11/27/2024|11/27/2024|2|서울대입구역 커피빈|e67c470|[링크](https://drive.google.com/file/d/1XFF6bISCTW7kTC1QQ3OoYhJ-N7edNCJx/view?usp=sharing)|현재 미션 상황에 맞게 미션이 등장하고 사라지도록 UI 설정
 PP|Pair|박세현, 이민재|P130|11/27/2024|11/27/2024|0.25|서울대입구역 커피빈|-|[링크](https://drive.google.com/file/d/1Q3e4IyZCzXNtBvI4QeDK7YDdmr3vUTAV/view?usp=share_link)| 총을 위로/아래로 든 애니메이션 생성 완료 / 자세별 조건 지정 필요(작업 중)
 개인|Driver|오하준|P78|11/27/2024|11/27/2024|0.75|집|1f130ca|-|맵 클리어 UI 버그 수정([관련 링크](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/24#issuecomment-2503269450))
-PP|Pair|박세현, 이민재|P130|11/28/2024|11/28/2024|2.5|구글 미팅|7cf2870|[링크]()| 총을 플레이어와의 상대 위치에 맞줘 위로/아래로 들고 사격하도록 변경.
+PP|Pair|박세현, 이민재|P130|11/28/2024|11/28/2024|2.5|구글 미팅|7cf2870|[링크](https://drive.google.com/file/d/18nvL7B6SNRvDEaMFmS4UrDQiUaJ9I-uE/view?usp=sharing)| 총을 플레이어와의 상대 위치에 맞줘 위로/아래로 들고 사격하도록 변경.
