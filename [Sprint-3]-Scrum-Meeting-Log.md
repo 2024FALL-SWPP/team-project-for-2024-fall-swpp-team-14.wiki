@@ -27,9 +27,8 @@
 |개인|오하준|P146 | Debugging (3) Canvas Rendering Position Fix |11.27|11.27| 0.75 | 높음 | 캔버스 렌더링 위치를 드론 카메라 앞으로 (최대한 가까이) 조정하여 [Rive와 In-game UI와의 충돌 이슈를 해소합니다.](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-3%5D-Scrum-Meeting-Log#%EA%B8%B0%ED%83%80-%EB%85%BC%EC%9D%98-%ED%95%84%EC%9A%94-%EC%82%AC%ED%95%AD-2)
 |공통|페어1|P144 | Rive.app study |11.20|11.28| 2 | 높음 | UI 구현을 위한 솔루션 Rive.app을 개발팀 각자 스터디합니다.
 |PP|-|P145 | PR template and Linter Reflection |11.20.|11.20.| 0.5 | 높음 | PR 템플릿 및 린터 추가.
-|PP|-|P147 | Unit testing | | | 소요 시간 미정 | 낮음 | 
-|PP|-|P148 | Integrated testing | | | 소요 시간 미정 | 낮음 | 
-
+|PP|-|P148 | Unit testing on NPC firing and Drone HP deduction |11.29.|11.29. | 1.5 | 낮음 | Fake Drone, Fake Laser 를 만들어서 둘이 collide/trigger 됐을 때 소리가 나는지 확인, EnemyLaserController 를 모방한 코드를 만들어서 NPC Firing sound 가 나는지 확인
+|PP|-|P149 | Integrated testing on Tutorial mission map clear UI |12.1.| 12.2.| 1 | 낮음 | RiveAnimationManager.cs 상의 isTutorialMapMissionCleared 인풋에 따른  DroneController.cs의 droneGameState = DroneGameState.MapClear 상태 변화 확인 및 맵클리어 UI 디스플레이 함수 정상 작동 확인
 
 <br/>
 
@@ -48,7 +47,7 @@
 |PP|-|P133 | Main Map Fix (Adding objects to fix bug in PR11 + Object Collider Passthrough Bug in PR16) |11.21|11.21| 2.5 | 중간 | [메인 맵의 1층 광장에서, 드론이 적재물들 뒤로 돌아서 적 개체들의 시야를 피해 가지 못하고 딱맞게 끼여서 앞으로 잘 나가지 못하는 문제](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/11#issuecomment-2478109702)를 해결하기 위한 [맵 내 객체 조정을 진행합니다.](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-2%5D-Scrum-Meeting-Log#%EA%B8%B0%ED%83%80-%EB%85%BC%EC%9D%98-%ED%95%84%EC%9A%94-%EC%82%AC%ED%95%AD-4), [1층 레이저 방에서 노트북 방으로 가는 문(서버 object들로 막혀 있는 것)의 collider가 문의 위쪽 부분에는 적용되어 있지 않아 벽을 뚫고 드론이 이동하는 문제](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/16#issuecomment-2482243008)를 해결하기 위한 수정 작업을 진행합니다. 또한, 메인맵 벽면 모서리 콜라이더 미적용 이슈를 해결합니다.
 |PP|-|P134 | Interacting Server Indication in Main Map |11.21|11.21| 0.5 | 낮음 | 메인 맵 내 2층 서버실에 상호작용 대상 서버(가장 안쪽)이 상호작용 가능 대상임을 알 수 있게 하도록, 벽면에 화살표를 붙이는 등의 표식을 추가하는 형태로 구현합니다.
 |공통|페어2|P144 | Rive.app study |11.22|11.23| 2 | 높음 | UI 구현을 위한 솔루션 Rive.app을 개발팀 각자 스터디합니다.
-|PP|-|P146 | Integrated testing on HP Ingame UI | | | 2 | 낮음 | 드론 매니저 HP를 외부 스크립트에서 감소시키면서 Rive 매니저 내 UI 표시 값이 동일한지 검증하는 테스트
+|PP|-|P147 | Integrated testing on HP Ingame UI | | | 2 | 낮음 | 드론 매니저 HP를 외부 스크립트에서 감소시키면서 Rive 매니저 내 UI 표시 값이 동일한지 검증하는 테스트
 
 <br/>
 (공통 테스크는 이후 작업을 위해 토요일까지 수행하기로 페어 내 합의)
@@ -465,14 +464,14 @@
 ## 기타 논의 필요 사항
 * 테스팅 관련 추가 태스크 부여 필요성 논의
     * 페어1의 경우 유닛 테스트, Integrated 테스트 1회씩 태스크 진행
-        * 페어 프로그래밍으로 진행 (금요일 오전): 유닛 테스트 1회, Integrated 테스트 1회
+        * 페어 프로그래밍으로 진행 (금요일 오전): 유닛 테스트 1회, Integrated 테스트 1회 (P148, 149)
             * 슬랙에 내일 오전에 공유할 내용: 유닛 테스트 대상 및 방법, Integrated 테스트 대상 및 방법 + 각각 소요 예측 시간 (우선순위 낮음)
     * 페어2의 경우 테스팅 일부 추가했긴 했지만 수준이 높아보이면 추가 태스크로 작업해야 할 수도 있어 보임
         * 페어2의 테스트 관련 작업 공유: 간단하게 미션이 선택한 것에 맞게 잘 시작하는지 확인을 위한 유닛 테스트를 진행. Wrapper 사용까지는 안하고, 별도의 스크립트를 만들어서, 유저 인풋 대신 가상 인풋을 넣어 나머지 코드의 작동을 확인. (유닛 테스트용 테스트 드라이버)
     * Integrated 테스트 필요성 논의
         * UI들 간의 상호작용은 없고 스크립트 상 내부 변수의 활용 혹은 버튼 클릭으로만 구성 - 내부 변수 매니저와 이를 활용하는 UI 모듈과의 상호작용 구동 확인 테스트 자동화 스크립트 기반 Integrated test 태스크 제안
         * (세현님) 드론 매니저 HP를 외부 스크립트에서 감소시키면서 Rive 매니저 내 UI표시 값이 동일한지 검증하는 테스트로 진행 제안
-            * 페어로 진행, 일정은 민재님과 합의 필요 - 슬랙에 공유하기, 소요 시간 2, 우선순위 낮음
+            * 페어로 진행, 일정은 민재님과 합의 필요 - 슬랙에 공유하기, 소요 시간 2, 우선순위 낮음 (P147)
 * (이민재 님) 튜토리얼 UI 구현 시 Rive 관련 Import 코드 2개가 있으면 인게임 UI 구현 코드와 충돌나지 않을까 우려
     * (세현 님) 드론 밑에 Rive 매니저가 있는데, 그 코드를 보니 Interaction 시 Drone isActive를 꺼서 Rive 구현물이 멈춰 이를 임의로 수정함. 
     * 결론: 복잡도가 높으니 임의로 페어2 브랜치 pull해서 진행
