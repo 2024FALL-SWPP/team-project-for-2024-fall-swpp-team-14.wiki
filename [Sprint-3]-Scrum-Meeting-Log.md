@@ -513,6 +513,7 @@
 |개인|편예빈|P83 | UI Implementation (7) Tutorial Mission UI |11.25|11.27| 3.5 |높음| 튜토리얼 맵 선택 시, 해당 맵의 최종 미션이 아니라면, 스테이지 클리어 화면을 활용하지 않고, 스테이지를 클리어(미션을 성공)할 때마다, 인게임 UI가 가리지 않는 적정 위치(화면 중앙 상단)에 현재 미션을 클리어했음을 안내하며, 다음 미션을 수행하도록 독려하는 텍스트 문구 형태와, 미션 성공 효과음을 제공하는 형태의 간소화된 UI를 제공합니다. (인게임 UI 좌측 상단 미션 부분은 적절히 업데이트가 병행되어야 합니다.) + 이미지 등을 활용해 사용자 편의성을 높입니다. 
 |개인|편예빈|P131 | NPC Firing Sound |11.28|11.28| 1 | 낮음 | 적NPC가 발사체를 발사할 때에 효과음을 추가합니다. 드론의 발사 소리와 조금 다르게 톤이 다른 발사 소리로 구현합니다.
 |개인|편예빈|P137 | Drone HP Deduction Sound |11.28|11.28| 1 | 낮음 | 드론의 HP가 감소할 때, 효과음을 발생시킵니다. 효과음은 금속이 부딪치는 소리 위주로 찾아 적용합니다. (작업자의 재량에 맡겨 후보를 슬랙에 공유해주세요.)
+|PP|-|P145 | PR template and Linter Reflection |11.20.|11.20.| 0.5 | 높음 | PR 템플릿 및 린터 추가.
 |PP|-|P148 | Unit testing on NPC firing and Drone HP deduction |11.29.|11.29. | 1.5 | 낮음 | Fake Drone, Fake Laser 를 만들어서 둘이 collide/trigger 됐을 때 소리가 나는지 확인, EnemyLaserController 를 모방한 코드를 만들어서 NPC Firing sound 가 나는지 확인
 |PP|-|P149 | Integrated testing on Tutorial mission map clear UI |12.1.| 12.2.| 1 | 낮음 | RiveAnimationManager.cs 상의 isTutorialMapMissionCleared 인풋에 따른  DroneController.cs의 droneGameState = DroneGameState.MapClear 상태 변화 확인 및 맵클리어 UI 디스플레이 함수 정상 작동 확인
 
