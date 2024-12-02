@@ -64,3 +64,5 @@ PP|Pair|박세현, 이민재|P147|11/29/2024|11/29/2024|2|37동|b164634|[링크]
 개인|Driver|오하준|P145|12/1/2024|12/1/2024|0.25|집|d33a7e8|-|린터가 C#만 확인하도록 변경
 개인|Driver|편예빈|P83|11/30/2024|12/01/2024|10|스플24스터디카페 한티역|d7237ac|-|튜토리얼 맵 UI, Rive 애니메이션 완료
 개인|Driver|오하준|P145|12/1/2024|12/1/2024|0.25|집|29cc1e6|-|린터 오류 수정 및 테스트
+PP|-|오하준, 편예빈|P148|12/1/2024|12/2/2024|1|온라인 Zoom|34f665e|[링크](https://drive.google.com/file/d/1x25IerbQJkOG35lcpzKw8E-RUjGXa0YY/view?usp=drive_link)|드론 데미지 효과음, NPC Shooting 관련 Unit Test 작성 및 테스트 완료
+PP|-|오하준, 편예빈|P149|12/1/2024|11/2/2024|2|온라인 Zoom|704fc1b|[링크](https://drive.google.com/file/d/1x25IerbQJkOG35lcpzKw8E-RUjGXa0YY/view?usp=drive_link)|맵 클리어 UI 관련 Integrated Test 작성 및 테스트 완료
