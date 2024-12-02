@@ -615,3 +615,55 @@
 ![image](https://github.com/user-attachments/assets/953bc648-6cb5-43e4-ae81-145d248c7f7c)
 
 <br/>
+
+
+-------------------------
+
+<br/>
+
+# 12/02 (Mon) Meeting
+## 참고용 페어별 백로그
+### Pair 1 백로그
+|분류|Driver|코드|백로그|시작일|종료일|소요 시간|우선순위|설명|
+|:--:|:----:|:--:|:----|:---:|:---:|:-----:|:-----:|:---|
+|PP|-|P145 | PR template and Linter Reflection |11.20.|11.20.| 0.5 | 높음 | PR 템플릿 및 린터 추가.
+|PP|-|P148 | Unit testing on NPC firing and Drone HP deduction |11.29.|11.29. | 1.5 | 낮음 | Fake Drone, Fake Laser 를 만들어서 둘이 collide/trigger 됐을 때 소리가 나는지 확인, EnemyLaserController 를 모방한 코드를 만들어서 NPC Firing sound 가 나는지 확인
+|PP|-|P149 | Integrated testing on Tutorial mission map clear UI |12.1.| 12.2.| 1 | 낮음 | RiveAnimationManager.cs 상의 isTutorialMapMissionCleared 인풋에 따른  DroneController.cs의 droneGameState = DroneGameState.MapClear 상태 변화 확인 및 맵클리어 UI 디스플레이 함수 정상 작동 확인
+
+<br/>
+
+### Pair 2 백로그
+|분류|Driver|코드|백로그|시작일|종료일|소요 시간|우선순위|설명|
+|:--:|:----:|:--:|:----|:---:|:---:|:-----:|:-----:|:---|
+|PP|-|P77 | UI Implementation (5) Stage Clear Screen |11.24|11.24| 1.5 |낮음| 플레이어가 현재 수행하던 미션을 성공했을 경우, 그 미션이 해당 맵의 최종 미션이 아닐 때, 인게임 카메라는 유지하되, 스테이지 클리어를 안내하는 UI가 제공됩니다. 해당 UI는, P79에서 구현한 미션 옆에 체크박스에 해당 미션이 완수되었을 때 체크 표시가 추가되고, 해당 미션에서 다음 미션으로 전환되는 시각 효과를 구현합니다. 
+|PP|-|P79 | UI Implementation (3.1) In-game screen mission |11.24|11.24| 2 |높음| 인게임 화면의 좌측 상단에 현재 수행하고 있는 미션을 글 형태로 디스플레이합니다. 
+|PP|-|P80 | UI Implementation (3.2) In-game screen alert stage |11.24|11.24| 1.5 |높음| 인게임 화면의 우측 상단에 경보 단계를 표기합니다. 현재 들어와 있는 맵의 전체 적 NPC를 대상으로 경보 단계의 최댓값을 표기합니다. 
+|PP|-|P81 | UI Implementation (3.3) In-game screen HP |11.26|11.26| 1.5 |높음| 인게임 화면의 우측 상단에 HP를 표기합니다. 플레이어 드론 개체의 최대 HP, 현재 HP 등의 정보를 제공합니다. 체력바의 형태를 사용합니다.
+|PP|-|P82 | UI Implementation (3.4) In-game screen left ammo |11.26|11.26| 1.5 |높음| 인게임 화면의 우측 하단에 잔여 탄알 수를 표기합니다. 플레이어 드론 개체의 잔여 탄알 수, 최대 탄알 수를 표기합니다. 플레이어의 발사체 발사 공격 메커니즘 및 장전 메커니즘과 연동된 정보입니다.
+|PP|-|P121 | Tutorial Map Update (NPC implementation application) |11.26|11.26| 1.5 | 중간 | 튜토리얼 맵에 적 NPC 구현 내용을 반영합니다. 이를 바탕으로 튜토리얼 맵의 오브젝트 배치를 조정합니다.
+|PP|-|P130 | NPC Firing Direction Change Animation |11.26|11.27| 3 | 낮음 | 적 NPC가 플레이어를 공격할 때, 플레이어의 고도가 적NPC보다 매우 높거나 낮을 경우, 적NPC의 발사체 각도는 변화하지만, 적 NPC의 팔 각도는 변하지 않아 생기는 부자연스러움 이슈가 없도록, 플레이어 드론과 적NPC 사이의 각도가 일정 정도로 높거나 낮을 때에 적NPC의 발사체 발사 자세의 팔 각도가 변화하도록 애니메이션 및 NPC 개체 내 발사체 발사 위치를 조정합니다. [구체적인 구현 내용은 P128번 리서치 노트를 참고합니다.](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-2%5D-P128-Research-Note)
+|PP|-|P147 | Integrated testing on HP Ingame UI | | | 2 | 낮음 | 드론 매니저 HP를 외부 스크립트에서 감소시키면서 Rive 매니저 내 UI 표시 값이 동일한지 검증하는 테스트
+
+<br/>
+
+## Pair 1(오하준, 편예빈) 작업 내용 공유
+> 미팅 사전 확인을 통해 본 문서에 추가한 사전 일정 계획 및 2일 16:30까지의 작업로그 확인 완료. 하기 불릿 포인트로 확인 필요 사항 작성함. <br/>
+* 작업 상황 입력
+
+<br/>
+
+## Pair 2(박세현, 이민재) 작업 내용 공유
+> 미팅 사전 확인을 통해 본 문서에 추가한 사전 일정 계획 및 2일 16:30까지의 작업로그 확인 완료. 하기 불릿 포인트로 확인 필요 사항 작성함. <br/>
+* 작업 상황 입력
+
+<br/>
+
+## 기타 논의 필요 사항
+* 추가 사항 입력
+
+<br/>
+
+## 미팅 사진
+
+
+<br/>
