@@ -47,7 +47,7 @@
 |PP|-|P133 | Main Map Fix (Adding objects to fix bug in PR11 + Object Collider Passthrough Bug in PR16) |11.21|11.21| 2.5 | 중간 | [메인 맵의 1층 광장에서, 드론이 적재물들 뒤로 돌아서 적 개체들의 시야를 피해 가지 못하고 딱맞게 끼여서 앞으로 잘 나가지 못하는 문제](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/11#issuecomment-2478109702)를 해결하기 위한 [맵 내 객체 조정을 진행합니다.](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-2%5D-Scrum-Meeting-Log#%EA%B8%B0%ED%83%80-%EB%85%BC%EC%9D%98-%ED%95%84%EC%9A%94-%EC%82%AC%ED%95%AD-4), [1층 레이저 방에서 노트북 방으로 가는 문(서버 object들로 막혀 있는 것)의 collider가 문의 위쪽 부분에는 적용되어 있지 않아 벽을 뚫고 드론이 이동하는 문제](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/16#issuecomment-2482243008)를 해결하기 위한 수정 작업을 진행합니다. 또한, 메인맵 벽면 모서리 콜라이더 미적용 이슈를 해결합니다.
 |PP|-|P134 | Interacting Server Indication in Main Map |11.21|11.21| 0.5 | 낮음 | 메인 맵 내 2층 서버실에 상호작용 대상 서버(가장 안쪽)이 상호작용 가능 대상임을 알 수 있게 하도록, 벽면에 화살표를 붙이는 등의 표식을 추가하는 형태로 구현합니다.
 |공통|페어2|P144 | Rive.app study |11.22|11.23| 2 | 높음 | UI 구현을 위한 솔루션 Rive.app을 개발팀 각자 스터디합니다.
-|PP|-|P147 | Integrated testing on HP Ingame UI | | | 2 | 낮음 | 드론 매니저 HP를 외부 스크립트에서 감소시키면서 Rive 매니저 내 UI 표시 값이 동일한지 검증하는 테스트
+|PP|-|P147 | Integrated testing on HP Ingame UI |11.29.|11.29.| 2 | 낮음 | 드론 매니저 HP를 외부 스크립트에서 감소시키면서 Rive 매니저 내 UI 표시 값이 동일한지 검증하는 테스트
 
 <br/>
 (공통 테스크는 이후 작업을 위해 토요일까지 수행하기로 페어 내 합의)
@@ -642,24 +642,35 @@
 |PP|-|P82 | UI Implementation (3.4) In-game screen left ammo |11.26|11.26| 1.5 |높음| 인게임 화면의 우측 하단에 잔여 탄알 수를 표기합니다. 플레이어 드론 개체의 잔여 탄알 수, 최대 탄알 수를 표기합니다. 플레이어의 발사체 발사 공격 메커니즘 및 장전 메커니즘과 연동된 정보입니다.
 |PP|-|P121 | Tutorial Map Update (NPC implementation application) |11.26|11.26| 1.5 | 중간 | 튜토리얼 맵에 적 NPC 구현 내용을 반영합니다. 이를 바탕으로 튜토리얼 맵의 오브젝트 배치를 조정합니다.
 |PP|-|P130 | NPC Firing Direction Change Animation |11.26|11.27| 3 | 낮음 | 적 NPC가 플레이어를 공격할 때, 플레이어의 고도가 적NPC보다 매우 높거나 낮을 경우, 적NPC의 발사체 각도는 변화하지만, 적 NPC의 팔 각도는 변하지 않아 생기는 부자연스러움 이슈가 없도록, 플레이어 드론과 적NPC 사이의 각도가 일정 정도로 높거나 낮을 때에 적NPC의 발사체 발사 자세의 팔 각도가 변화하도록 애니메이션 및 NPC 개체 내 발사체 발사 위치를 조정합니다. [구체적인 구현 내용은 P128번 리서치 노트를 참고합니다.](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-2%5D-P128-Research-Note)
-|PP|-|P147 | Integrated testing on HP Ingame UI | | | 2 | 낮음 | 드론 매니저 HP를 외부 스크립트에서 감소시키면서 Rive 매니저 내 UI 표시 값이 동일한지 검증하는 테스트
+|PP|-|P147 | Integrated testing on HP Ingame UI |11.29.|11.29.| 2 | 낮음 | 드론 매니저 HP를 외부 스크립트에서 감소시키면서 Rive 매니저 내 UI 표시 값이 동일한지 검증하는 테스트
 
 <br/>
 
 ## Pair 1(오하준, 편예빈) 작업 내용 공유
-> 미팅 사전 확인을 통해 본 문서에 추가한 사전 일정 계획 및 2일 16:30까지의 작업로그 확인 완료. 하기 불릿 포인트로 확인 필요 사항 작성함. <br/>
-* 작업 상황 입력
+> 미팅 사전 확인을 통해 본 문서에 추가한 사전 일정 계획 및 2일 13:30까지의 작업로그 확인 완료. 하기 불릿 포인트로 확인 필요 사항 작성함. <br/>
+* P83 시간 초과 사용 이슈 분석
+    * 기존 개발자 작업 시간 예측 7시간에 여유 1시간을 초과해 8시간을 할당했으나 현재 작업 시간 16.3시간 기록
+    * 본래 P83 목표 기능을 다 구현하지 못하였으나 할당 시간의 2배를 초과, Metrics Load factor 급속 악화
+    * 이에 대한 문제점 파악 및 개선 가능 방안 탐색 필요
+* P148, P149 작업 현황 분석 및 일정 계획 공유
 
 <br/>
 
 ## Pair 2(박세현, 이민재) 작업 내용 공유
-> 미팅 사전 확인을 통해 본 문서에 추가한 사전 일정 계획 및 2일 16:30까지의 작업로그 확인 완료. 하기 불릿 포인트로 확인 필요 사항 작성함. <br/>
-* 작업 상황 입력
+> 미팅 사전 확인을 통해 본 문서에 추가한 사전 일정 계획 및 2일 13:30까지의 작업로그 확인 완료. 하기 불릿 포인트로 확인 필요 사항 작성함. <br/>
+* P147 작업 내용 확인 완료
+    * 상기 페어1 PR 종료 후 main 기준 최신화 화요일 작업 예정
+    * 화요일 개발 완료 후 페어1 테스트 없이 PM 테스트 및 머지 예정
 
 <br/>
 
 ## 기타 논의 필요 사항
-* 추가 사항 입력
+* P83 관련 스프린트 4 추가 사항
+    * 튜토리얼 UI 내 Alert Bar 미구현 이슈
+    * 안내문구 Next 이동 방안 개선 (클릭이 아닌 스페이스키 혹은 행동 자동 인식)
+    * 상호작용 후 시선 아래 이동에 대한 시선 변동 수정
+    * Reset 시 미션 재시작 출발 위치 조정
+* 기타 논의 사항 입력
 
 <br/>
 
