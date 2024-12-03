@@ -66,3 +66,4 @@ PP|Pair|박세현, 이민재|P147|11/29/2024|11/29/2024|2|37동|b164634|[링크]
 개인|Driver|오하준|P145|12/1/2024|12/1/2024|0.25|집|29cc1e6|-|린터 오류 수정 및 테스트
 PP|-|오하준, 편예빈|P148|12/1/2024|12/2/2024|1|온라인 Zoom|34f665e|[링크](https://drive.google.com/file/d/1x25IerbQJkOG35lcpzKw8E-RUjGXa0YY/view?usp=drive_link)|드론 데미지 효과음, NPC Shooting 관련 Unit Test 작성 및 테스트 완료
 PP|-|오하준, 편예빈|P149|12/1/2024|11/2/2024|2|온라인 Zoom|704fc1b|[링크](https://drive.google.com/file/d/1x25IerbQJkOG35lcpzKw8E-RUjGXa0YY/view?usp=drive_link)|맵 클리어 UI 관련 Integrated Test 작성 및 테스트 완료
+PP|Pair|박세현, 이민재|-|12/3/2024|12/3/2024|-|서울대입구역 커피빈|-|[링크]()|main branch와 ui-implementation-3 branch의 merge 중 conflict 해결
