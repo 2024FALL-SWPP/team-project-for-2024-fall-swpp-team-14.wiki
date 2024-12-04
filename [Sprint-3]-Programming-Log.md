@@ -55,15 +55,15 @@ PP|Pair|박세현, 이민재|P130|11/27/2024|11/27/2024|0.25|서울대입구역 
 개인|Driver|오하준|P78|11/27/2024|11/27/2024|0.75|집|1f130ca|-|맵 클리어 UI 버그 수정([관련 링크](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/24#issuecomment-2503269450))
 PP|Pair|박세현, 이민재|P130|11/28/2024|11/28/2024|2.5|구글 미팅|7cf2870|[링크](https://drive.google.com/file/d/18nvL7B6SNRvDEaMFmS4UrDQiUaJ9I-uE/view?usp=sharing)| 총을 플레이어와의 상대 위치에 맞줘 위로/아래로 들고 사격하도록 변경.
 개인|Driver|편예빈|P131|11/27/2024|11/27/2024|0.85|집|34a8e74|-|NPC 레이저 효과음 완료 (테스팅 구현x)
-개인|Driver|편예빈|P137|11/27/2024|11/27/2024|0.25|집|34a8e74|-|드론 체력 감소 효과음 완료 (테스팅 구현x)
+개인|Driver|편예빈|P137|11/27/2024|11/27/2024|0.25|집|34a8e74|-|드론 체력 감소 효과음 완료 (테스팅 구현x)
 개인|Driver|편예빈|P83|11/29/2024|11/29/2024|1|집|-|-|튜토리얼 맵 UI 시나리오 짜고 필요한 변수들과 유니티와 어떻게 상호작용할 것인지 브레인스토밍
 PP|-|오하준, 편예빈|P148|11/29/2024|11/29/2024|1.5|온라인 Zoom|-|[링크](https://drive.google.com/file/d/1LUbH1P4vZiGqNXoOmxckbV3GJBaEX8d9/view?usp=drive_link)|유닛 테스트 회의 및 구현 확인
 개인|Driver|편예빈|P83|11/29/2024|11/30/2024|5.3|집|-|-|튜토리얼 맵 UI Rive 애니메이션 제작 완료 및 유니티에 업로드 (작업중)
 PP|Pair|박세현, 이민재|P147|11/29/2024|11/29/2024|2|37동|b164634|[링크](https://drive.google.com/file/d/1tqBK1-ctGrId3qD9p_Y3vbVM8uWMTE6_/view?usp=sharing)|HP UI 관련 Integrated Test 코드 작성 및 실행
-개인|Driver|오하준|P78|11/30/2024|12/1/2024|0.4|집|-|-|맵 클리어 불러오는 부분 작성 ([슬랙 링크](https://2024fallswppimo.slack.com/archives/C07R3BZ8GUU/p1732979024323669))
+개인|Driver|오하준|P78|11/30/2024|12/1/2024|0.4|집|-|-|맵 클리어 불러오는 부분 작성 ([슬랙 링크](https://2024fallswppimo.slack.com/archives/C07R3BZ8GUU/p1732979024323669))
 개인|Driver|오하준|P145|12/1/2024|12/1/2024|0.25|집|d33a7e8|-|린터가 C#만 확인하도록 변경
 개인|Driver|편예빈|P83|11/30/2024|12/01/2024|10|스플24스터디카페 한티역|d7237ac|-|튜토리얼 맵 UI, Rive 애니메이션 완료
 개인|Driver|오하준|P145|12/1/2024|12/1/2024|0.25|집|29cc1e6|-|린터 오류 수정 및 테스트
 PP|-|오하준, 편예빈|P148|12/1/2024|12/2/2024|1|온라인 Zoom|34f665e|[링크](https://drive.google.com/file/d/1x25IerbQJkOG35lcpzKw8E-RUjGXa0YY/view?usp=drive_link)|드론 데미지 효과음, NPC Shooting 관련 Unit Test 작성 및 테스트 완료
-PP|-|오하준, 편예빈|P149|12/1/2024|11/2/2024|2|온라인 Zoom|704fc1b|[링크](https://drive.google.com/file/d/1x25IerbQJkOG35lcpzKw8E-RUjGXa0YY/view?usp=drive_link)|맵 클리어 UI 관련 Integrated Test 작성 및 테스트 완료
+PP|-|오하준, 편예빈|P149|12/1/2024|12/2/2024|2|온라인 Zoom|704fc1b|[링크](https://drive.google.com/file/d/1x25IerbQJkOG35lcpzKw8E-RUjGXa0YY/view?usp=drive_link)|맵 클리어 UI 관련 Integrated Test 작성 및 테스트 완료
 PP|Pair|박세현, 이민재|-|12/3/2024|12/3/2024|3.25|서울대입구역 커피빈|55eb691|[링크](https://drive.google.com/file/d/13n2Y_p98DpSyPBXWSzrmKaMvawmX-y8b/view?usp=sharing)|main branch와 ui-implementation-3 branch의 merge 중 conflict 해결
