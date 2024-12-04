@@ -51,7 +51,7 @@ Sprint 3 Review Meeting | 12/16/2024 | 월 | 수업 종료 후 | 대면 |
 <br/>
 
 ## Reviewing Schedule
-![image](https://github.com/user-attachments/assets/1616c9a1-3339-4f31-9295-9eb6ddf41506)
+스프린트 리뷰 미팅으로 백로그 및 일정 계획이 스케줄 스프레드시트에 완성될 경우 캡처를 진행합니다.
 
 <br/>
 
@@ -62,8 +62,8 @@ Sprint 3 Review Meeting | 12/16/2024 | 월 | 수업 종료 후 | 대면 |
 
 <br/>
 
-### 수정 완료 스케줄 (11.21. 작성)
-![image](https://github.com/user-attachments/assets/50be2c7b-a04a-4294-ac32-fac95ded3f59)
+### 수정 완료 스케줄 (12.05. 작성)
+첫 스크럼 미팅으로 일정 계획이 페어별로 확정되면 캡처를 진행합니다.
 
 <br/>
 
