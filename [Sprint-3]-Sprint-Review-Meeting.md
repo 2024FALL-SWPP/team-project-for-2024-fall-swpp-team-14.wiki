@@ -2,8 +2,9 @@
 
 # 이번 스프린트의 작업 내용 회고
 ## 이번 스프린트에서 작업한 백로그
-마지막 PR 관련 Conflict 해소 후 merge 및 태스크 완료하고 캡처하여 첨부할 예정.
-2024.12.04. 15:00 [스케줄 관리 스프레드시트 캡처 내용](캡처 시 링크 넣기)
+![image](https://github.com/user-attachments/assets/bb803b22-8197-4b66-b278-6abed5073b9d)
+![image](https://github.com/user-attachments/assets/f14db6e4-2e49-421b-a329-3b6a576b02d3)
+2024.12.04. 15:00 [스케줄 관리 스프레드시트 캡처 내용](https://docs.google.com/spreadsheets/d/1gqXlHN1e2AbBgPFLfBjoNnpK1d-hxinXr4fRwoZFYCg/edit?gid=1533464390#gid=1533464390&range=A93)
 
 <br/>
 
@@ -168,11 +169,11 @@ P100 | Debug in Mission (2-1) | 2 |높음| 맵2 후반부 수행 플레이 테�
 |코드|백로그|소요 시간|우선순위|설명|
 |:--:|:-----|:-----:|:-----:|:---|
 P93 | UI Test (2) Ingame UI | 1 |높음| 인게임 화면 (체력 표기, 경보 단계 표기 등) UI에 대한 테스트를 진행합니다.
-P | Debug in UI (2) | 2 |중간| UI 테스트에서 확인된 버그들을 고칩니다.
+P152 | Debug in UI (2) | 2 |중간| UI 테스트에서 확인된 버그들을 고칩니다.
 P96 | Mission Test (2) Map2 Mission 1 | 1 |낮음| 맵2 미션 1 수행 플레이 테스트를 진행합니다.
-P | Debug in Mission (1-2) | 2 |중간| 튜토리얼 및 맵2 미션 전반부 수행 플레이 테스트에서 확인된 버그들을 고칩니다.
+P153 | Debug in Mission (1-2) | 2 |중간| 튜토리얼 및 맵2 미션 전반부 수행 플레이 테스트에서 확인된 버그들을 고칩니다.
 P99 | Mission Test (4) Map2 Mission 3 | 1 |높음| 맵2 미션 4 수행 플레이 테스트를 진행합니다.
-P1 | Debug in Mission (2-2) | 2 |높음| 맵2 후반부 수행 플레이 테스트에서 확인된 버그들을 고칩니다.
+P154 | Debug in Mission (2-2) | 2 |높음| 맵2 후반부 수행 플레이 테스트에서 확인된 버그들을 고칩니다.
 
 <br/>
 
