@@ -206,26 +206,57 @@ P154 | Debug in Mission (2-2) | 2 |높음| 맵2 후반부 수행 플레이 테�
 <br/>
 
 ## 새로이 고려할 내용
-* 추가 제안 아이템
+* 추가 필수 아이템
     * Export 관련 백로그
         * 내용: 게임의 최종 산출물 형태를 정의하고, Export를 완료합니다.
         * 건의 시점: [12/02 스크럼 미팅](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-3%5D-Scrum-Meeting-Log#%EA%B8%B0%ED%83%80-%EB%85%BC%EC%9D%98-%ED%95%84%EC%9A%94-%EC%82%AC%ED%95%AD-5)
-    * 사용자 친화성 향상을 위한 자막 제공 백로그
-        * 내용: 플레이어가 시나리오대로 행동을 하기 위해 자막, 혹은 시간 여건이 될 경우 TTS 활용 음성을 통해 안내를 제공하여, 플레이 과정에서 사용자가 시나리오를 쉽게 이해할 수 있도록 합니다. (튜토리얼 맵은 이미 자막 안내 문구가 있으므로 메인 맵에만 추가하면 될 것으로 추정)
-        * 건의 시점: [스프린트3 킥오프 미팅](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-3%5D-Kickoff-Meeting#%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-4-%EC%B6%94%EA%B0%80-%EC%A0%9C%EC%95%88-%EC%95%84%EC%9D%B4%ED%85%9C)
-    * BGM 변경 고려 아이템
-        * 내용: 현재의 BGM을 고칠 필요가 있다고 느낄 경우 새로운 BGM 탐색 및 수정
-        * 건의 시점: [11/14 스프린트2 스크럼 미팅](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-2%5D-Scrum-Meeting-Log#%EA%B8%B0%ED%83%80-%EB%85%BC%EC%9D%98-%ED%95%84%EC%9A%94-%EC%82%AC%ED%95%AD-3)
 * 디버깅 아이템
     * 튜토리얼 UI 수정 백로그
         * 내용
             * 튜토리얼 UI 내 Alert Bar 미구현 이슈
             * 안내문구 Next 이동 방안 개선 (클릭이 아닌 스페이스키 혹은 행동 자동 인식)
             * 상호작용 후 시선 아래 이동에 대한 시선 변동 수정
-        * 건의 시점: [12/02 스크럼 미팅](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-3%5D-Scrum-Meeting-Log#%EA%B8%B0%ED%83%80-%EB%85%BC%EC%9D%98-%ED%95%84%EC%9A%94-%EC%82%AC%ED%95%AD-5)
+        * 건의 시점 (1): [12/02 스크럼 미팅](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-3%5D-Scrum-Meeting-Log#%EA%B8%B0%ED%83%80-%EB%85%BC%EC%9D%98-%ED%95%84%EC%9A%94-%EC%82%AC%ED%95%AD-5)
+        * 건의 시점 (2): [PR37번 노트](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/37#issue-2708341329)
     * 메인 맵, 튜토리얼 맵 미션 재시작 시 위치 & 미션 UI 정상 조정
         * 내용: 맵 선택 화면에서 특정 미션을 클릭하거나, 혹은 특정 미션 수행 중 게임 오버가 되었을 때, 전체 게임의 초기 지점이 아닌 해당 미션의 초기 시작점에서 재시작하며, 인게임 미션 UI도 해당 미션부터 재시작하는 것으로 조정한다.
         * 건의 시점: [12/02 스크럼 미팅](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-3%5D-Scrum-Meeting-Log#%EA%B8%B0%ED%83%80-%EB%85%BC%EC%9D%98-%ED%95%84%EC%9A%94-%EC%82%AC%ED%95%AD-5)
+        * 건의 시점 (2): [PR28번 테스트 과정](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/28#issuecomment-2506886919)
+        * 건의 시점 (3): [PR26번 테스트 과정](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/26#issuecomment-2516202902)
+    * 튜토리얼 맵 마지막 상호작용 미션 미작동
+        * 내용: 튜토리얼 미션 수행 과정에서 마지막 미션인 컴퓨터 상호작용(2번째 상호작용)이 작동하지 않아 마지막 미션 클리어 및 맵 클리어가 되지 않습니다. 
+        * 건의 시점: [PR26번 테스트 과정](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/26#issuecomment-2516202902)
+    * 메인맵 탈출 미션 완료 후 맵 클리어 미작동
+        * 내용: 메인 맵 마지막 미션인 탈출 미션 클리어 후 맵 클리어 UI가 나타나지 않아 수정 필요.
+        * 건의 시점: [PR26번 테스트 과정](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/26#issuecomment-2516202902)
+    * 메인맵 노트북 상호작용 시 상호작용 키 안내 UI 사라지지 않아 글자 겹침 해소
+        * 내용: 메인 맵 노트북 상호작용 미션 시, F키를 통한 상호작용 진행 중 상태일 때, F키 안내 UI가 사라지지 않아 불편함. 
+        * 건의 시점: [PR26번 테스트 과정](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/26#issuecomment-2516202902)
+    * 메인맵 탈출 미션 정의 수정 적용
+        * 내용: 메인 맵 마지막 미션인 탈출 미션이 사용자에게 인식되는 것보다 그 명세가 지나치게 좁습니다. 현재는 메인맵 건물 상단 구멍을 통해 탈출해야만 탈출 인식이 되는데, 메인 맵 주요 건물로부터 일정 거리 이상 벗어나기만 하면 탈출 완료 판정을 해주도록 수정 필요. 미션 설명이 불친절해 게임 완료 요건 완화 필요. 
+        * 건의 시점: [PR26번 테스트 과정](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/26#issuecomment-2516202902)
+    * 메인맵 탈출 미션 수행 시 빨간색 깜빡임 지속 진행
+        * 내용: 마지막 탈출 미션 시작 및 경보 3단계 지정 시 카메라 화면이 가득차게 빨간색 깜빡임이 게임 종료까지 지속되어야 하는데, 일회만 작동하고 종료됨. 탈출 미션 성공, 경보단계 3단계 아래로 변동될 때까지는 계속 지속되어야 함. 
+        * 건의 시점: [PR26번 테스트 과정](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/26#issuecomment-2516202902)
+    * 초기 화면 타이핑 애니메이션 작동 오류 수정
+        * 내용: 게임 초기 시작화면에서 다른 기능 구현 내용과의 충돌로 기존 타이핑 애니메이션이 작동하지 않아 다시 작동되도록 수정 필요. 
+        * 건의 시점: [PR28번 테스트 과정](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/28#issuecomment-2509028844)
+    * 로봇 죽음 시 벽 통과 해결 (해당 이슈는 공수 대비 효용 낮아 우선순위 낮아 스프린트4 대상 미포함 예정.)
+        * 내용: 적 NPC 로봇이 죽을 때에 그 시체가 애니메이션을 통해 눕는 과정에서 벽을 통과하는 문제를 해결합니다. 
+        * 건의 시점: [PR16번 테스트 과정](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/16#issue-2664357687)
+* 개선 제안 아이템
+    * 탈출 미션(경보 3단계)에서 BGM 긴박하게 변경하기
+        * 내용: 메인맵 마지막 탈출 미션 수행 시 긴박함을 높이기 위해 청각적 효과를 제공합니다. 이를 위해, 탈출 미션 시작(서버실 상호작용 완료) 시 BGM이 긴박한 배경음악으로 변경됩니다. 해당 음악은 탈출 미션 성공(맵 클리어) 시 종료되며 원래 BGM을 다시 재생시킵니다. 
+        * 건의 시점: [PR19번 테스트 과정](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/19#issuecomment-2500996259)
+    * 초기 화면 & 맵/미션 선택 화면에서 BGM 추가
+        * 내용: 게임 시작화면, 맵 선택 화면용 BGM을 추가하기. 이를 통해 기존에 아무런 소리가 나지 않으니 굉장히 심심하게 느껴지는 부분을 보완해 게임성을 높임.
+        * 건의 시점: [PR28번 테스트 과정](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/28#issuecomment-2509028844)
+    * 사용자 친화성 향상을 위한 자막 제공 백로그
+        * 내용: 플레이어가 시나리오대로 행동을 하기 위해 자막, 혹은 시간 여건이 될 경우 TTS 활용 음성을 통해 안내를 제공하여, 플레이 과정에서 사용자가 시나리오를 쉽게 이해할 수 있도록 합니다. (튜토리얼 맵은 이미 자막 안내 문구가 있으므로 메인 맵에만 추가하면 될 것으로 추정)
+        * 건의 시점: [스프린트3 킥오프 미팅](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-3%5D-Kickoff-Meeting#%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-4-%EC%B6%94%EA%B0%80-%EC%A0%9C%EC%95%88-%EC%95%84%EC%9D%B4%ED%85%9C)
+    * BGM 변경 고려 아이템
+        * 내용: 현재의 BGM을 고칠 필요가 있다고 느낄 경우 새로운 BGM 탐색 및 수정
+        * 건의 시점: [11/14 스프린트2 스크럼 미팅](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-2%5D-Scrum-Meeting-Log#%EA%B8%B0%ED%83%80-%EB%85%BC%EC%9D%98-%ED%95%84%EC%9A%94-%EC%82%AC%ED%95%AD-3)
 
 <br/>
 
