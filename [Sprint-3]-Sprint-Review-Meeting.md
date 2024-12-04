@@ -2,8 +2,8 @@
 
 # 이번 스프린트의 작업 내용 회고
 ## 이번 스프린트에서 작업한 백로그
-![image](https://github.com/user-attachments/assets/bb803b22-8197-4b66-b278-6abed5073b9d)
-![image](https://github.com/user-attachments/assets/f14db6e4-2e49-421b-a329-3b6a576b02d3)
+![image](https://github.com/user-attachments/assets/092f1430-d2d6-45d7-b344-eb810175551b)
+![image](https://github.com/user-attachments/assets/657e2183-d08e-4cb3-a7e9-104ad7fe1f42)
 2024.12.04. 15:00 [스케줄 관리 스프레드시트 캡처 내용](https://docs.google.com/spreadsheets/d/1gqXlHN1e2AbBgPFLfBjoNnpK1d-hxinXr4fRwoZFYCg/edit?gid=1533464390#gid=1533464390&range=A93)
 
 <br/>
