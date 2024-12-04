@@ -7,6 +7,7 @@
         <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-3%5D-Kickoff-Meeting"> [Sprint 3] Kickoff Meeting </a></li>
         <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-3%5D-Programming-Log"> [Sprint 3] Programming Log </a></li>
         <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-3%5D-Scrum-Meeting-Log"> [Sprint 3] Scrum Meeting Log </a></li>
+        <li><a href = "https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-3%5D-Sprint-Review-Meeting"> [Sprint 3] Sprint Review Meeting </a></li>
     </ul>
 <h1>Sprint 2</h1>
     <ul>
