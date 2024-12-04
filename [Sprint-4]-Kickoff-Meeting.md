@@ -81,7 +81,7 @@ Sprint 4 Review Meeting | 12/16/2024 | 월 | 수업 종료 후 | 대면 |
 <br/>
 
 ## Reviewing Schedule
-스프린트 리뷰 미팅으로 백로그 및 일정 계획이 스케줄 스프레드시트에 완성될 경우 캡처를 진행합니다.
+![image](https://github.com/user-attachments/assets/e51985dd-e71f-4928-ac8b-b48ae50ad05e)
 
 <br/>
 
