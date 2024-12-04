@@ -211,6 +211,9 @@ P154 | Debug in Mission (2-2) | 2 |높음| 맵2 후반부 수행 플레이 테�
         * 내용: 게임의 최종 산출물 형태를 정의하고, Export를 완료합니다.
         * 건의 시점: [12/02 스크럼 미팅](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-3%5D-Scrum-Meeting-Log#%EA%B8%B0%ED%83%80-%EB%85%BC%EC%9D%98-%ED%95%84%EC%9A%94-%EC%82%AC%ED%95%AD-5)
 * 디버깅 아이템
+    * Mac 환경 내에서 현재 구현물 확인 불가 이슈
+        * 내용: 스프린트3 페어2 브랜치 구현물을 페어1에서 받아서 실행하려고 할 때, MapV2 오픈 시 무한 로딩 이슈가 발생함을 확인. 스크럼 미팅 진행 중 확인해본 결과 현재 PC 플랫폼 차이 및 Rive 관련 이슈 의심 중. 
+        * 건의 시점: [11/30 스크럼 미팅](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-3%5D-Scrum-Meeting-Log#%EA%B8%B0%ED%83%80-%EB%85%BC%EC%9D%98-%ED%95%84%EC%9A%94-%EC%82%AC%ED%95%AD-4)
     * 튜토리얼 UI 수정 백로그
         * 내용
             * 튜토리얼 UI 내 Alert Bar 미구현 이슈
