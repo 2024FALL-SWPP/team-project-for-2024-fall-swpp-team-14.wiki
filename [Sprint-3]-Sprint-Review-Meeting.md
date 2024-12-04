@@ -76,48 +76,52 @@ P134 | Interacting Server Indication in Main Map | 0.5 | 낮음 | 메인 맵 내
 
 ## 스프린트 진행 중 백로그 조정 사항
 ### 신규 태스크 신설
+* P146 Debugging (3) Canvas Rendering Position Fix 신규 태스크 신설
+    * 태스크 소요 시간 / 우선 순위: 0.75 / 높
+    * 태스크 내용: 캔버스 렌더링 위치를 드론 카메라 앞으로 (최대한 가까이) 조정하여 [Rive와 In-game UI와의 충돌 이슈를 해소합니다.](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-3%5D-Scrum-Meeting-Log#%EA%B8%B0%ED%83%80-%EB%85%BC%EC%9D%98-%ED%95%84%EC%9A%94-%EC%82%AC%ED%95%AD-2)
+    * 태스크 추가 시점: [11월 25일 스크럼 미팅](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-3%5D-Scrum-Meeting-Log#%EA%B8%B0%ED%83%80-%EB%85%BC%EC%9D%98-%ED%95%84%EC%9A%94-%EC%82%AC%ED%95%AD-2) 
+    * 태스크 추가 사유: 스크럼 미팅 때 테스트 과정에서 등장한 Rive와 인게임 UI의 충돌 버그를 해결하기 위해 팀 내 논의를 통해 해결 방안을 제안해 백로그를 부여하고 디버깅을 진행함.
 * P147 Integrated testing on HP Ingame UI 신규 태스크 신설
     * 태스크 소요 시간 / 우선 순위: 2 / 낮음
     * 태스크 내용: 드론 매니저 HP를 외부 스크립트에서 감소시키면서 Rive 매니저 내 UI 표시 값이 동일한지 검증하는 테스트
-    * 태스크 추가 시점: [00월 00일 스크럼 미팅](링크) 때 ~
-    * 태스크 추가 사유: ~
+    * 태스크 추가 시점: [11월 28일 스크럼 미팅](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-3%5D-Scrum-Meeting-Log#%EA%B8%B0%ED%83%80-%EB%85%BC%EC%9D%98-%ED%95%84%EC%9A%94-%EC%82%AC%ED%95%AD-3)
+    * 태스크 추가 사유: 테스팅 관련 수업이 스프린트 후반부에 11월 27일 일회적으로 진행됨에 따라, 스프린트 전체 내용에 일관되게 테스트 내용을 적용하기 어렵다고 판단, 최소 각 페어가 1회 이상의 유닛 테스트, 1회 이상의 Integrated 테스트를 진행해볼 수 있도록 테스팅을 반영하기로 결정. 단, 이전 작업 시간 예측치는 구체적으로 테스팅 내용을 배우기 전에 설정되어, 테스팅 관련 시간이 충분히 포함되었지 않다고 판단, 별도의 테스팅 관련 백로그를 신설하여, 테스팅에 대해 학습하고 직접 프로젝트에 실천하고자 함. 
 * P148 Unit testing on NPC firing and Drone HP deduction 신규 태스크 신설
     * 태스크 소요 시간 / 우선 순위: 1.5 / 낮음
     * 태스크 내용: Fake Drone, Fake Laser 를 만들어서 둘이 collide/trigger 됐을 때 소리가 나는지 확인, EnemyLaserController 를 모방한 코드를 만들어서 NPC Firing sound 가 나는지 확인
-    * 태스크 추가 시점: [00월 00일 스크럼 미팅](링크) 때 ~
-    * 태스크 추가 사유: ~
+    * 태스크 추가 시점: [11월 28일 스크럼 미팅](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-3%5D-Scrum-Meeting-Log#%EA%B8%B0%ED%83%80-%EB%85%BC%EC%9D%98-%ED%95%84%EC%9A%94-%EC%82%AC%ED%95%AD-3)
+    * 태스크 추가 사유: 테스팅 관련 수업이 스프린트 후반부에 11월 27일 일회적으로 진행됨에 따라, 스프린트 전체 내용에 일관되게 테스트 내용을 적용하기 어렵다고 판단, 최소 각 페어가 1회 이상의 유닛 테스트, 1회 이상의 Integrated 테스트를 진행해볼 수 있도록 테스팅을 반영하기로 결정. 단, 이전 작업 시간 예측치는 구체적으로 테스팅 내용을 배우기 전에 설정되어, 테스팅 관련 시간이 충분히 포함되었지 않다고 판단, 별도의 테스팅 관련 백로그를 신설하여, 테스팅에 대해 학습하고 직접 프로젝트에 실천하고자 함. 
 * P149 Integrated testing on Tutorial mission map clear UI 신규 태스크 신설
     * 태스크 소요 시간 / 우선 순위: 1 / 낮음
     * 태스크 내용: RiveAnimationManager.cs 상의 isTutorialMapMissionCleared 인풋에 따른 DroneController.cs의 droneGameState = DroneGameState.MapClear 상태 변화 확인 및 맵클리어 UI 디스플레이 함수 정상 작동 확인
-    * 태스크 추가 시점: [00월 00일 스크럼 미팅](링크) 때 ~
-    * 태스크 추가 사유: ~
+    * 태스크 추가 시점: [11월 28일 스크럼 미팅](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-3%5D-Scrum-Meeting-Log#%EA%B8%B0%ED%83%80-%EB%85%BC%EC%9D%98-%ED%95%84%EC%9A%94-%EC%82%AC%ED%95%AD-3)
+    * 태스크 추가 사유: 테스팅 관련 수업이 스프린트 후반부에 11월 27일 일회적으로 진행됨에 따라, 스프린트 전체 내용에 일관되게 테스트 내용을 적용하기 어렵다고 판단, 최소 각 페어가 1회 이상의 유닛 테스트, 1회 이상의 Integrated 테스트를 진행해볼 수 있도록 테스팅을 반영하기로 결정. 단, 이전 작업 시간 예측치는 구체적으로 테스팅 내용을 배우기 전에 설정되어, 테스팅 관련 시간이 충분히 포함되었지 않다고 판단, 별도의 테스팅 관련 백로그를 신설하여, 테스팅에 대해 학습하고 직접 프로젝트에 실천하고자 함. 
 
 <br/>
 
 ### 우선순위 조정
-* P백로그넘버 우선순위 OO -> OO
-    * 우선순위 조정 시점: [스프린트 킥오프 미팅 (2024.OO.OO.)](링크 입력)
-    * 우선순위 조정 사유: ~
+* 금번 스프린트 내에 기존부터 있던 백로그의 중도 우선순위 변경은 진행되지 않음. 
 
 <br/>
 
 ### 소요 시간 조정
 * P76 UI Implementation (4) Game Over Screen 소요 시간 1.5 -> 1
-    * 소요 시간 조정 시점: [스프린트 킥오프 미팅 (2024.OO.OO.)](링크 입력)
-    * 소요 시간 조정 사유: ~
+    * 소요 시간 조정 시점: [스크럼 미팅 (2024.11.25.)](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-3%5D-Scrum-Meeting-Log#%EA%B8%B0%ED%83%80-%EB%85%BC%EC%9D%98-%ED%95%84%EC%9A%94-%EC%82%AC%ED%95%AD-2)
+    * 소요 시간 조정 사유: 오하준님은 개인 요청으로 Rive 사용 어려움으로 인해 이후 UI 작업(맵 클리어 스크린, 게임 오버 스크린)에 대해 Rive 사용하지 않되 무료AI 툴 등을 사용 고려해 버튼 등 구현하도록 하여 명세 변경하여 작업하기로 결정.그에 따라 기존 Rive 사용에 따른 오하준님 UI작업 소요시간 예측치 증가분(30분 추가)를 다시 원복하여 예상치 조정을 진행. 
 * P78 UI Implementation (6) Map Clear Screen 소요 시간 1.5 -> 1
-    * 소요 시간 조정 시점: [스프린트 킥오프 미팅 (2024.OO.OO.)](링크 입력)
-    * 소요 시간 조정 사유: ~
+    * 소요 시간 조정 시점: [스크럼 미팅 (2024.11.25.)](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-3%5D-Scrum-Meeting-Log#%EA%B8%B0%ED%83%80-%EB%85%BC%EC%9D%98-%ED%95%84%EC%9A%94-%EC%82%AC%ED%95%AD-2)
+    * 소요 시간 조정 사유: 오하준님은 개인 요청으로 Rive 사용 어려움으로 인해 이후 UI 작업(맵 클리어 스크린, 게임 오버 스크린)에 대해 Rive 사용하지 않되 무료AI 툴 등을 사용 고려해 버튼 등 구현하도록 하여 명세 변경하여 작업하기로 결정.그에 따라 기존 Rive 사용에 따른 오하준님 UI작업 소요시간 예측치 증가분(30분 추가)를 다시 원복하여 예상치 조정을 진행. 
 * P83 UI Implementation (7) Tutorial Mission UI 소요 시간 3.5 -> 8
-    * 소요 시간 조정 시점: [스프린트 킥오프 미팅 (2024.OO.OO.)](링크 입력)
-    * 소요 시간 조정 사유: ~
+    * 소요 시간 조정 시점: [스크럼 미팅 (2024.11.28.)](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-3%5D-Scrum-Meeting-Log#pair-1%EC%98%A4%ED%95%98%EC%A4%80-%ED%8E%B8%EC%98%88%EB%B9%88-%EC%9E%91%EC%97%85-%EB%82%B4%EC%9A%A9-%EA%B3%B5%EC%9C%A0-3)
+    * 소요 시간 조정 사유: 해당 태스크와 유사한 태스크인 P75번 진행 과정에서 편예빈님이 기존 예측치 2.5시간을 대폭 상회하는 8.8시간을 소요해 작업을 진행. 이에 해당 P75 태스크 관련 시간 초과 사유를 묻고, 시간 예측치 조정 필요 여부를 논의한 결과, 아직 작업하지 않은 잔여 태스크 백로그 P83의 시간을 대폭 증가시킴. 예빈님의 예상 작업 시간 7시간을 예측치로 받아 1시간 여유를 두고 8시간으로 예측치를 조정. 
 
 <br/>
 
 ### 기타 조정
 * P145 PR template and Linter Reflection 개인 작업에서 페어 프로그래밍으로 조정
     * [스프린트 킥오프 시점에 개인 백로그로 별도 구성함](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-3%5D-Kickoff-Meeting#%EA%B0%9C%EC%9D%B8-%EB%B0%B1%EB%A1%9C%EA%B7%B8)
-    * 
+    * 그러나 [11월 28일 스크럼 미팅](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-3%5D-Scrum-Meeting-Log#%EA%B8%B0%ED%83%80-%EB%85%BC%EC%9D%98-%ED%95%84%EC%9A%94-%EC%82%AC%ED%95%AD-3) 진행 과정에서, Linter 관련 추가 수정이 필요하다는 논의가 진행되었고, 기존 담당자인 편예빈님의 작업 로드가 많은 관계로, 동일 페어의 오하준님이 추가 태스크를 수행하기로 변경하여, 개인 태스크에서 페어 태스크로 백로그 분류를 변경해 두 페어 구성원 모두 작업에 참여하고 동일한 시간을 인정받는 것으로 변경함. 
+
 <br/>
 
 ## 스프린트 회고 시점의 조정된 백로그
@@ -200,7 +204,26 @@ P154 | Debug in Mission (2-2) | 2 |높음| 맵2 후반부 수행 플레이 테�
 <br/>
 
 ## 새로이 고려할 내용
-* 정리
+* 추가 제안 아이템
+    * Export 관련 백로그
+        * 내용: 게임의 최종 산출물 형태를 정의하고, Export를 완료합니다.
+        * 건의 시점: [12/02 스크럼 미팅](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-3%5D-Scrum-Meeting-Log#%EA%B8%B0%ED%83%80-%EB%85%BC%EC%9D%98-%ED%95%84%EC%9A%94-%EC%82%AC%ED%95%AD-5)
+    * 사용자 친화성 향상을 위한 자막 제공 백로그
+        * 내용: 플레이어가 시나리오대로 행동을 하기 위해 자막, 혹은 시간 여건이 될 경우 TTS 활용 음성을 통해 안내를 제공하여, 플레이 과정에서 사용자가 시나리오를 쉽게 이해할 수 있도록 합니다. (튜토리얼 맵은 이미 자막 안내 문구가 있으므로 메인 맵에만 추가하면 될 것으로 추정)
+        * 건의 시점: [스프린트3 킥오프 미팅](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-3%5D-Kickoff-Meeting#%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-4-%EC%B6%94%EA%B0%80-%EC%A0%9C%EC%95%88-%EC%95%84%EC%9D%B4%ED%85%9C)
+    * BGM 변경 고려 아이템
+        * 내용: 현재의 BGM을 고칠 필요가 있다고 느낄 경우 새로운 BGM 탐색 및 수정
+        * 건의 시점: [11/14 스프린트2 스크럼 미팅](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-2%5D-Scrum-Meeting-Log#%EA%B8%B0%ED%83%80-%EB%85%BC%EC%9D%98-%ED%95%84%EC%9A%94-%EC%82%AC%ED%95%AD-3)
+* 디버깅 아이템
+    * 튜토리얼 UI 수정 백로그
+        * 내용
+            * 튜토리얼 UI 내 Alert Bar 미구현 이슈
+            * 안내문구 Next 이동 방안 개선 (클릭이 아닌 스페이스키 혹은 행동 자동 인식)
+            * 상호작용 후 시선 아래 이동에 대한 시선 변동 수정
+        * 건의 시점: [12/02 스크럼 미팅](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-3%5D-Scrum-Meeting-Log#%EA%B8%B0%ED%83%80-%EB%85%BC%EC%9D%98-%ED%95%84%EC%9A%94-%EC%82%AC%ED%95%AD-5)
+    * 메인 맵, 튜토리얼 맵 미션 재시작 시 위치 & 미션 UI 정상 조정
+        * 내용: 맵 선택 화면에서 특정 미션을 클릭하거나, 혹은 특정 미션 수행 중 게임 오버가 되었을 때, 전체 게임의 초기 지점이 아닌 해당 미션의 초기 시작점에서 재시작하며, 인게임 미션 UI도 해당 미션부터 재시작하는 것으로 조정한다.
+        * 건의 시점: [12/02 스크럼 미팅](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-3%5D-Scrum-Meeting-Log#%EA%B8%B0%ED%83%80-%EB%85%BC%EC%9D%98-%ED%95%84%EC%9A%94-%EC%82%AC%ED%95%AD-5)
 
 <br/>
 
