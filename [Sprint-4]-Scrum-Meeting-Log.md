@@ -16,7 +16,7 @@
 |:--:|:----:|:--:|:----|:---:|:---:|:-----:|:-----:|:---|
 |개인|편예빈|P92 | UI Test (1) Screen UI | 1 |낮음| 게임 화면 (초기, 메뉴, 게임 오버, 스테이지/맵 클리어 등) UI에 대한 테스트를 진행합니다.
 |개인|오하준|P95 | Mission Test (1) Tutorial | 1 |중간| 튜토리얼 미션 수행 플레이 테스트를 진행합니다.
-|||P157 | Refactoring (2) Interaction Manager | 1 | 낮음 | Interaction Manager를 당초 설계 Singleton 패턴 적용했다가 수정되며 코드가 혼잡해져 정리를 진행
+|PP|오하준|P157 | Refactoring (2) Interaction Manager | 1 | 낮음 | Interaction Manager를 당초 설계 Singleton 패턴 적용했다가 수정되며 코드가 혼잡해져 정리를 진행
 |개인|오하준|P158 | Debugging (1) Mac Environment Error | 4 | 높음 | Mac 환경 내에서 현재 구현물 확인 불가 이슈. 스프린트3 페어2 브랜치 구현물을 페어1에서 받아서 실행하려고 할 때, MapV2 오픈 시 무한 로딩 이슈가 발생함을 확인. 스크럼 미팅 진행 중 확인해본 결과 현재 PC 플랫폼 차이 및 Rive 관련 이슈 의심 중. 소요 시간 초과 시 미해결로 간주하고 안정적으로 스프린트 운영하기 위해 백로그 할당 조정
 |개인|편예빈|P159 | Debugging (2) Tutorial UI Revision | 8 | 높음 | 튜토리얼 UI 내 Alert Bar 미구현 이슈 - Rive 파일이 아닌, 일반 이미지 파일로 Alert Bar를 불러와서 UI에 붙이고, 말로써만 경보 단계 서술을 튜토리얼 UI에서 제공하는 형태로 대체 제공. 내문구 Next 이동 방안 개선 (클릭이 아닌 스페이스키). 상호작용 후 시선 아래 이동에 대한 시선 변동 수정.
 |개인|오하준|P161 | Debugging (4) Tutorial Last Interaction Error | 2.5 | 높음 | 튜토리얼 미션 수행 과정에서 마지막 미션인 컴퓨터 상호작용(2번째 상호작용)이 작동하지 않아 마지막 미션 클리어 및 맵 클리어가 되지 않는 오류 해결.
