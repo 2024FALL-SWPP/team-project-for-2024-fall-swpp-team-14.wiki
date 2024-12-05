@@ -344,7 +344,7 @@ Awake 함수에서 Rive 파일들을 화면에 표시하는 데 필요한 객체
 
 <br/>
 
-### 페어 당 1회 이상의 Unit Test 직접 실천
+### 페어 당 1회 이상의 Unit Test 직접 실천 (스프린트3)
 #### P148 - 드론 데미지 효과음, NPC Shooting 관련 Unit Test
 * 원 글 출처 (GitHub PR 코멘트): https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/38#issuecomment-2510627395
 
@@ -384,7 +384,7 @@ StartMissionTest.cs : Unit Test로 RiveAnimationManager.cs의 isMainMapMissionCl
 
 <br/>
 
-### 페어 당 1회 이상의 Integrated Test 직접 실천
+### 페어 당 1회 이상의 Integrated Test 직접 실천 (스프린트3)
 #### P149 - 맵 클리어 UI 관련 Integrated Test
 * 원 글 출처 (GitHub PR 코멘트): https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/38#issuecomment-2509663608
 
