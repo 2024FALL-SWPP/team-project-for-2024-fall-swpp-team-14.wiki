@@ -426,3 +426,46 @@ HPIntegrateTest.cs : Integrate Test로 Rive를 사용한 UI와 Drone 내부의 �
 
 # 리팩토링 (스프린트 4~)
 스프린트 3에서는 해당 사항 없음.
+
+<br/>
+
+-----------------------
+
+<br/>
+
+# 그외
+## Linter 및 PR Template
+수업 중에 진행된 실습 내용을 실제 개발 프로젝트에 적용하고자 노력하였습니다. <br/>
+
+<br/>
+
+* 11월 20일 PR 템플릿 내용 반영 커밋
+    * [Create pull_request_template.md](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/commit/c895227f75cf2afd2d139142ba2b3a21ae9108bc)
+    * [Fix: update pull_request_template.md](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/commit/137c545080b68456d650576ced6d1d827a94e17e)
+* 11월 23일 Linter 추가 커밋
+    * [Create linter.yml](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/commit/4166a5392ea8cff38ade5ffee5e6b08453d18116)
+    * [Update linter.yml](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/commit/cce3e4ca68ec87dc26275949251d40dc74f3db81)
+* 11월 25일 Linter 수정 커밋
+    * [Fix: Add Linter Fix Setting](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/commit/2a6ac38101e4d3eceec140a696cad53f60eb0a8f)
+    * [Fix: Add Linter Fix Settings](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/commit/7d829ea9a317d7acb540cfd1ca1f2cb86fc5fac8)
+* 12월 1일 Linter 재수정 커밋
+    * [린터가 C#만 확인하도록 변경](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/commit/d33a7e827cd622f41646aeee250faf8950ac468b)
+    * [Fix: 린터 오류 수정](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/commit/29cc1e602b84b040e7ef2aa86cbdec5f9695d99c)
+
+<br/>
+
+상기 지속적인 수정 과정은 아래와 같은 팀 논의를 통해 진행되었습니다. 
+* 킥오프 미팅 직전 스프린트3 기간에 관련 내용 수업 실습 진행
+    * [킥오프 미팅 때 논의 후 해당 백로그 할당 및 즉시 반영 진행 결정](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-3%5D-Kickoff-Meeting#%ED%85%8C%EC%8A%A4%ED%8A%B8)
+* 11/21 PR 템플릿만 반영되고 Linter 반영이 되지 않음이 스크럼 미팅 때에 확인됨
+    * [11/21 스크럼 미팅 때에 추가 요청 진행](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-3%5D-Scrum-Meeting-Log#pair-1%EC%98%A4%ED%95%98%EC%A4%80-%ED%8E%B8%EC%98%88%EB%B9%88-%EC%9E%91%EC%97%85-%EB%82%B4%EC%9A%A9-%EA%B3%B5%EC%9C%A0)
+    * 11월 23일 커밋 반영
+* 11/23 Linter 추가 커밋 내 오류 확인되어 스크럼 미팅 공유
+    * [11/23 스크럼 미팅 때에 수정 요청 진행](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-3%5D-Scrum-Meeting-Log#pair-1%EC%98%A4%ED%95%98%EC%A4%80-%ED%8E%B8%EC%98%88%EB%B9%88-%EC%9E%91%EC%97%85-%EB%82%B4%EC%9A%A9-%EA%B3%B5%EC%9C%A0-1)
+    * 11월 23일 수정 커밋 반영
+* 11/25 스크럼 미팅 때 Linter의 자동 변경 기능 도입 여부 논의
+    * [11/25 미팅 결과](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-3%5D-Scrum-Meeting-Log#%EA%B8%B0%ED%83%80-%EB%85%BC%EC%9D%98-%ED%95%84%EC%9A%94-%EC%82%AC%ED%95%AD-2) 도입하기로 결정
+    * 11월 25일 업데이트 커밋 진행
+* 11/28 스크럼 미팅 때에 Linter의 관할 범위를 Csharp로 한정 수정 논의
+    * [11/25 미팅 결과](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-3%5D-Scrum-Meeting-Log#%EA%B8%B0%ED%83%80-%EB%85%BC%EC%9D%98-%ED%95%84%EC%9A%94-%EC%82%AC%ED%95%AD-3) 수정 필요성 공감하여 수정 작업 진행
+    * 12월 1일 수정 커밋 진행
