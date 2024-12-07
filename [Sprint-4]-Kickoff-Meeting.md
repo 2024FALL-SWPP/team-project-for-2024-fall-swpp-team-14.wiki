@@ -104,7 +104,7 @@ Sprint 4 Review Meeting | 12/16/2024 | 월 | 수업 종료 후 | 대면 |
 <br/>
 
 ### 수정 완료 스케줄 (12.07. 작성)
-![image](https://github.com/user-attachments/assets/8eaf5fda-3cbe-4b0f-b416-69223c8a4bac)
+![image](https://github.com/user-attachments/assets/a14b04b7-98dd-47e2-91f0-b792f7a63792)
 첫 스크럼 미팅으로 일정 계획이 페어별로 확정되어 캡처를 진행합니다.
 
 <br/>
