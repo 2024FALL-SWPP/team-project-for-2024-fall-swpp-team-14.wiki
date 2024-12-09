@@ -287,6 +287,60 @@
 
 <br/>
 
+### 12/09 (Mon) Refactoring Week 13
+* "exe나 Web으로 플레이 가능 형태 파일을 export하기"
+* Refactoring
+    * A change made to the internal structure of software to make it easier to understand and cheaper to modify without changing its observable behavior 
+        * 리팩토링은 기능을 수정해서는 안된다. 본래 구현 내용이 통과한 것과 동일하게 테스트를 통과해야 한다.
+    * Refactoring is for an economic purpose, not for moral reasons
+        * 기능 개발의 재사용성 향상 및 가독성 향상을 통한 생산성 향상, 이익 및 시장 평판의 향상.
+* When to Refactor?
+    * Rule of Three
+    * Preparatory refactoring
+    * Comprehension refactoring
+    * Litter-pickup refactoring
+* When Not to Refactor
+    * Even though it is complicated, you are using it like an external API (black box)
+    * When it is easier to rewrite rather than refactor
+* Refactoring and Software Architecture
+    * Evolving design
+    * Simplicity in design
+    * Enhancing flexibility
+    * Incremental improvement
+    * Agile enhancement
+    * Iterative and test-driven
+    * Efficient and reliable
+* Refactoring and Testing
+* Code Smells
+    * Duplicated Code
+    * Long Function
+    * Global Data
+    * Mutable Data
+    * Shotgun Surgery
+    * Feature Envy
+    * Data Clumps
+    * Primitive Obsession
+    * Large Class
+* Refactoring Approaches
+    * Basic Methods
+        * Basic methods involve making small, incremental changes to code that make it clearer and more efficient
+            * Extract method
+            * Inline method
+            * Extract variable
+            * Inline variable
+            * Split phase
+    * Encapsulation
+        * Encapsulation enhances abstraction by hiding the internal state and shields direct access from external accesses
+            * Encapsulate variable
+            * Encapsulate collection
+            * Replace primitive with object
+            * Replace parameter with query
+            * Extract class
+            * Combine functions into class
+    * Moving Features
+
+<br/>
+
 ## 참고용 페어별 백로그
 ### Pair 1 (오하준, 편예빈) 백로그
 |분류|Driver|코드|백로그|시작일|종료일|소요 시간|우선순위|설명|
