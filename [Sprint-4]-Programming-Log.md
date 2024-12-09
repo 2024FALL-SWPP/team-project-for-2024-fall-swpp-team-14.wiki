@@ -22,4 +22,4 @@ PP|Pair|김OO, 이OO|P01|10/24/2024|10/24/2024|2|Online|5a9db19|[링크](http://
 |PP|-|오하준, 편예빈|P154|12/09/2024|12/09/2024|0.25|카페드림 300동|-|[링크](https://drive.google.com/file/d/1oGwuqq5BEjEWIs_rEoW47q8VXzCIjzAr/view?usp=drive_link)|상호작용 후 시선 아래 이동에 대한 시선 변동 수정하려고 했으나 머지 과정 중에 자동으로 고쳐진 것을 확인함
 |PP|-|오하준, 편예빈|P157|12/09/2024|12/09/2024|1|카페드림 300동|-|[링크](https://drive.google.com/file/d/1oGwuqq5BEjEWIs_rEoW47q8VXzCIjzAr/view?usp=drive_link)|Interaction Manager를 당초 설계 Singleton 패턴 적용했다가 수정되며 코드가 혼잡해져 정리를 진행
 |개인|Driver|편예빈|P159|12/09/2024|12/09/2024|0.3|집|_|-|Rive 파일 수정: Alert bar, next narration trigger|
-|개인|Driver|편예빈|P159|12/09/2024|12/09/2024|1.25|300동 카페드림|0ec8616|-|튜토리얼 UI next narration trigger, robot animation 수정|
+|개인|Driver|편예빈|P159|12/09/2024|12/09/2024|1.75|300동 카페드림|3a7c10e|-|튜토리얼 UI next narration trigger, robot 수정, GUI 에러 수정|
