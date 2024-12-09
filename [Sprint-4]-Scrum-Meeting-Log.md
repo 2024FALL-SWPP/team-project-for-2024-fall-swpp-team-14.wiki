@@ -185,6 +185,63 @@
 <br/>
 
 # 12/09 (Mon) Meeting
+## 테스팅 관련 수업 내용 (from PM)
+### 12/09 (Mon) Testing Week 8
+* Test coverage and code quality metrics
+    * Software Quality Assurance
+        * Write sufficient test code
+        * Keep the code quality high
+    * How Much Testing?
+        * Bad: “Until time to ship”
+        * A bit better: code-to-test ratio
+            * 1.2 ~ 1.5: reasonable
+            * Often much higher for production systems
+        * Better question: “how thorough is my testing?”
+            * Formal methods
+            * Coverage measurement
+            * We focus on the latter (though the former is useful for mission-critical systems)
+    * How Much Code Quality?
+    * Test Coverage Metrics
+        * Code-to-test ratio <= 1:2
+            * Formula = lines of test / lines of code
+            * 2 or higher for many production systems
+        * Test coverage (statement) 90% or more
+            * Formula = (# statements executed by tests) / (# total statements)
+            * Coverage = % of covered code of total available code
+            * Types based on coverage unit
+                * C0: every statement (line of code)
+                * C1: every branch
+                * C1+ every subexpression in conditional
+                * C2: every path
+        * Testing Methods for High Coverage
+            * Equivalence testing
+            * Boundary testing
+            * Control-flow testing
+            * State-based testing
+    * Code Quality Metrics
+        * Assignment-Branch-Condition score (ABC score) <20 per method
+            * A: # of assignments or variables changed (state change)
+            * B: # of branches (different execution paths)
+            * C: # of conditions (different execution paths)
+        * Cyclomatic complexity <10 per method
+            * CC = E - N + 2P
+                * E = # of edges: between 2 consecutive commands
+                * N = # of nodes: indivisible groups of commands
+                * P = # of connected components: connected subgraph not part of another subgraph (usually 1)
+* Testing in development process
+    * Test-Driven Development (TDD)
+        * Process
+            * Write test that specifies desired behavior
+            * Run test (test will fail)
+            * Write code that makes the test pass
+            * Refactor code to improve readability and structure (test must always pass)
+    * Continuous Integration (CI) and Continuous Development (CD)
+        * Developers work on separate branches
+        * Individual work is integrated into a single main branch
+        * CI system automatically builds and tests the entire system
+
+<br/>
+
 ## 참고용 페어별 백로그
 ### Pair 1 (오하준, 편예빈) 백로그
 |분류|Driver|코드|백로그|시작일|종료일|소요 시간|우선순위|설명|
