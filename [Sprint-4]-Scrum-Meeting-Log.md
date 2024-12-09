@@ -187,58 +187,103 @@
 # 12/09 (Mon) Meeting
 ## 테스팅 관련 수업 내용 (from PM)
 ### 12/09 (Mon) Testing Week 8
+* "매뉴얼 테스트의 경우에도 해당하는 유저 스토리와 실제 실행 결과를 정리해서 제출하면 좋을 것."
 * Test coverage and code quality metrics
     * Software Quality Assurance
         * Write sufficient test code
         * Keep the code quality high
-    * How Much Testing?
-        * Bad: “Until time to ship”
-        * A bit better: code-to-test ratio
-            * 1.2 ~ 1.5: reasonable
+    * How Much Testing? 테스트 방법에 대한 단계별 분류
+        * Bad: “Until time to ship” 출시 전 계속 테스트
+        * A bit better: code-to-test ratio 정량적 지표 활용
+            * 1.2 ~ 1.5: reasonable (경험적 적정 수치)
+                * (테스트 코드 양과 구현 코드 양 사이의 비율) 
+                * (테스트 양이 구현 코드 대비 x배. 테스트 코드가 구현 코드보다 많아야.)
             * Often much higher for production systems
         * Better question: “how thorough is my testing?”
-            * Formal methods
-            * Coverage measurement
+            * Formal methods: 프로그램 검증. Formal Verification. 
+            * Coverage measurement: Cover의 단위에 따라 다소 상이. 
             * We focus on the latter (though the former is useful for mission-critical systems)
-    * How Much Code Quality?
+    * How Much Code Quality? 코드 퀄리티
+        * 페어 프로그래밍 및 타인의 코드 리뷰 계속 받아보기
+            * 코드 리뷰의 목적, 원하는 것을 명확히 하고, 리뷰 대상을 최소화해야 좋은 리뷰.
+        * 어떻게 코드 퀄리티를 정량적으로 측정하는가?
+            * ABC 스코어, Cyclomatic Complexity
     * Test Coverage Metrics
         * Code-to-test ratio <= 1:2
-            * Formula = lines of test / lines of code
+            * Formula = lines of test / lines of code (테스트 코드 / 내가 쓴 코드 라인 수)
             * 2 or higher for many production systems
+            * 테스트 코드와 구현 코드의 포매팅이 동일하다는 기준. 
         * Test coverage (statement) 90% or more
-            * Formula = (# statements executed by tests) / (# total statements)
+            * 테스트 코드가 구현 로직의 얼만큼 커버하는가
+            * Statement Coverage Formula = (# statements executed by tests) / (# total statements)
+                * 특정 라인이 실행되었는가 실행되지 않았는가를 기준으로 구분해 비율 측정
             * Coverage = % of covered code of total available code
+                * 앞선 Statement Coverage를 넘어서...
             * Types based on coverage unit
                 * C0: every statement (line of code)
-                * C1: every branch
-                * C1+ every subexpression in conditional
-                * C2: every path
+                * C1: every branch (분기 기준)
+                * C1+ every subexpression in conditional (조건문 기준)
+                * C2: every path (가능한 모든 Path 기준)
+            * 테스트 케이스의 커버리지 확인
+                * C0: 3줄 / 5줄 = 60%
+                * C1: 1개 분기 중 True만 커버 = 50% (여러 분기의 경우 평균으로 구함)
+                * C1+: 분기 내 여러 조건까지 고려 - 각 조건을 고려 = 100% (개별적으로 TF 다 나왔는지)
+                    * 언어별, 컴파일러별로 상이할 수 있어 기준 확인 필요.
+                * C2: 2 경로 중 1가지만 커버해 50%
         * Testing Methods for High Coverage
             * Equivalence testing
+                * 검사 범위를 동등하게 나눈다. 논리적으로 동등한 것들을 하나씩 뽑아 테스트 케이스를 만든다.
             * Boundary testing
+                * 엣지 케이스 위주의 테스트 케이스 설정.
             * Control-flow testing
+                * 프로그램의 경로를 테스트 케이스가 최대한 많이 커버할 수 있도록 그려보며 설정. 
+                * Unit 테스트처럼 테스트 범위가 작으면 가능하겠지만, 큰 기능일수록 매우 힘듦.
             * State-based testing
-    * Code Quality Metrics
-        * Assignment-Branch-Condition score (ABC score) <20 per method
+                * 게임에서 유용할 수 있는 테스트 방법
+                * 특정 상태가 되게 설정한 후 테스트를 각각 진행. 
+                * State Diagram 기반 모든 상태에 대해 테스트 케이스를 작성.
+    * Code Quality Metrics (코드 퀄리티 관련 정량 지표)
+        * 가독성, 사람이 이해하기 쉬운 코드인가
+        * 직접 프로젝트에서 measure해보기를 권장.
+        * Assignment-Branch-Condition score (ABC score) < 20 per method
             * A: # of assignments or variables changed (state change)
             * B: # of branches (different execution paths)
+                * 조건문 아래에 실제로 실행이 되는 문구를 b로 판단하고, 조건 if문 줄 자체는 C로 인식.
             * C: # of conditions (different execution paths)
-        * Cyclomatic complexity <10 per method
+            * norm 평균 구하기: (A**2 + B**2 + C**2)**(0.5)
+                * 왜 Sum을 사용하지 않았나? 한 종류에 편중된 것은 특히 더 안좋다는 맥락 및 의도.
+        * Cyclomatic complexity < 10 per method
+            * Control Flow Path를 그려놓았을 때
+                * Logical한 Block과 분기를 통한 화살표 처리...
             * CC = E - N + 2P
                 * E = # of edges: between 2 consecutive commands
                 * N = # of nodes: indivisible groups of commands
                 * P = # of connected components: connected subgraph not part of another subgraph (usually 1)
+            * E를 더하는 이유: Edge, 분기가 많으면 복잡 
+            * N을 빼는 이유: 일렬로 연결되어 있다면 단순하니 괜찮다
+
 * Testing in development process
-    * Test-Driven Development (TDD)
-        * Process
+    * Test-Driven Development (TDD) 테스트 기반 개발
+        * Process: 코드를 쓰기 전 테스트부터 쓰는 방법론. (기능에서 동작해야 하는 테스트 케이스를 우선 구현)
             * Write test that specifies desired behavior
-            * Run test (test will fail)
+            * Run test (test will fail): 테스트를 잘 써야 코드도 잘 쓰게 됨. 
             * Write code that makes the test pass
             * Refactor code to improve readability and structure (test must always pass)
+        * 테스트 케이스를 쓰기 쉬운 경우 사용하기 적합
+            * 인터페이스에 대한 작동이 아닌 적합성, 편의성은 실제 유저를 involve시키지 않는 한 테스트 어려움
     * Continuous Integration (CI) and Continuous Development (CD)
-        * Developers work on separate branches
-        * Individual work is integrated into a single main branch
-        * CI system automatically builds and tests the entire system
+        * Continuous Integration (CI)
+            * main 브랜치는 잘 작동함을 보장해야 하고, 신규 개발은 별도 브랜치에서 해야 하는데, 각각의 작업자가 서로 각자의 작업을 하다 한번에 커밋 및 머지를 하려하면, 동일 부분을 건드렸을 때 Conflict가 발생하기 쉬우므로, 그런 과정을 최대한 자주 하자는 의미. 최대한 딜레이 없이 커밋 및 머지하기. 
+            * Developers work on separate branches
+            * Individual work is integrated into a single main branch
+            * CI system automatically builds and tests the entire system
+                * 빌드가 잘 되는지, 추가된 부분을 포함해 테스트를 진행 후 머지.
+        * Continuous Delivery / Deployment (CD)
+            * 실제 유저에게 어떻게 개발 구현 내용을 전달하는가
+            * 자동으로 테스트를 진행해 유저에게 전달까지 완료 시키는 자동화.
+                * 일부 수동 작업이 포함되면 Delivery, 완전 자동화까지 이뤄내면 Deployment
+                * 큰 팀이나 게임 프로젝트의 경우 Deployment, 즉 완전 자동화를 이루기는 어렵다. 
+                    * 수동 테스트, 유저 테스트가 필수적이기 때문.
 
 <br/>
 
