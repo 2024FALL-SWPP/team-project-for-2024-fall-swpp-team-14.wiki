@@ -20,5 +20,5 @@ PP|Pair|김OO, 이OO|P01|10/24/2024|10/24/2024|2|Online|5a9db19|[링크](http://
 |개인|Driver|오하준|P161|12/08/2024|12/09/2024|0.75|집|6f4400d|-|튜토리얼 미션 수행 과정에서 마지막 미션인 컴퓨터 상호작용(2번째 상호작용)이 작동하지 않아 마지막 미션 클리어 및 맵 클리어가 되지 않는 오류 해결. 변경하지 않은 다른 부분에는 이상이 없는지 테스트함.
 |개인|Driver|오하준|P167|12/08/2024|12/09/2024|0.5|집|19e7595|-|게임 시작화면, 맵 선택 화면용 BGM을 추가하기. 이를 통해 기존에 아무런 소리가 나지 않으니 굉장히 심심하게 느껴지는 부분을 보완해 게임성을 높임. (예빈님이 이전에 찾아둔 BGM 에셋 활용 참고)
 |PP|-|오하준, 편예빈|P154|12/09/2024|12/09/2024|0.25|카페드림 300동|-|[링크](https://drive.google.com/file/d/1oGwuqq5BEjEWIs_rEoW47q8VXzCIjzAr/view?usp=drive_link)|상호작용 후 시선 아래 이동에 대한 시선 변동 수정하려고 했으나 머지 과정 중에 자동으로 고쳐진 것을 확인함
-|PP|-|오하준, 편예빈|P157|12/09/2024|12/09/2024|0.5|카페드림 300동|-|[링크](https://drive.google.com/file/d/1oGwuqq5BEjEWIs_rEoW47q8VXzCIjzAr/view?usp=drive_link)|Interaction Manager를 당초 설계 Singleton 패턴 적용했다가 수정되며 코드가 혼잡해져 정리를 진행
+|PP|-|오하준, 편예빈|P157|12/09/2024|12/09/2024|1|카페드림 300동|-|[링크](https://drive.google.com/file/d/1oGwuqq5BEjEWIs_rEoW47q8VXzCIjzAr/view?usp=drive_link)|Interaction Manager를 당초 설계 Singleton 패턴 적용했다가 수정되며 코드가 혼잡해져 정리를 진행
 |개인|Driver|편예빈|P159|12/09/2024|12/09/2024|0.3|집|-|-|Rive 파일 수정|
