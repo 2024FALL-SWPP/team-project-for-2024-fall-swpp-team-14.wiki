@@ -409,23 +409,23 @@
             * Replace loop with pipeline: 불필요한 Loop 대신 stream 등을 활용해 한 줄로 깔끔하게 표현.
     * Organizing Data
         * Organizing data makes data more coherent and easier to manage, improving maintainability
-            * Introduce parameter object
-            * Split variable
-            * Replace derived variable with query
-            * Change reference to value
-    * Simplifying Conditional Logic
+            * Introduce parameter object: 자주 묶여 다니는 경우 하나의 클래스로 묶어 인스턴스로 넘기기
+            * Split variable: 생략된 내용을 따로 변수를 할당해 수식의 의미를 표현해 가독성을 높인다.
+            * Replace derived variable with query: 변동 가능한 변수가 잘못 고정 선언되지 않도록, 항상 올바르게 업데이트된 값을 가져올 수 있게, 변수가 아닌 쿼리 형태로 변경.
+            * Change reference to value: 변동 가능성 없는 변수라면 final로 선언을 해두기
+    * Simplifying Conditional Logic: 브랜치 관련 리팩토링
         * Simplifying conditional logic makes conditions simple and explicit
-            * Decompose conditional
-            * Consolidate conditional expression
-            * Replace nested conditional with guard clauses
-            * Replace conditional with polymorphism
+            * Decompose conditional: 복잡한 조건문 및 서술을 모두 다 함수로 정의해 이름만으로 이해가 되도록.
+            * Consolidate conditional expression: 불필요하게 분리된 조건 확인을 한번에 합쳐 표현하기.
+            * Replace nested conditional with guard clauses: 조건 미해당시 아무것도 하지 않는 경우, 안되는 조건을 먼저 체크해 바로 리턴시키로, 나머지를 들여쓰기 없이 정리하기.
+            * Replace conditional with polymorphism: 상위 클래스 선언 및 하위클래스별 정의를 통한 분리 구현 (OOP)
     * Dealing with Inheritances
         * Inheritance promotes code reuse but may lead to a hierarchy that's hard to understand
         * The following methods clarify inheritance structures
-            * Pull up field/method
-            * Push down field/method
-            * Extract superclass
-            * Collapse hierarchy
+            * Pull up field/method: 하위 클래스가 공동으로 가진 건 상위 클래스로 옮기기.
+            * Push down field/method: 하위 클래스 개별 속성에 해당하는 경우 상위 클래스에서 하위로 내리기.
+            * Extract superclass: 구현 중에 두 클래스가 묶일 수 있어 보이면 슈퍼클래스를 만들어 통합.
+            * Collapse hierarchy: 지저분하게 남은 껍데기 과감하게 지우기.
 
 <br/>
 
