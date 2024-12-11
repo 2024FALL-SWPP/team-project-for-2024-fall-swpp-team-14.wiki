@@ -363,54 +363,50 @@
 # 12/12 (Thu) Meeting
 ### 12/11 (Wed) Refactoring Week 13
 * When to Refactor?
-    * Rule of Three
-    * Preparatory refactoring
-    * Comprehension refactoring
-    * Litter-pickup refactoring
+    * Rule of Three: 3번 이상 반복되는 경우 재사용이 가능하게 변경
+    * Preparatory refactoring: 신규 개발 전 기존 코드 사용성 개선용 리팩토링
+    * Comprehension refactoring: 타인의 코드를 이해하기 위한 리팩토링(위험)
+    * Litter-pickup refactoring: 비효율성 개선용 리팩토링. 기능 개발과 동시 진행 시 위험.
 * When Not to Refactor
     * Even though it is complicated, you are using it like an external API (black box)
+        * 남의 코드는 깊게 이해할 생각이 아니면 웬만하면 바꾸지 않는 것이 좋다
     * When it is easier to rewrite rather than refactor
-* Refactoring and Software Architecture
-    * Evolving design
-    * Simplicity in design
-    * Enhancing flexibility
-    * Incremental improvement
-    * Agile enhancement
-    * Iterative and test-driven
-    * Efficient and reliable
-* Refactoring and Testing
-* Code Smells
-    * Duplicated Code
-    * Long Function
-    * Global Data
-    * Mutable Data
-    * Shotgun Surgery
-    * Feature Envy
-    * Data Clumps
-    * Primitive Obsession
-    * Large Class
+        * 뜯어서 재조립하기보다 처음부터 쓰는 게 더 빠를 때
+* Refactoring and Software Architecture (SKIP)
+* Refactoring and Testing (SKIP)
+* Code Smells: 코드에서 보이는 좋지 않은 징조
+    * Duplicated Code: 재사용 가능하도록 반복 부분을 하나의 함수로
+    * Long Function: 하나에 기능 구현체를 다 때려 넣은 함수 (재사용성 및 가독성 낮음)
+    * Global Data: public static 변수는 외부에서 접근 가능. 수정용 함수 외에 접근 허용해 버그 발생 가능.
+    * Mutable Data: private한 변수를 설정해도 외부에서 변경/접근 가능하게 허용해 위험. 외부 수정 불가하게 Wrapper로 싸서 return시켜야.
+    * Shotgun Surgery: 하나를 수정하니 그 관련된 여러 개를 다 고쳐야 하는 상황. 
+    * Feature Envy: 한 클래스의 범위를 넘어서는 접근 범위를 가지게 되는 경우. (적정 선이 주관적, 모호함)
+    * Data Clumps: argument가 항상 set로 같이 다니고 많다면, 묶어서 class를 만들어 단순화하자.
+    * Primitive Obsession: 과도하게 primitive class 사용에만 집중하고 있지는 않은지, 새로운 클래스를 만들어 사용성을 개선해볼 수는 없는지.
+    * Large Class: 한 클래스에 다 때려넣지 말고 쪼개자 (유지보수 용이, 단순함 유지)
+
 * Refactoring Approaches
-    * Basic Methods
+    * Basic Methods: 기본 방법
         * Basic methods involve making small, incremental changes to code that make it clearer and more efficient
-            * Extract method
-            * Inline method
-            * Extract variable
-            * Inline variable
-            * Split phase
-    * Encapsulation
+            * Extract method: 복잡한 부분을 따로 떼어내 분리해 새로운 메서드로. 재사용성, 가독성 높이기.
+            * Inline method: 너무 간단한, 의미 없는 메서드가 많을 경우 지우고 하나로 통합하기.
+            * Extract variable: 복잡하고 긴 서술을 하나의 새로운 변수로 할당해 재사용성, 가독성 높이기. 
+            * Inline variable: 지나치게 간단한 경우 굳이 변수를 따로 선언할 필요 없이 하나로 통합하기.
+            * Split phase: 큰 하나의 기능을 분리해 각각을 함수화하고 이를 부르는 식으로 재구성.
+    * Encapsulation (OOP 관련)
         * Encapsulation enhances abstraction by hiding the internal state and shields direct access from external accesses
-            * Encapsulate variable
-            * Encapsulate collection
-            * Replace primitive with object
-            * Replace parameter with query
-            * Extract class
-            * Combine functions into class
+            * Encapsulate variable: 외부 접근 가능성에 대한 명확한 정의 및 접근 방법(함수) 정의.
+            * Encapsulate collection: (상동) unmodifiableList Wrapper 등을 활용 가능.
+            * Replace primitive with object: 상태 등을 String과 같은 primitive 대신 맞춤 클래스 만들어 추상화.
+            * Replace parameter with query: 예시를 보면, discount 요율이 고정되느냐에 따라 필요성 달라짐에 유의.
+            * Extract class: Credentials와 같이 속성이 달라 보이는 신규 class를 따로 추가 정의
+            * Combine functions into class: 같은 구현 내용들이 있으면 독립적인 여러 함수들로 분리되어 있을 필요 업싱, 한 클래스로 통합. 
     * Moving Features
         * Moving features focuses on moving non-aligned features around to maintain a clean separation of concerns
-            * Move method
-            * Move field
-            * Split loop
-            * Replace loop with pipeline
+            * Move method: 클래스에 맞게 메서드를 할당. 맥락 상 메서드의 위치에 대한 고민 필요.
+            * Move field: 클래스에 맞게 Field를 할당. 맥락 상 Field의 위치에 대한 고민 필요.
+            * Split loop: 한 Loop에서 동시에 계산하면 혼동이 되니 (효율이 저하되더라도) 가독성 위해 분리하자.
+            * Replace loop with pipeline: 불필요한 Loop 대신 stream 등을 활용해 한 줄로 깔끔하게 표현.
     * Organizing Data
         * Organizing data makes data more coherent and easier to manage, improving maintainability
             * Introduce parameter object
