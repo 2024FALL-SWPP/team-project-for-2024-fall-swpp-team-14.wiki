@@ -23,5 +23,5 @@ PP|Pair|김OO, 이OO|P01|10/24/2024|10/24/2024|2|Online|5a9db19|[링크](http://
 |PP|-|오하준, 편예빈|P157|12/09/2024|12/09/2024|1|카페드림 300동|-|[링크](https://drive.google.com/file/d/1oGwuqq5BEjEWIs_rEoW47q8VXzCIjzAr/view?usp=drive_link)|Interaction Manager를 당초 설계 Singleton 패턴 적용했다가 수정되며 코드가 혼잡해져 정리를 진행
 |개인|Driver|편예빈|P159|12/09/2024|12/09/2024|0.3|집|-|-|Rive 파일 수정: Alert bar, next narration trigger|
 |개인|Driver|편예빈|P159|12/09/2024|12/09/2024|1.75|300동 카페드림|3a7c10e|-|튜토리얼 UI next narration trigger, robot 수정, GUI 에러 수정|
-|개인|Driver|편예빈|P159|12/11/2024|12/11/2024|2|300동 카페드림|eca3a4e|-|튜토리얼 UI 나레이션 잘못 진행되는 것 수정|
+|개인|Driver|편예빈|P159|12/11/2024|12/11/2024|2|302동|5dbce16|-|튜토리얼 UI 나레이션 잘못 진행되는 것 수정|
 |PP|-|박세현, 이민재|P168|12/11/2024|12/11/2024|-|스타벅스 서울대입구역8번출구점|-|-|게임 산출물의 Export 방법 등에 대한 조사 및 테스트|
