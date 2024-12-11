@@ -406,6 +406,30 @@
             * Extract class
             * Combine functions into class
     * Moving Features
+        * Moving features focuses on moving non-aligned features around to maintain a clean separation of concerns
+            * Move method
+            * Move field
+            * Split loop
+            * Replace loop with pipeline
+    * Organizing Data
+        * Organizing data makes data more coherent and easier to manage, improving maintainability
+            * Introduce parameter object
+            * Split variable
+            * Replace derived variable with query
+            * Change reference to value
+    * Simplifying Conditional Logic
+        * Simplifying conditional logic makes conditions simple and explicit
+            * Decompose conditional
+            * Consolidate conditional expression
+            * Replace nested conditional with guard clauses
+            * Replace conditional with polymorphism
+    * Dealing with Inheritances
+        * Inheritance promotes code reuse but may lead to a hierarchy that's hard to understand
+        * The following methods clarify inheritance structures
+            * Pull up field/method
+            * Push down field/method
+            * Extract superclass
+            * Collapse hierarchy
 
 <br/>
 
