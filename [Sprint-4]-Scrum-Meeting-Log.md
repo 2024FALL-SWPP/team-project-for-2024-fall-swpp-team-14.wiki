@@ -24,7 +24,7 @@
 |개인|편예빈|P165 | Debugging (8) Initial Screen Typing Animation |12.05|12.07|2 | 낮음 | 게임 초기 시작화면에서 다른 기능 구현 내용과의 충돌로 기존 타이핑 애니메이션이 작동하지 않아 다시 작동되도록 수정 필요.
 |개인|오하준|P167 | Initial Screen & Map Select Screen BGM |12.08|12.09|1.5 | 낮음 | 게임 시작화면, 맵 선택 화면용 BGM을 추가하기. 이를 통해 기존에 아무런 소리가 나지 않으니 굉장히 심심하게 느껴지는 부분을 보완해 게임성을 높임. (예빈님이 이전에 찾아둔 BGM 에셋 활용 참고)
 |개인|오하준|P176 | Integrated testing on Interaction |12.08|12.09| 2 | 낮음 | 드론의 상호작용 대상이 화면 가운데에 와야 함을 테스트하기 위해, 노트북 물체를 이동시켜 상호작용 가능 메시지 뜨는 걸로 Integrated 테스트
-|-|-|P177 | Unit testing on tutorial UI space key trigger |12.13|12.14| 3 | 낮음 | 튜토리얼 맵에서 스페이스 키를 눌렀을 때 제대로 다음 나레이션으로 진행되는지 확인한다 (narrationInt 가 올라가는지 확인)
+|개인|편예빈|P177 | Unit testing on tutorial UI space key trigger |12.13|12.14| 3 | 낮음 | 튜토리얼 맵에서 스페이스 키를 눌렀을 때 제대로 다음 나레이션으로 진행되는지 확인한다 (narrationInt 가 올라가는지 확인)
 
 <br/>
 
