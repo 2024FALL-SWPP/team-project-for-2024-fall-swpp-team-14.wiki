@@ -25,4 +25,5 @@ PP|Pair|김OO, 이OO|P01|10/24/2024|10/24/2024|2|Online|5a9db19|[링크](http://
 |개인|Driver|편예빈|P159|12/09/2024|12/09/2024|1.75|300동 카페드림|3a7c10e|-|튜토리얼 UI next narration trigger, robot 수정, GUI 에러 수정|
 |개인|Driver|편예빈|P159|12/11/2024|12/11/2024|2|302동|5dbce16|-|튜토리얼 UI 나레이션 잘못 진행되는 것 수정|
 |PP|-|박세현, 이민재|P168|12/11/2024|12/11/2024|2|스타벅스 서울대입구역8번출구점|-|[링크](https://drive.google.com/file/d/1l8Ey1DHooRapIkOU9oW4hxihBYxUZpc1/view?usp=sharing)|게임 산출물의 Export 방법 등에 대한 조사 및 테스트 / Target System에서 실행 가능하도록 .exe 파일 생성 및 작동 확인|
-|PP|-|박세현, 이민재|P160|12/12/2024|12/12/2024|-|스타벅스 관악 서울대입구R점|-|[링크](https://drive.google.com/file/d/1v9E4qVbSaFZe5hG1fXcFCSHa_1RlPDWT/view?usp=sharing)|맵 선택 화면에서 특정 미션을 클릭하거나, 혹은 특정 미션 수행 중 게임 오버가 되었을 때, 전체 게임의 초기 지점이 아닌 해당 미션의 초기 시작점에서 재시작하며, 인게임 미션 UI도 해당 미션부터 재시작하는 것으로 조정(작업 중)|
+|PP|-|박세현, 이민재|P160|12/12/2024|12/12/2024|2|스타벅스 관악 서울대입구R점|-|[링크](https://drive.google.com/file/d/1v9E4qVbSaFZe5hG1fXcFCSHa_1RlPDWT/view?usp=sharing)|맵 선택 화면에서 특정 미션을 클릭하거나, 혹은 특정 미션 수행 중 게임 오버가 되었을 때, 전체 게임의 초기 지점이 아닌 해당 미션의 초기 시작점에서 재시작하며, 인게임 미션 UI도 해당 미션부터 재시작하는 것으로 조정|
+|PP|-|박세현, 이민재|P178|12/12/2024|12/12/2024|-|스타벅스 관악 서울대입구R점|-|[링크](https://drive.google.com/file/d/1W8QkPD7BItvgKNpQsov-Ryx-NLutn6cl/view?usp=sharing)|특정 지점 시작/재시작 시 드론 위치 의 설정이 정확하게 되는지 확인(작업 중)|
