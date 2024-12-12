@@ -25,4 +25,12 @@
 <br/>
 
 # 리서치 내용
+WebGL 형태 Export를 우선 시도, Web 기반이라 잘 동작하지 않을 가능성이 커 Graphic 품질을 낮추어서 진행.
+Color Space Incompatiblility error 발생.
+    -> Color Space를 Gamma에서 Linear 형식으로 변경하여 해결.
+전체화면으로 고정되어 기대하는 해상도인 1920x1080 사이즈가 아닌 경우가 발생함을 확인.
+    -> Edit > Project Settings > Player > Resolution and Presentation에서 화면 해상도 고정하는 옵션 수정 + 창모드로 하여 해결.
+Export 결과 빌드 과정 중 에러가 발생하였으나, 일반적으로 발생하는 에러라 원인을 파악할 수 없었음.
+    -> .exe 파일으로 빌드하는 방향으로 전략 수정.
 
+.exe 형태의 Export는 정상적으로 진행되고, 게임 실행도 Unity 내에서보다 매끄럽게 실행됨을 확인.
