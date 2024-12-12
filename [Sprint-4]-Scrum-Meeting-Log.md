@@ -24,6 +24,7 @@
 |개인|편예빈|P165 | Debugging (8) Initial Screen Typing Animation |12.05|12.07|2 | 낮음 | 게임 초기 시작화면에서 다른 기능 구현 내용과의 충돌로 기존 타이핑 애니메이션이 작동하지 않아 다시 작동되도록 수정 필요.
 |개인|오하준|P167 | Initial Screen & Map Select Screen BGM |12.08|12.09|1.5 | 낮음 | 게임 시작화면, 맵 선택 화면용 BGM을 추가하기. 이를 통해 기존에 아무런 소리가 나지 않으니 굉장히 심심하게 느껴지는 부분을 보완해 게임성을 높임. (예빈님이 이전에 찾아둔 BGM 에셋 활용 참고)
 |개인|오하준|P176 | Integrated testing on Interaction |12.08|12.09| 2 | 낮음 | 드론의 상호작용 대상이 화면 가운데에 와야 함을 테스트하기 위해, 노트북 물체를 이동시켜 상호작용 가능 메시지 뜨는 걸로 Integrated 테스트
+|-|-|P177 | Unit testing on tutorial UI space key trigger |12.13|12.14| 3 | 낮음 | 튜토리얼 맵에서 스페이스 키를 눌렀을 때 제대로 다음 나레이션으로 진행되는지 확인한다 (narrationInt 가 올라가는지 확인)
 
 <br/>
 
@@ -43,6 +44,8 @@
 |PP|-|P166 | Escape BGM Implementation |12.16.|12.16.|2 | 낮음 | 메인맵 마지막 탈출 미션 수행 시 긴박함을 높이기 위해 청각적 효과를 제공합니다. 이를 위해, 탈출 미션 시작(서버실 상호작용 완료) 시 BGM이 긴박한 배경음악으로 변경됩니다. 해당 음악은 탈출 미션 성공(맵 클리어) 시 종료되며 원래 BGM을 다시 재생시킵니다.
 |PP|-|P168 | Export (1) Research and Test |12.11.|12.11.| 2 | 높음 | 어떤 형태로 Export해서 데모를 제공할 지 미리 리서치하여 Export 가이드라인 및 형식 등을 정의합니다. 또한, 미리 현재의 게임 상태를 기준으로 Export를 시험 삼아 진행합니다.
 |PP|-|P169 | Export (2) Export and Build |12.16.|12.16.| 2 | 높음 | 최종적으로 제출할 게임 산출물을 Export하여 제작합니다. 
+|PP|-|P178 | Unit testing on Map initialization |12.16.|12.16.| 2 | 낮음 | 특정 지점 시작/재시작 시 드론 위치 의 설정이 정확하게 되는지 확인
+|PP|-|P179 | Integrated testing on Exiting |12.16.|12.16.| 3 | 낮음 | 메인 맵의 종료 후 메인 메뉴로 돌아가서 다시 게임을 실행하는 상황을 가정, 음악과 UI가 정상적으로 출력되는지 확인
 
 <br/>
 
@@ -455,7 +458,28 @@
 <br/>
 
 ## 기타 논의 필요 사항
-* 입력
+* 12월 11일 테스팅 관련 백로그 추가
+    * 추가 배경
+        * [지난 스프린트 3 리뷰 미팅 때 12/11까지 테스팅 관련 아이템 아이디에이션 진행하기로 계획](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-3%5D-Sprint-Review-Meeting#%EC%83%88%EB%A1%9C%EC%9D%B4-%EA%B3%A0%EB%A0%A4%ED%95%A0-%EB%82%B4%EC%9A%A9)
+        * [지난 스프린트 4 킥오프 때 관련 일정 재확인 및 확정 진행](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-4%5D-Kickoff-Meeting#%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-4%EB%B6%80%ED%84%B0-%EC%B6%94%EA%B0%80%EB%90%98%EB%8A%94-%EB%82%B4%EC%9A%A9)
+    * 페어 1
+        * 태스크 백로그 제목: Unit testing on tutorial UI space key trigger
+            * 백로그 예상 소요 시간: 3시간 (여유있게)
+            * 백로그 예상 착수일: 13일
+            * 백로그 예상 종료일: 14일
+            * 백로그 설명: 튜토리얼 맵에서 스페이스 키를 눌렀을 때 제대로 다음 나레이션으로 진행되는지 확인한다 (narrationInt 가 올라가는지 확인)
+            * 백로그 우선순위: 낮음
+    * 페어 2
+        * Unit testing on Map initialization
+            * 예상 소요 시간: 2시간
+            * 예상 착수/종료일: 16일
+            * 백로그 설명: 특정 지점 시작/재시작 시 드론 위치 의 설정이 정확하게 되는지 확인
+            * 백로그 우선순위: 낮음
+        * Integrated testing on Exiting
+            * 예상 소요 시간: 3시간
+            * 예상 착수/종료일: 16일
+            * 백로그 설명: 메인 맵의 종료 후 메인 메뉴로 돌아가서 다시 게임을 실행하는 상황을 가정, 음악과 UI가 정상적으로 출력되는지 확인
+            * 백로그 우선순위: 낮음
 
 <br/>
 
