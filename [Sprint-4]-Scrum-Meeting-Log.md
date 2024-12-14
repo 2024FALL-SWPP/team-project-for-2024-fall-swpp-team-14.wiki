@@ -563,6 +563,7 @@
 
 ## 기타 논의 필요 사항
 * MAC .app export 후 정상 구동 테스트 
+    * 업로드한 .app 압축 .tar 파일: [구글 드라이브 Export 폴더 내 업로드](https://drive.google.com/file/d/1S6wc4bT56eeYoKkMwygjS19f2o5H62Bh/view?usp=drive_link)
     * 참고 가이드 1: https://discussions.unity.com/t/mac-unity-build-from-a-pc-not-opening-on-mac/803627/48
     * 참고 가이드 2: https://issuetracker.unity3d.com/issues/macos-builds-now-contain-a-quarantine-attribute?page=1#comments
 * 다음 미팅 일정: 
