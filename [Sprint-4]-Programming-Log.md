@@ -30,4 +30,4 @@ PP|Pair|김OO, 이OO|P01|10/24/2024|10/24/2024|2|Online|5a9db19|[링크](http://
 |PP|-|박세현, 이민재|P156|12/12/2024|12/12/2024|1|일커피 서울대입구점|cf32e5f|[링크](https://drive.google.com/file/d/1jmOYLYChFm4dC9C8sYmZhpCQGhELCd7T/view?usp=sharing)|에너미 컨트롤러의 자세별 코드 중 동일한 부분(Setter/Getter, AlertOne/Two/Three 등)을 상위 클래스로 통합.|
 |개인|Driver|편예빈|P177|12/14/2024|12/15/2024|3.5|집|2db39f8|-|Tutorial Spacebar Unit Test 완료|
 |PP|-|박세현, 이민재|P162|12/15/2024|12/15/2024|-|커피어반|-|[링크](https://drive.google.com/file/d/1wwABGEwG8E1AsG4VD0yBZynN-jus0Lw2/view?usp=sharing)|튜토리얼/메인 맵 클리어시 맵 클리어 UI 표시|
-|PP|-|박세현, 이민재|P164|12/15/2024|12/15/2024|-|커피어반|-|[링크](https://drive.google.com/file/d/1JYDj2vgQHg9bllk486n3QGyHMWqNQ3nd/view?usp=sharing)|메인맵 Mission 3에서 탈출 루트에 대해 명확히 Rive 문구를 수정|
+|PP|-|박세현, 이민재|P164|12/15/2024|12/15/2024|0.5|커피어반|0bb0fe1|[링크](https://drive.google.com/file/d/1JYDj2vgQHg9bllk486n3QGyHMWqNQ3nd/view?usp=sharing)|메인맵 Mission 3에서 탈출 루트에 대해 명확히 Rive 문구를 수정|
