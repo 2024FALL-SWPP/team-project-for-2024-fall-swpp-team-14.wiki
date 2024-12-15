@@ -30,3 +30,4 @@ Asset은 기본적으로 [구글 드라이브에 저장](https://drive.google.co
 [ammo_bar.riv](https://drive.google.com/file/d/10Kq7-S3vjzK1id6rt0FhBNhCqsf89GnP/view?usp=sharing)|박세현|2024.11.26. 00:06|현재 레이저 잔탄을 표시하는 UI의 .riv 형식 파일입니다.
 [startAnimation.riv](https://drive.google.com/file/d/1INWBeZtl22HcIWOJZzWZQQrKsyB220WJ/view?usp=sharing)|편예빈|2024.11.26. 18:12|Rive로 만든 초기화면 UI의 .riv 파일입니다.
 [mapscene.riv](https://drive.google.com/file/d/1B1-tOZCVUt-06aHWrnxPllwCJGMEd9iy/view?usp=sharing)|편예빈|2024.11.26. 18:12|Rive 로 만든 메뉴 화면 UI의 .riv 파일입니다.
+[mission_04_edit.riv](https://drive.google.com/file/d/16fkshFRgCwKmQUdVAKqEw1lJ105r6M2y/view?usp=sharing)|박세현|2024.12.15. 16:58|4번째 미션을 표시하는 UI의 .riv 형식 파일입니다. 미션 시 탈출 경로를 더 명시적으로 나타내도록 수정되었습니다.
