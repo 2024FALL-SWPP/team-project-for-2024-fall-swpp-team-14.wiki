@@ -35,3 +35,4 @@ PP|Pair|김OO, 이OO|P01|10/24/2024|10/24/2024|2|Online|5a9db19|[링크](http://
 |PP|-|박세현, 이민재|P166|12/15/2024|12/15/2024|1|커피어반|173ef6d|[링크](https://drive.google.com/file/d/1AT1EIrHfDp4mfo2M72LnBOOXvAjACJw0/view?usp=sharing)|메인맵 마지막 탈출 미션 수행 시 BGM 변경|
 |PP|-|박세현, 이민재|P179|12/16/2024|12/16/2024|1|스타벅스 서울대입구역점|-|[링크](https://drive.google.com/file/d/1SX0SZ9Gn1zUqbFyiKO_QYI2FFIFg9_uj/view?usp=sharing)|메인 맵의 종료 후 메인 메뉴로 돌아가서 다시 게임을 실행하는 상황을 가정, 음악과 UI가 정상적으로 출력되는지 확인하는 코드 작성|
 |PP|-|박세현, 이민재|P169|12/16/2024|12/16/2024|0.5|스타벅스 서울대입구역점|-|[링크](https://drive.google.com/file/d/1JDabEOc2G0yDr3LPxscdfEo2wPrzuODd/view?usp=sharing)|최종적으로 제출할 게임 산출물을 Export하여 제작합니다.|
+|PP|-|박세현, 이민재|P?|12/16/2024|12/16/2024|0.5|스타벅스 서울대입구역점|-|[링크](https://drive.google.com/file/d/1JDabEOc2G0yDr3LPxscdfEo2wPrzuODd/view?usp=sharing)|Tutorial Map의 3번째 문이 안 열리는 버그 해결|
