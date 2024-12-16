@@ -33,3 +33,4 @@ PP|Pair|김OO, 이OO|P01|10/24/2024|10/24/2024|2|Online|5a9db19|[링크](http://
 |PP|-|박세현, 이민재|P164|12/15/2024|12/15/2024|0.5|커피어반|0bb0fe1|[링크](https://drive.google.com/file/d/1JYDj2vgQHg9bllk486n3QGyHMWqNQ3nd/view?usp=sharing)|메인맵 Mission 3에서 탈출 루트에 대해 명확히 Rive 문구를 수정|
 |PP|-|박세현, 이민재|P163|12/15/2024|12/15/2024|0.5|커피어반|-|[링크](https://drive.google.com/file/d/1Y8zOTO0qP66S8VUa6poJF0b1FIubV1MN/view?usp=sharing)|메인 맵 노트북 상호작용 미션 시 화면을 가리는 UI 비활성화|
 |PP|-|박세현, 이민재|P166|12/15/2024|12/15/2024|1|커피어반|173ef6d|[링크](https://drive.google.com/file/d/1AT1EIrHfDp4mfo2M72LnBOOXvAjACJw0/view?usp=sharing)|메인맵 마지막 탈출 미션 수행 시 BGM 변경|
+|PP|-|박세현, 이민재|P179|12/16/2024|12/16/2024|-|스타벅스 서울대입구역점|-|[링크](https://drive.google.com/file/d/1SX0SZ9Gn1zUqbFyiKO_QYI2FFIFg9_uj/view?usp=sharing)|메인 맵의 종료 후 메인 메뉴로 돌아가서 다시 게임을 실행하는 상황을 가정, 음악과 UI가 정상적으로 출력되는지 확인하는 코드 작성|
