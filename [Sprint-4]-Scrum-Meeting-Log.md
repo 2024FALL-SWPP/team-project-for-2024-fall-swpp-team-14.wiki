@@ -46,6 +46,7 @@
 |PP|-|P169 | Export (2) Export and Build |12.17.|12.17.| 2 | 높음 | 최종적으로 제출할 게임 산출물을 Export하여 제작합니다. 
 |PP|-|P178 | Unit testing on Map initialization |12.16.|12.16.| 2 | 낮음 | 특정 지점 시작/재시작 시 드론 위치 의 설정이 정확하게 되는지 확인
 |PP|-|P179 | Integrated testing on Exiting |12.16.|12.16.| 3 | 낮음 | 메인 맵의 종료 후 메인 메뉴로 돌아가서 다시 게임을 실행하는 상황을 가정, 음악과 UI가 정상적으로 출력되는지 확인
+|개인|이민재|P182 | Debugging (8) NPC Robot Death Sound in Main Map |12.16.|12.17.| 1 |높음| [최종 플레이 테스트 중에 확인된 버그](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/51#issuecomment-2545520742)인, 맵2(메인맵)에서 적NPC 죽음 효과음 미재생 버그를 해소합니다. 
 
 <br/>
 
@@ -628,7 +629,7 @@
     * 윈도우 보유자: 윈도우 내 실행 및 확인을 통한 테스팅 아이템 진행 및 슬랙 공유 & 프로그래밍 로그 작성
     * 맥북 보유자: exe 실행 환경 갖추고 테스트 진행
 * 적NPC 소리 안들리는 이슈: 민재님이 개인 작업으로 금일 밤 중에 진행
-    * 백로그 신설 (소요 시간 1, 우선순위 높음)
+    * 백로그 신설 (P182 Debugging (8) NPC Robot Death Sound in Main Map 소요 시간 1, 우선순위 높음)
 
 <br/>
 
