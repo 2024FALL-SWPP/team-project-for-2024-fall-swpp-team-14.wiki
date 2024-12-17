@@ -531,7 +531,9 @@
 
   - 2단계에서 사격을 하는 행동을 보임.
     - 사격 시 NPC의 팔 각도가 드론의 위치에 맞게 변함.
+![image](https://github.com/user-attachments/assets/9f901c87-616d-4536-9146-37c71533d700)
 ![image](https://github.com/user-attachments/assets/ff30d565-2cfd-467d-b72c-d38a939fbb0f)
+![image](https://github.com/user-attachments/assets/d0d38039-a604-422b-98c1-5c3257de00ee)
 
 
 - 적 NPC가 발사체를 발사할 때 효과음이 발생함. (이미지 첨부 불가능)
