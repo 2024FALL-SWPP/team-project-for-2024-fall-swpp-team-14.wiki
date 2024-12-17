@@ -37,3 +37,6 @@ PP|Pair|김OO, 이OO|P01|10/24/2024|10/24/2024|2|Online|5a9db19|[링크](http://
 |PP|-|박세현, 이민재|P169|12/16/2024|12/16/2024|0.5|스타벅스 서울대입구역점|-|[링크](https://drive.google.com/file/d/1JDabEOc2G0yDr3LPxscdfEo2wPrzuODd/view?usp=sharing)|[최종적으로 제출할 게임 산출물을 Export하여 제작합니다.](https://drive.google.com/drive/folders/1WHFE8fqpf-nQipR6b9ocflIHahMYhMnx?usp=sharing)|
 |PP|-|박세현, 이민재|P169|12/16/2024|12/16/2024|0.75|스타벅스 서울대입구역점|7609ed4|[링크](https://drive.google.com/file/d/1JDabEOc2G0yDr3LPxscdfEo2wPrzuODd/view?usp=sharing)|Tutorial Map의 3번째 문이 안 열리는 버그 해결|
 |개인|Driver|이민재|P182|12/16/2024|12/16/2024|0.75|기숙사|2f0bc79|-|Enemy Death Sound 재생되지 않는 버그 해결|
+|개인|Driver|오하준|P95|12/17/2024|12/17/2024|2|집|58ee893|-|튜토리얼 미션 수행 플레이 테스트 진행|
+
+
