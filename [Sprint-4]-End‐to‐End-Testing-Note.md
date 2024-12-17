@@ -121,12 +121,18 @@
 
 ### 포인트별 테스트 결과 확인 (및 증빙 이미지 첨부)
 
-
+맵 선택 화면에서 튜토리얼 맵 건물을 선택해서 튜토리얼 맵 미션을 고를 수 있음
+- 맵 선택 화면에서 튜토리얼 맵 건물을 선택하여 튜토리얼 맵 미션 선택 창이 뜬 모습
 ![스크린샷 2024-12-17 121849](https://github.com/user-attachments/assets/9c12eb80-2b22-4ac1-90d7-99958dbd668e)
 ![스크린샷 2024-12-17 121855](https://github.com/user-attachments/assets/8414a6f7-3bb9-4245-8660-65f06467a252)
+- 튜토리얼 맵의 미션 1을 선택해 튜토리얼 맵에서 게임이 시작하는 모습
 ![스크린샷 2024-12-17 121900](https://github.com/user-attachments/assets/992a02ac-836c-468e-af7a-49558b37293e)
+- 스페이스바를 눌러 다음 안내 문구로 이동할 수 있음
 ![스크린샷 2024-12-17 121905](https://github.com/user-attachments/assets/e17a8509-7d0a-4003-91a8-2535d2f31c4e)
+- 마우스를 양옆으로 이동하여 시선을 이동할 수 있음
 ![스크린샷 2024-12-17 121910](https://github.com/user-attachments/assets/636e48fa-8e58-477c-92de-38b79dff4bab)
+
+- WASD키를 눌러 앞뒤 좌우로 이동할 수 있고, QE키를 눌러 위아래로 움직일 수 있음
 ![스크린샷 2024-12-17 121921](https://github.com/user-attachments/assets/5c28ec86-d208-4ac5-808c-5cff1ae0e0bc)
 ![스크린샷 2024-12-17 121924](https://github.com/user-attachments/assets/223d302e-d511-43e8-b397-1c05a8f0be8b)
 ![스크린샷 2024-12-17 121928](https://github.com/user-attachments/assets/10d9639e-78b2-4411-944e-7aa6ca9120a3)
@@ -134,57 +140,84 @@
 ![스크린샷 2024-12-17 121939](https://github.com/user-attachments/assets/9059f355-7e05-4297-ba32-a77af9bf133f)
 ![스크린샷 2024-12-17 121947](https://github.com/user-attachments/assets/5f0edae8-efe5-4167-9c2e-f48cbd3e07c8)
 ![스크린샷 2024-12-17 121950](https://github.com/user-attachments/assets/188e2467-3bf5-49f1-9738-801045b92ca4)
+- 1, 2, 3번 키를 눌러 위아래로 시점을 전환할 수 있음
 ![스크린샷 2024-12-17 121955](https://github.com/user-attachments/assets/e37d961d-cf5c-4c96-9d9e-7b76e1fbfd1e)
 ![스크린샷 2024-12-17 121959](https://github.com/user-attachments/assets/5e90d7e9-7724-4aad-a69f-24008ea44165)
 ![스크린샷 2024-12-17 122001](https://github.com/user-attachments/assets/a6ca3e72-5cbc-4e5b-ab19-b8fe970747b2)
+- 튜토리얼 맵의 안내 문구에 따라 자연스럽게 위치를 이동하는 모습
 ![스크린샷 2024-12-17 122023](https://github.com/user-attachments/assets/a8c0dfce-f36b-4846-8655-4b868a017314)
 ![스크린샷 2024-12-17 122027](https://github.com/user-attachments/assets/a53c04aa-698b-4a71-95fe-7c7d1e1e512e)
+- 마우스를 클릭해 드론에서 레이저를 발사할 수 있음
 ![스크린샷 2024-12-17 122032](https://github.com/user-attachments/assets/3c1a83c5-33fd-4bd8-9583-4f2f097fa7d3)
 ![스크린샷 2024-12-17 122141](https://github.com/user-attachments/assets/fa4386c4-d303-4eeb-b44a-21fcaf8939c0)
+- R키를 이용해 레이저를 장전할 수 있음
 ![스크린샷 2024-12-17 122149](https://github.com/user-attachments/assets/cbf5db58-803c-44c8-b7e4-ca1d8600ed30)
 ![스크린샷 2024-12-17 122152](https://github.com/user-attachments/assets/2768925f-2e65-4ebe-b672-6e781a7db058)
+- 튜토리얼에서 체력, 경보단계를 설명해줌
 ![스크린샷 2024-12-17 122156](https://github.com/user-attachments/assets/1818a1f3-403c-48af-90cb-a12e193a1856)
 ![스크린샷 2024-12-17 122159](https://github.com/user-attachments/assets/fcb58c3f-552c-41f1-97f7-76a9e63ba438)
+- 로봇이 나오고 레이저를 이용해 처치할 수 있음을 알려줌
 ![스크린샷 2024-12-17 122203](https://github.com/user-attachments/assets/eafde5fc-37d2-4f48-8fba-bcba83149249)
 ![스크린샷 2024-12-17 122209](https://github.com/user-attachments/assets/4789b0ce-1b8f-4d66-8982-32a441a1f1a8)
 ![스크린샷 2024-12-17 122211](https://github.com/user-attachments/assets/0c447968-2e83-4934-82c0-2cf56e336c64)
 ![스크린샷 2024-12-17 122248](https://github.com/user-attachments/assets/07cb1543-7328-4de2-8714-bec9575397c6)
 ![스크린샷 2024-12-17 122257](https://github.com/user-attachments/assets/eaa26d61-7ec9-476b-bcc1-ec75f035a3c2)
+- 튜토리얼 맵에서 레이저 장애물을 소개함
 ![스크린샷 2024-12-17 122305](https://github.com/user-attachments/assets/d7a13e3c-a610-4c92-a942-318827505b6e)
+- 레이저 장애물과 닿으면 체력이 감소함
 ![스크린샷 2024-12-17 122315](https://github.com/user-attachments/assets/bda19433-e749-4cfd-bf0d-5ccd433a6c7a)
+- 상호작용 가능 물체인 컴퓨터와 서버를 소개함
 ![스크린샷 2024-12-17 122326](https://github.com/user-attachments/assets/a13080ac-a135-4cc4-9c56-ca2b41091b29)
+- 가까이 가 F키를 눌러야만 상호작용 가능함을 소개함
 ![스크린샷 2024-12-17 122330](https://github.com/user-attachments/assets/5a5035c4-f3fd-486d-a641-cf963ac9b7e2)
+- 가까이 갔을 때 상호작용 메시지가 나옴(드론 시야의 정중앙에 서버가 위치하지 않을 경우 상호작용 메시지가 보여지지 않음)
 ![스크린샷 2024-12-17 122333](https://github.com/user-attachments/assets/35b0aefe-e2c6-4702-97b5-aab28591dcbb)
 ![스크린샷 2024-12-17 122343](https://github.com/user-attachments/assets/ebacaaf3-339a-4c95-9ea1-b1a6074dfdf0)
 ![스크린샷 2024-12-17 122348](https://github.com/user-attachments/assets/433ea28a-365e-4f1a-b926-1d7d58c822e2)
 ![스크린샷 2024-12-17 122356](https://github.com/user-attachments/assets/cc32ed70-5a43-444e-8aaa-396cbcc6ae87)
 ![스크린샷 2024-12-17 122401](https://github.com/user-attachments/assets/9fc82dd6-7ac1-4bce-8586-8fded9fcbc45)
+- 노트북 또한 상호작용 가능함을 소개함(드론 시야의 정중앙에 노트북이 위치하지 않을 경우 상호작용 메시지가 보여지지 않음)
 ![스크린샷 2024-12-17 122407](https://github.com/user-attachments/assets/4dfc4cb3-688c-4429-bb57-2187190b809a)
 ![스크린샷 2024-12-17 122411](https://github.com/user-attachments/assets/91a935b5-5254-42ce-8424-a4cce2ac6ec9)
 ![스크린샷 2024-12-17 122414](https://github.com/user-attachments/assets/3d1cf1c3-cbc4-4406-9711-f39abeb30d53)
 ![스크린샷 2024-12-17 122416](https://github.com/user-attachments/assets/412bef56-37ec-4aa8-9bb9-2b018d45645c)
 ![스크린샷 2024-12-17 122424](https://github.com/user-attachments/assets/ca963fad-f51d-4730-b006-8a6543337541)
+- 가까이 가서 F키를 누르면 노트북 화면으로 시야가 고정되고 비밀번호를 입력할 수 있음
 ![스크린샷 2024-12-17 122428](https://github.com/user-attachments/assets/02e7655e-c89e-4d41-af05-057709f6ebd6)
+- 숫자키를 누르면 입력된 비밀번호가 노트북에 표시되는 모습
 ![스크린샷 2024-12-17 122434](https://github.com/user-attachments/assets/e8c2e534-0577-4d0d-8c0f-c164d0a1e728)
+- 최대 4자리 숫자까지 입력 가능한 모습
 ![스크린샷 2024-12-17 122437](https://github.com/user-attachments/assets/f3d5e398-a349-4840-9342-c385be327ebd)
+- backspace키를 이용해 입력한 비밀번호를 삭제할 수 있는 모습
 ![스크린샷 2024-12-17 122441](https://github.com/user-attachments/assets/a5256b7c-449a-4943-b20a-4607e9c067e5)
+- esc키를 이용해 상호작용 중인 노트북 물체에서 벗어날 수 있는 모습
 ![스크린샷 2024-12-17 122455](https://github.com/user-attachments/assets/c77b2c36-5399-45fb-bec8-4cb21dfe6ea2)
+- 올바른 비밀번호를 입력해 노트북에서 상호작용이 성공했음을 확인할 수 있는 모습
 ![스크린샷 2024-12-17 122525](https://github.com/user-attachments/assets/e395acef-cde4-4434-b5ef-9bec168d49cd)
+- 튜토리얼 맵의 마지막 스테이지로 자연스럽게 이동하도록 안내 문구가 나오는 모습
 ![스크린샷 2024-12-17 122539](https://github.com/user-attachments/assets/fee78af2-f858-4ef9-ac66-7c3d76975e8d)
 ![스크린샷 2024-12-17 122545](https://github.com/user-attachments/assets/7aaed049-3bf3-4c29-bff2-0c7f03c413d3)
+- 튜토리얼 맵의 마지막 스테이지의 목표를 소개하는 모습
 ![스크린샷 2024-12-17 122548](https://github.com/user-attachments/assets/f3bd28fc-4d72-4dab-b565-583a9caf46df)
+- 마지막 스테이지에 등장하는 적 NPC가 플레이어를 발견하여 공격하는 모습
 ![스크린샷 2024-12-17 122550](https://github.com/user-attachments/assets/fcae516e-f9ab-42af-93a5-e5ff4a8add9a)
+- 플레이어가 적 NPC를 공격해 제거하는데 성공한 모습
 ![스크린샷 2024-12-17 122602](https://github.com/user-attachments/assets/cb71594e-8bc1-4fa7-bbf2-8fb464305479)
+- 플레이어가 레이저 장애물을 피해 노트북에 접속하러 가는 모습
 ![스크린샷 2024-12-17 122609](https://github.com/user-attachments/assets/e76d83b2-a6db-4bb6-af4a-594701faa35c)
+- 마지막 스테이지의 노트북 역시 드론 시야의 정중앙에 노트북이 위치해야 상호작용 메시지가 나오고 상호작용 할 수 있는 모습
 ![스크린샷 2024-12-17 122616](https://github.com/user-attachments/assets/2d686e4d-633e-42ae-8759-ba7d7ae5584a)
 ![스크린샷 2024-12-17 122618](https://github.com/user-attachments/assets/f099904c-a348-4380-9035-b91d76fae97f)
 ![스크린샷 2024-12-17 122621](https://github.com/user-attachments/assets/31347776-accd-4e87-8ad1-be5e2a9e2482)
 ![스크린샷 2024-12-17 122624](https://github.com/user-attachments/assets/c01b8c1f-414b-4dba-9087-4f9d5a8b1154)
 ![스크린샷 2024-12-17 122627](https://github.com/user-attachments/assets/ec70cbbc-d2e3-44a8-a54f-b4b2b3ee1288)
+- 마지막 스테이지의 목표인 노트북 상호작용을 성공하자 마지막 훈련에 성공했음을 알리는 적절한 안내 문구가 나오는 모습
 ![스크린샷 2024-12-17 122649](https://github.com/user-attachments/assets/e96d7e73-ea1f-4e62-9207-96b3692fa665)
+- 튜토리얼 맵의 마지막 스테이지를 클리어하면 적절한 안내 문구가 나오는 모습
 ![스크린샷 2024-12-17 122651](https://github.com/user-attachments/assets/2a5d4a57-3588-49d2-8d97-474364c6f747)
-![스크린샷 2024-12-17 122711](https://github.com/user-attachments/assets/8836d9b8-635a-40fe-a45e-68e8b2f35270)
+- 마지막 스테이지를 클리어한 후 일정한 시간이 지나면 맵 클리어 안내 UI가 나오는 모습
 ![스크린샷 2024-12-17 122716](https://github.com/user-attachments/assets/82f0989b-ac43-4578-b58a-fb08c9bee7c5)
+- 적 NPC의 공격을 받거나 레이저 장애물에 접촉해 플레이어의 체력이 감소해 0이하가 된 경우 적절한 애니메이션과 함께 게임 오버 안내 UI가 나오는 모습
 ![스크린샷 2024-12-17 123148](https://github.com/user-attachments/assets/c4dd752e-6731-4446-8b34-148354b329f6)
 ![스크린샷 2024-12-17 123139](https://github.com/user-attachments/assets/0d85b110-dd3b-4815-ad7d-4a89e8fed62c)
 ![스크린샷 2024-12-17 122957](https://github.com/user-attachments/assets/1f95d193-65a9-4a25-866a-9cfa970e31be)
