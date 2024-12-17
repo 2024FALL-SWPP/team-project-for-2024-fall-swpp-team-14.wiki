@@ -459,6 +459,8 @@
 - 맵 내 레이저가 잘 배치되어 있음.
   - 게임 진행 화면에서 레이저와 접촉 시 HP가 감소함.
 
+<br/>
+
 [공통]
 - 드론의 HP가 감소할 때 효과음이 발생함.
 - 드론의 HP가 0 이하로 감소하면 드론의 파괴를 시각화함.
@@ -474,9 +476,105 @@
 
 ### 포인트별 테스트 결과 확인 (및 증빙 이미지 첨부)
 
+[Mission 1]
+- 맵 선택 화면에서 메인 맵 건물을 선택해서 메인 맵 미션을 고를 수 있음.
+  - 맵 선택 화면에서 미션 1을 선택하면 Mission 1의 시작 지점으로 이동해 게임이 시작됨.
+  - 맵 선택 화면에서 미션 1을 선택하면 Mission 1에 해당하는 미션이 표시됨.
+![image](https://github.com/user-attachments/assets/a9842318-04ed-48a3-9baa-b5c6227eb8af)
+![image](https://github.com/user-attachments/assets/eea3385c-551e-4bd8-ab6f-e40d8a6449bd)
+
+- 건물 내부로 진입 시 Mission 1이 해결됨.
+  - Mission 2로 전환되는 애니메이션이 정상 작동함.
+![image](https://github.com/user-attachments/assets/c92f558d-3051-44c3-8c16-d38a6d1d5795)
+
+<br/>
+
+[Mission 2]
+- 노트북이 상호작용 가능 상태에 있을 때 빛이 나고 상호 작용 가능함이 표시됨.
+![image](https://github.com/user-attachments/assets/22bf360c-af0d-4a15-98e0-e60ce10f47d2)
+
+- 노트북과 상호작용 가능 상태에서 상호작용을 하면 상호작용 상태로 변경됨.
+  - 비밀번호 '1414'를 누르면 Mission 2가 해결됨.
+    - 노트북 화면에 SUCCESS 글자가 보임.
+    - Mission 3로 전환되는 애니메이션이 정상 작동함.
+![image](https://github.com/user-attachments/assets/ea37ffe6-33f7-4e1c-b4b1-539fc9bdbf9f)
+
+  - 다른 비밀번호를 누르면 미션이 해결되지 않음.
+![image](https://github.com/user-attachments/assets/2d0486ae-b6ce-4cd9-8f8b-4708bd884014)
+
+  - 해당 상태에서 Esc를 누르면 상호작용 상태를 벗어남. (이미지 첨부 불가능)
+  - 해당 상태에서 안내 문구와 십자조준선이 사라짐.
+![image](https://github.com/user-attachments/assets/c2174a22-b58f-42df-8f51-960f36c32835)
+- 맵 내 레이저가 잘 배치되어 있음.
+![image](https://github.com/user-attachments/assets/442e0932-4f46-4c24-9697-927302ffb952)
+
+  - 게임 진행 화면에서 레이저와 접촉 시 HP가 감소함.
+![image](https://github.com/user-attachments/assets/b08c5be8-9204-41ce-9661-f56b953a5dfa)
+
+
+<br/>
+
+[공통]
+- 드론의 HP가 감소할 때 효과음이 발생함. (이미지 첨부 불가능)
+- 드론의 HP가 0 이하로 감소하면 드론의 파괴를 시각화함.
+![image](https://github.com/user-attachments/assets/3e15941d-1c76-4f4b-bba5-9f7fabc5d286)
+
+
+- 적 NPC가 경보단계별 행동을 잘 수행함.
+  - 0단계에서 지정된 위치, 방향으로 가만히 있거나, 지정된 경로를 돌아다님.
+![image](https://github.com/user-attachments/assets/f6c1d691-cced-4857-8af4-4371ec641aef)
+![image](https://github.com/user-attachments/assets/fa47e736-bd3d-469b-9eb2-50e26bad7108)
+
+
+  - 1단계에서 드론을 쫓아오는 행동을 보임.
+![image](https://github.com/user-attachments/assets/131c4686-7162-4917-b7a3-2ae67a415843)
+
+  - 2단계에서 사격을 하는 행동을 보임.
+    - 사격 시 NPC의 팔 각도가 드론의 위치에 맞게 변함.
+![image](https://github.com/user-attachments/assets/ff30d565-2cfd-467d-b72c-d38a939fbb0f)
+
+
+- 적 NPC가 발사체를 발사할 때 효과음이 발생함. (이미지 첨부 불가능)
+
 <br/>
 
 ### 테스트 결과 정리
+
+아래 테스트들이 전부 정상적으로 수행됨을 확인함.
+
+[Mission 1]
+- 맵 선택 화면에서 메인 맵 건물을 선택해서 메인 맵 미션을 고를 수 있음
+  - 맵 선택 화면에서 미션 1을 선택하면 Mission 1의 시작 지점으로 이동해 게임이 시작됨.
+  - 맵 선택 화면에서 미션 1을 선택하면 Mission 1에 해당하는 미션이 표시됨.
+- 건물 내부로 진입 시 Mission 1이 해결됨.
+  - Mission 2로 전환되는 애니메이션이 정상 작동함.
+
+<br/>
+
+[Mission 2]
+- 노트북이 상호작용 가능 상태에 있을 때 빛이 나고 상호 작용 가능함이 표시됨.
+- 노트북과 상호작용 가능 상태에서 상호작용을 하면 상호작용 상태로 변경됨.
+  - 비밀번호 '1414'를 누르면 Mission 2가 해결됨.
+    - 노트북 화면에 SUCCESS 글자가 보임.
+    - Mission 3로 전환되는 애니메이션이 정상 작동함.
+  - 다른 비밀번호를 누르면 미션이 해결되지 않음.
+  - 해당 상태에서 Esc를 누르면 상호작용 상태를 벗어남.
+  - 해당 상태에서 안내 문구와 십자조준선이 사라짐.
+- 맵 내 레이저가 잘 배치되어 있음.
+  - 게임 진행 화면에서 레이저와 접촉 시 HP가 감소함.
+
+<br/>
+
+[공통]
+- 드론의 HP가 감소할 때 효과음이 발생함.
+- 드론의 HP가 0 이하로 감소하면 드론의 파괴를 시각화함.
+- 적 NPC가 경보단계별 행동을 잘 수행함.
+  - 0단계에서 지정된 위치, 방향으로 가만히 있거나, 지정된 경로를 돌아다님.
+  - 1단계에서 드론을 쫓아오는 행동을 보임.
+  - 2단계에서 사격을 하는 행동을 보임.
+    - 사격 시 NPC의 팔 각도가 드론의 위치에 맞게 변함.
+
+- 적 NPC가 발사체를 발사할 때 효과음이 발생함.
 
 <br/>
 
