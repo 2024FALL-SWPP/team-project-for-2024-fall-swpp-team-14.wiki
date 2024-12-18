@@ -774,8 +774,23 @@ Map2 Mission3에서 이미 확인한 사항들을 제외하면, 남은 테스트
 
 ### 포인트별 테스트 결과 확인 (및 증빙 이미지 첨부)
 
+- 3단계 global 경보 및 적 개체의 이동/공격 확인
+![image](https://github.com/user-attachments/assets/bba65151-8222-4b25-80c6-3a5194bcfb60)
+- 경보음, 경보 화면 확인
+![image](https://github.com/user-attachments/assets/c3c1bc3c-e48b-43cb-8395-c5da1b340d2c)
+- 탈출 시 까지 긴박한 BGM, 탈출 후 평소 BGM 확인
+![image](https://github.com/user-attachments/assets/ad1d2dc5-3923-4889-803e-6f9d0845682e)
+- 탈출까지 모두 완료 후 클리어 화면 확인
+![image](https://github.com/user-attachments/assets/a3318d69-325d-40cc-a544-91e16b64e9ac)
+
 <br/>
 
 ### 테스트 결과 정리
+
+아래 테스트들이 모두 정상 작동함을 확인함
+- 서버와의 상호 작용 이후 3단계 global 경보가 표시되고 모든 적 개체가 플레이어 위치로 이동한 후 공격 진행함을 확인
+- 서버와 상호 작용 시 경보음과 경보 화면(붉은 깜빡임) 재생됨을 확인
+- 탈출할 때 까지 긴박한 BGM이 재생되고, 탈출 후 평소 BGM으로 돌아감을 확인
+- 탈출까지 모두 완료되면 잠시 후 클리어 화면 표시됨을 확인
 
 <br/>
