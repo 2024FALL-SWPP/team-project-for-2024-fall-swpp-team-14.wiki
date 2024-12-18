@@ -607,7 +607,7 @@
 - 적 개체 구현
   - 1단계 : 플레이어가 감지되지 않는 상황에서 PatrolEnemy의 경우 지정 경로 순찰을, WorkingEnemy의 경우 지정 경로에서의 작업을, StandingEnemy의 경우 지정 위치에서 잘 서 있는지를 확인함.
   - 2단계 : 1차 경보 단계 - 플레이어가 1차 시야 범위에 들어올 때에 해당 NPC 개체의 경보 단계를 1 상향하여 global 경보 단계가 1이 되는지 확인. 또한 현재 1차 시야 범위 내에 플레이어가 있으면 플레이어를 향해 이동하고, 1차 시야 범위에서 플레이어가 벗어나면 1단계 행동으로 돌아가 평시의 위치로 돌아가 서거나(StandingEnemy의 경우) 지정 경로 순찰을 계속하거나(PatrolEnemy의 경우), 지정 경로 작업을 계속하는지(WorkingEnemy의 경우) 확인. 또한 경보 global 경보 단계 하락도 확인.
-  - 3단계 : 2차 경보 단계 - 플레이어 드론이 적 NPC의 2차 트리거 시야 범위에 들어올 때에 해당 NPC 개체의 경보 단계를 1 상향하여 global 경보 단계가 2가 되는지 확인. 적 NPC가 감지된 플레이어의 위치를 향해 발사체를 발사하여 공격하는지 확인(2차 트리거 시야 범위 내에 플레이어가 있으면). 2차 해제 시야 범위 내에 플레이어가 없으면 즉시 단계를 하나 하향하여 globa 경보 단계가 1로 내려가는지 확인.
+  - 3단계 : 2차 경보 단계 - 플레이어 드론이 적 NPC의 2차 트리거 시야 범위에 들어올 때에 해당 NPC 개체의 경보 단계를 1 상향하여 global 경보 단계가 2가 되는지 확인. 적 NPC가 감지된 플레이어의 위치를 향해 발사체를 발사하여 공격하는지 확인(2차 트리거 시야 범위 내에 플레이어가 있으면). 2차 해제 시야 범위 내에 플레이어가 없으면 즉시 단계를 하나 하향하여 global 경보 단계가 1로 내려가는지 확인.
   - Firing Direction : 2차 경보 단계에서, 플레이어가 공격받을 때 플레이어 드론과 적NPC 사이의 각도가 일정 정도로 높거나 낮을 때에 적NPC의 발사체 발사 자세의 팔 각도가 변하는지 확인. 위, 중간, 아래의 세 자세 확인하기.
   - Firing Sound : 2차 경보 단계에서, 적 개체가 공격할 때의 효과음 발생 확인.
 - 드론(플레이어 개체) 구현
@@ -622,6 +622,36 @@
 - 상호작용
   - 서버 위에 십자 조준선 위치 시 UI 표출
 ![image](https://github.com/user-attachments/assets/e903cb09-7877-441e-85f4-a821a0b4d4e2)
+  - 상호작용 키 누른 직후 : 서버를 감싼 빛 색이 바뀌고 다음 미션으로 넘어감
+![image](https://github.com/user-attachments/assets/43860319-7d65-4f46-b1e6-8a43997fbba2)
+
+- 적 개체 구현
+  - 1단계
+    - StandingEnemy - 지정 위치에 잘 서 있음
+![image](https://github.com/user-attachments/assets/86a01698-c7e2-425b-a359-a99af07eea11)
+    - PatrolEnemy - 지정 경로 왕복 순찰 중
+    - WorkingEnemy - 지정 경로 작업 수행 중
+  - 2단계
+    - 플레이어에게 다가오며 1단계 경보로 상향된 상황 확인
+![image](https://github.com/user-attachments/assets/111f5397-38ea-4156-97db-a92502addf3f)
+    - 플레이어가 1단계 시야 범위 바깥으로 나간 경우, 원래 위치로 돌아가는 모습
+![image](https://github.com/user-attachments/assets/1d6a4908-30b7-4f52-a94f-24d171388c32)
+  - 3단계
+    - 플레이어에게 공격하는 모습 확인, 2단계 경보 상향된 상황 확인
+![image](https://github.com/user-attachments/assets/2c3207db-6d19-45a8-bbe8-5c442b6267c0)
+    - 플레이어가 2단계 해제 범위 밖으로 나가자 1단계로 전환하는 모습 확인
+![image](https://github.com/user-attachments/assets/bdcc449e-00b4-44a4-8f58-97f6584b6529)
+  - Firing direction
+    - 플레이어가 위로 올라가자 위쪽으로 총구 조준
+![image](https://github.com/user-attachments/assets/fb548bb4-9ef1-40c7-afaa-e598f0e56718)
+    - 플레이어가 아래로 내려가면 아래쪽으로 총구 조준
+![image](https://github.com/user-attachments/assets/e3aa3632-9bd2-47c2-a08d-5d00fee9def4)
+
+- 드론(플레이어 개체) 구현
+  - 드론 HP 감소 상황에서의 금속성 효과음 재생 - 피격 중인 상황, 소리 확인
+![image](https://github.com/user-attachments/assets/08919630-6cdf-492d-9c10-cd287b7537a0)
+  - 드론 파괴 상황 확인 - 폭발 시각효과와 효과음 확인, 조종 불가 상태 확인
+![image](https://github.com/user-attachments/assets/04cf306f-f354-4d89-bad3-5c5cebf85135)
 
 
 <br/>
