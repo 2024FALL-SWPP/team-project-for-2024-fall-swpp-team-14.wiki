@@ -619,6 +619,11 @@
 
 ### 포인트별 테스트 결과 확인 (및 증빙 이미지 첨부)
 
+- 상호작용
+  - 서버 위에 십자 조준선 위치 시 UI 표출
+![image](https://github.com/user-attachments/assets/e903cb09-7877-441e-85f4-a821a0b4d4e2)
+
+
 <br/>
 
 ### 테스트 결과 정리
