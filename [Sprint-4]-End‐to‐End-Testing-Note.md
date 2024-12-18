@@ -694,6 +694,8 @@
   - Firing direction
     - 플레이어가 위로 올라가자 위쪽으로 총구 조준
 ![image](https://github.com/user-attachments/assets/fb548bb4-9ef1-40c7-afaa-e598f0e56718)
+    - 플레이어가 중간 위치에 존재하면 중간 자세로 총구 조준
+![image](https://github.com/user-attachments/assets/e7ea5ea1-b91c-4b54-848b-a7f1ed00df3f)
     - 플레이어가 아래로 내려가면 아래쪽으로 총구 조준
 ![image](https://github.com/user-attachments/assets/e3aa3632-9bd2-47c2-a08d-5d00fee9def4)
 
