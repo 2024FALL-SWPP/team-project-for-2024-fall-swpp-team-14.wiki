@@ -12,6 +12,8 @@
 <br/>
 
 # Submissions
+* Final Presentation
+    * [소개원실 기말 발표자료 (14조).pdf](https://github.com/user-attachments/files/18172724/14.pdf)
 * Sprint 3
     * 2024.12.05. Submission
         * [Sprint Review Report - Submission in Link (Google Docs)](https://docs.google.com/document/d/1EmFmyVCxwKx-jQZlwlciQdLUzmJ6j2ItnOHHwzZkXbc/edit?usp=sharing)
