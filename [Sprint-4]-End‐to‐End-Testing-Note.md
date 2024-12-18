@@ -678,7 +678,9 @@
     - StandingEnemy - 지정 위치에 잘 서 있음
 ![image](https://github.com/user-attachments/assets/86a01698-c7e2-425b-a359-a99af07eea11)
     - PatrolEnemy - 지정 경로 왕복 순찰 중
+![image](https://github.com/user-attachments/assets/e108845e-4eb0-46d2-be9f-ef792fd6b4ce)
     - WorkingEnemy - 지정 경로 작업 수행 중
+![image](https://github.com/user-attachments/assets/d9c019b0-2113-4ad1-817c-ca5d0df64ac1)
   - 2단계
     - 플레이어에게 다가오며 1단계 경보로 상향된 상황 확인
 ![image](https://github.com/user-attachments/assets/111f5397-38ea-4156-97db-a92502addf3f)
