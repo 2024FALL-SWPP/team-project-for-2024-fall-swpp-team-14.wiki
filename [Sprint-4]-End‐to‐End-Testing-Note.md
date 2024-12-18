@@ -86,7 +86,6 @@
 * 메뉴 화면에서의 BGM 정상적으로 재생 확인
 
 
-
 #### 3. 게임오버 화면
 * 게임에서의 HP가 0이 되면 인게임 카메라는 유지되지만 인게임 UI는 사라지고 게임 종료를 안내하는 UI가 뜨도록 구현되는 것 (레이저가 있는 튜토리얼 미션에서 확인),
 * 게임 종료 UI에서는 다시 도전하는 버튼과 메뉴 화면으로 돌아가는 버튼 존재하는 것 확인.
@@ -103,6 +102,9 @@
 * 현재 수행하던 맵의 미션을 성공하면 (맵의 최종 미션이 아닌 경우) 인게임 카메라는 유지하되 스테이지 클리어를 안내하는 UI 제공하는 것 확인
 > * 스테이지 클리어 UI는 미션 옆의 체크박스가 체크표시되어 다음 미션으로 전환되도록 구현
 <img width="977" alt="Screenshot 2024-12-18 at 4 24 57 PM" src="https://github.com/user-attachments/assets/c989e36f-86fa-4d55-ad97-e604d0e61bb1" />
+![Picture3](https://github.com/user-attachments/assets/5227488e-bf5a-446f-8269-da35ccd54462)
+![Picture4](https://github.com/user-attachments/assets/e94aea7d-d8ef-4539-b4fe-975ca90ededb)
+
 
 * 현재 수행하던 맵의 최종 미션을 성공한 경우 인게임 카메라는 유지하되 맵 클리어를 안내하는 UI표시. 맵 클리어 UI에서는 메뉴 화면으로 돌아가는 버튼 제공되는 것 확인
 <img width="971" alt="Screenshot 2024-12-18 at 4 27 14 PM" src="https://github.com/user-attachments/assets/74eba7f2-75ed-4e7c-978e-6516778c0d48" />
