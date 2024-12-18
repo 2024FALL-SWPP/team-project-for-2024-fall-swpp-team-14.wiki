@@ -62,19 +62,29 @@
 
 ### 포인트별 테스트 결과 확인 (및 증빙 이미지 첨부)
 #### 1. 초기화면과 BGM
-* 게임이 시작하면 초기 화면부터 시작
+* 게임이 시작하면 초기 화면부터 시작하는 것 확인
 ![Picture2](https://github.com/user-attachments/assets/a35e05e7-0487-4897-ace6-bfea255eab9a)
 
-* 초기화면에서의 적절한 애니메이션 정상적으로 재생
+* 초기화면에서의 적절한 애니메이션 정상적으로 재생 확인
 <img width="974" alt="Screenshot 2024-12-18 at 4 11 58 PM" src="https://github.com/user-attachments/assets/1d5f2b35-9d1c-46d4-8130-df516434ca91" />
 
-* 초기화면에서 아무 키를 누르면 메뉴화면으로 이동
+* 초기화면에서 아무 키를 누르면 메뉴화면으로 이동 확인
 <img width="965" alt="Screenshot 2024-12-18 at 4 11 18 PM" src="https://github.com/user-attachments/assets/dc2d1f74-3a4f-455d-a3f6-ee6dee7cb92e" />
 
+* 초기화면에서의 BGM 정상적으로 재생되는 것 확인.
+
 #### 2. 메뉴화면과 BGM
-* 메뉴 화면에서 각 맵의 위치를 클릭해 그 맵의 하위 미션을 고를 수 있음.
-* 메뉴 화면에서 맵의 하위 미션을 고르면 해당 미션의 시작점으로 이동
-* 메뉴 화면에서의 BGM 정상적으로 재생
+* 메뉴 화면에서 각 맵의 위치를 클릭해 그 맵의 하위 미션을 고를 수 있음. (메인 맵과 튜토리얼 맵 둘 다 확인)
+<img width="970" alt="Screenshot 2024-12-18 at 4 13 19 PM" src="https://github.com/user-attachments/assets/fd031417-5248-432c-b7b0-151e35789871" />
+<img width="968" alt="Screenshot 2024-12-18 at 4 14 45 PM" src="https://github.com/user-attachments/assets/20731740-0e36-4f16-b3fc-8bd8a76d9775" />
+
+* 메뉴 화면에서 맵의 하위 미션을 고르면 해당 미션의 시작점으로 이동 (미션 3개 다 확인)
+<img width="970" alt="Screenshot 2024-12-18 at 4 15 36 PM" src="https://github.com/user-attachments/assets/c245b38d-5653-4983-b6e3-eacb4248ebc6" />
+<img width="969" alt="Screenshot 2024-12-18 at 4 15 54 PM" src="https://github.com/user-attachments/assets/3a76853f-1fce-4fd2-8d3e-d1f0c06f3722" />
+<img width="969" alt="Screenshot 2024-12-18 at 4 16 27 PM" src="https://github.com/user-attachments/assets/82b71765-af3c-4d09-8212-70564e4033d4" />
+
+* 메뉴 화면에서의 BGM 정상적으로 재생 확인
+
 
 #### 3. 게임오버 화면
 * 게임에서의 HP가 0이 되면 인게임 카메라는 유지되지만 인게임 UI는 사라지고 게임 종료를 안내하는 UI가 뜨도록 구현.
