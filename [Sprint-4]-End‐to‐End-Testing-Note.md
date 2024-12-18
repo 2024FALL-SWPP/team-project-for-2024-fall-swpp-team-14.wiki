@@ -102,7 +102,9 @@
 * 현재 수행하던 맵의 미션을 성공하면 (맵의 최종 미션이 아닌 경우) 인게임 카메라는 유지하되 스테이지 클리어를 안내하는 UI 제공하는 것 확인
 > * 스테이지 클리어 UI는 미션 옆의 체크박스가 체크표시되어 다음 미션으로 전환되도록 구현
 <img width="977" alt="Screenshot 2024-12-18 at 4 24 57 PM" src="https://github.com/user-attachments/assets/c989e36f-86fa-4d55-ad97-e604d0e61bb1" />
+
 ![Picture3](https://github.com/user-attachments/assets/5227488e-bf5a-446f-8269-da35ccd54462)
+
 ![Picture4](https://github.com/user-attachments/assets/e94aea7d-d8ef-4539-b4fe-975ca90ededb)
 
 
