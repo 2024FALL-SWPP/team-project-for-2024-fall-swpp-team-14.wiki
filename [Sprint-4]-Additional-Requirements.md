@@ -560,8 +560,8 @@ void checkPressInteractionMessageEnabled(bool expected)
 <br/>
 
 ### 리팩토링 공유 일정 및 관련 증빙 (스프린트 4)
-* [11월 28일 스크럼 미팅](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-3%5D-Scrum-Meeting-Log#1127-wed-testing-week-7)
-* [12월 09일 스크럼 미팅](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-4%5D-Scrum-Meeting-Log#1209-mon-testing-week-8)
+* [12월 09일 스크럼 미팅](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-4%5D-Scrum-Meeting-Log#1209-mon-refactoring-week-13)
+* [12월 11일 스크럼 미팅](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-4%5D-Scrum-Meeting-Log#1211-wed-refactoring-week-13)
 
 <br/>
 
@@ -599,7 +599,6 @@ void checkPressInteractionMessageEnabled(bool expected)
     * Data Clumps: argument가 항상 set로 같이 다니고 많다면, 묶어서 class를 만들어 단순화하자.
     * Primitive Obsession: 과도하게 primitive class 사용에만 집중하고 있지는 않은지, 새로운 클래스를 만들어 사용성을 개선해볼 수는 없는지.
     * Large Class: 한 클래스에 다 때려넣지 말고 쪼개자 (유지보수 용이, 단순함 유지)
-
 * Refactoring Approaches
     * Basic Methods: 기본 방법
         * Basic methods involve making small, incremental changes to code that make it clearer and more efficient
