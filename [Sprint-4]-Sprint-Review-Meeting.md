@@ -79,33 +79,41 @@ P169 | Export (2) Export and Build | 2 | 높음 | 최종적으로 제출할 게�
 * P154 Debugging (2-1) Tutorial UI Revision - Interaction Sight Error 신규 태스크 신설
     * 태스크 소요 시간 / 우선 순위: 2 / 높음
     * 태스크 내용: 상호작용 후 시선 아래 이동에 대한 시선 변동 수정.
-    * 태스크 추가 시점: [11월 28일 스크럼 미팅](https://github.com/)
-    * 태스크 추가 사유: 
+    * 태스크 추가 시점: [12월 5일 스크럼 미팅](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-4%5D-Scrum-Meeting-Log#pair-1-%EC%9E%91%EC%97%85-%EB%82%B4%EC%9A%A9-%EA%B3%B5%EC%9C%A0)
+    * 태스크 추가 사유: [예빈님과 페어로 할 작업 논의하던 중에 P159의 다른 작업은 예빈님 작업하셨던 거라 혼자하실 수 있을 것 같은데 그 중에서 상호작용 후 시선 아래 이동에 대한 시선 변동 수정 작업은 현재 원인 파악부터 해야 하고 같이 하는게 효율이 좋은 작업일 것 같다는 생각이 들어 이 작업만 페어로 하는 건 어떨까 하는 의견이 나왔음.](https://2024fallswppimo.slack.com/archives/C07JFNUNN4B/p1733321134548099) 해당 페어 논의 기반으로 기존 P159의 명세를 축소해 예빈님 개인 작업으로 두고, 페어 작업이 필요한 명세만 분리해 P154 신설.
 * P176 Integrated testing on Interaction 신규 태스크 신설
     * 태스크 소요 시간 / 우선 순위: 2 / 낮음
     * 태스크 내용: 드론의 상호작용 대상이 화면 가운데에 와야 함을 테스트하기 위해, 노트북 물체를 이동시켜 상호작용 가능 메시지 뜨는 걸로 Integrated 테스트
-    * 태스크 추가 시점: [11월 28일 스크럼 미팅](https://github.com/)
-    * 태스크 추가 사유: 
+    * 태스크 추가 시점: 
+        * [스프린트4 킥오프 시점](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-4%5D-Kickoff-Meeting#%EC%9C%A0%EC%9D%98%EC%82%AC%ED%95%AD-%EC%95%88%EB%82%B4)에 12월 11일까지, 각 페어가 테스팅 태스크의 내용을 기획하여 제출하기로 함.
+        * 해당 태스크 기획은 [12월 07일 스크럼 미팅](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-4%5D-Scrum-Meeting-Log#%EA%B8%B0%ED%83%80-%EB%85%BC%EC%9D%98-%ED%95%84%EC%9A%94-%EC%82%AC%ED%95%AD-1) 때, 기한보다 앞서 먼저 태스크 내용을 기획해 제출하여 이르게 신설함. 
+    * 태스크 추가 사유: 스프린트 상 각 페어별 1회 이상의 유닛 테스트, 1회 이상의 Integrated 테스트를 필수적으로 수행하도록 태스크 할당. 
 * P177 Unit testing on tutorial UI space key trigger 신규 태스크 신설
     * 태스크 소요 시간 / 우선 순위: 3 / 낮음
     * 태스크 내용: 튜토리얼 맵에서 스페이스 키를 눌렀을 때 제대로 다음 나레이션으로 진행되는지 확인한다 (narrationInt 가 올라가는지 확인)
-    * 태스크 추가 시점: [11월 28일 스크럼 미팅](https://github.com/)
-    * 태스크 추가 사유: 
+    * 태스크 추가 시점: 
+        * [스프린트4 킥오프 시점](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-4%5D-Kickoff-Meeting#%EC%9C%A0%EC%9D%98%EC%82%AC%ED%95%AD-%EC%95%88%EB%82%B4)에 12월 11일까지, 각 페어가 테스팅 태스크의 내용을 기획하여 제출하기로 함.
+        * 해당 태스크 기획은 [12월 11일 슬랙](https://2024fallswppimo.slack.com/archives/C07R3BZ8GUU/p1733904112401179)을 통해 수합되어 반영됨.
+    * 태스크 추가 사유: 스프린트 상 각 페어별 1회 이상의 유닛 테스트, 1회 이상의 Integrated 테스트를 필수적으로 수행하도록 태스크 할당. 
 * P178 Unit testing on Map initialization 신규 태스크 신설
     * 태스크 소요 시간 / 우선 순위: 2 / 낮음
     * 태스크 내용: 특정 지점 시작/재시작 시 드론 위치 의 설정이 정확하게 되는지 확인
-    * 태스크 추가 시점: [11월 28일 스크럼 미팅](https://github.com/)
-    * 태스크 추가 사유: 
+    * 태스크 추가 시점: 
+        * [스프린트4 킥오프 시점](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-4%5D-Kickoff-Meeting#%EC%9C%A0%EC%9D%98%EC%82%AC%ED%95%AD-%EC%95%88%EB%82%B4)에 12월 11일까지, 각 페어가 테스팅 태스크의 내용을 기획하여 제출하기로 함.
+        * 해당 태스크 기획은 [12월 11일 슬랙](https://2024fallswppimo.slack.com/archives/C07R3BZ8GUU/p1733904112401179)을 통해 수합되어 반영됨.
+    * 태스크 추가 사유: 스프린트 상 각 페어별 1회 이상의 유닛 테스트, 1회 이상의 Integrated 테스트를 필수적으로 수행하도록 태스크 할당. 
 * P179 Integrated testing on Exiting 신규 태스크 신설
     * 태스크 소요 시간 / 우선 순위: 3 / 낮음
     * 태스크 내용: 메인 맵의 종료 후 메인 메뉴로 돌아가서 다시 게임을 실행하는 상황을 가정, 음악과 UI가 정상적으로 출력되는지 확인
-    * 태스크 추가 시점: [11월 28일 스크럼 미팅](https://github.com/)
-    * 태스크 추가 사유: 
+    * 태스크 추가 시점: 
+        * [스프린트4 킥오프 시점](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-4%5D-Kickoff-Meeting#%EC%9C%A0%EC%9D%98%EC%82%AC%ED%95%AD-%EC%95%88%EB%82%B4)에 12월 11일까지, 각 페어가 테스팅 태스크의 내용을 기획하여 제출하기로 함.
+        * 해당 태스크 기획은 [12월 11일 슬랙](https://2024fallswppimo.slack.com/archives/C07R3BZ8GUU/p1733904112401179)을 통해 수합되어 반영됨.
+    * 태스크 추가 사유: 스프린트 상 각 페어별 1회 이상의 유닛 테스트, 1회 이상의 Integrated 테스트를 필수적으로 수행하도록 태스크 할당. 
 * P182 Debugging (8) NPC Robot Death Sound in Main Map 신규 태스크 신설
     * 태스크 소요 시간 / 우선 순위: 1 / 높음
     * 태스크 내용: [최종 플레이 테스트 중에 확인된 버그](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/51#issuecomment-2545520742)인, 맵2(메인맵)에서 적NPC 죽음 효과음 미재생 버그를 해소합니다.
-    * 태스크 추가 시점: [11월 28일 스크럼 미팅](https://github.com/)
-    * 태스크 추가 사유: 
+    * 태스크 추가 시점: [12월 16일 스크럼 미팅](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-4%5D-Scrum-Meeting-Log#pair-2-%EC%9E%91%EC%97%85-%EB%82%B4%EC%9A%A9-%EA%B3%B5%EC%9C%A0-5)
+    * 태스크 추가 사유: [Feat/Fix: P162, P163, P164, P166 - UI Fixes, Audio now changes in main map mission 3 #51 PR의 PM의 최종 엔드-투-엔드 플레이 테스트 과정](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/51)에서 오류가 발견되어, 이에 대해 급하게 새로이 대응하기 위한 백로그 신설해 태스크 할당. 
 
 <br/>
 
@@ -116,8 +124,8 @@ P169 | Export (2) Export and Build | 2 | 높음 | 최종적으로 제출할 게�
 
 ### 소요 시간 조정
 * P159 Debugging (2) Tutorial UI Revision 소요 시간 8 -> 6
-    * 소요 시간 조정 시점: [스크럼 미팅 (2024.11.25.)](https://github.com)
-    * 소요 시간 조정 사유: 
+    * 소요 시간 조정 시점: [12월 5일 스크럼 미팅](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-4%5D-Scrum-Meeting-Log#pair-1-%EC%9E%91%EC%97%85-%EB%82%B4%EC%9A%A9-%EA%B3%B5%EC%9C%A0)
+    * 소요 시간 조정 사유: [예빈님과 페어로 할 작업 논의하던 중에 P159의 다른 작업은 예빈님 작업하셨던 거라 혼자하실 수 있을 것 같은데 그 중에서 상호작용 후 시선 아래 이동에 대한 시선 변동 수정 작업은 현재 원인 파악부터 해야 하고 같이 하는게 효율이 좋은 작업일 것 같다는 생각이 들어 이 작업만 페어로 하는 건 어떨까 하는 의견이 나왔음.](https://2024fallswppimo.slack.com/archives/C07JFNUNN4B/p1733321134548099) 해당 페어 논의 기반으로 기존 P159의 명세를 축소해 예빈님 개인 작업으로 두고, 페어 작업이 필요한 명세만 분리해 P154 신설.
 
 <br/>
 
