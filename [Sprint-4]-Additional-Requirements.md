@@ -121,13 +121,13 @@ Single Responsibility Principle (SRP)를 더 준수하도록 바꾸었습니다.
 
 <br/>
 
-### 디자인 패턴 공유 일정 및 관련 증빙 (스프린트3, 4)
+### 테스팅 공유 일정 및 관련 증빙 (스프린트3, 4)
 * [11월 28일 스크럼 미팅](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-3%5D-Scrum-Meeting-Log#1127-wed-testing-week-7)
 * [12월 09일 스크럼 미팅](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-4%5D-Scrum-Meeting-Log#1209-mon-testing-week-8)
 
 <br/>
 
-### 디자인 패턴 공유 내용 종합 (스프린트3, 4)
+### 테스팅 공유 내용 종합 (스프린트3, 4)
 #### 11/27 (Wed) Testing Week 7
 * Types of testing: 테스팅을 바라보는 관점별 분류
     * Purpose: 테스팅의 목적
@@ -554,5 +554,180 @@ void checkPressInteractionMessageEnabled(bool expected)
 <br/>
 
 # 리팩토링 (스프린트 4)
+## 리팩토링 관련 지식 공유 (스프린트4에 공유 진행)
+> 리팩토링 관련 내용은 아래와 같이 PM이 수업 내용을 정리하여 팀원에게 공유하여, 팀원이 개발 과정에서 해당 내용을 충분히 숙지할 수 있도록 하였습니다.
+
+<br/>
+
+### 리팩토링 공유 일정 및 관련 증빙 (스프린트 4)
+* [11월 28일 스크럼 미팅](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-3%5D-Scrum-Meeting-Log#1127-wed-testing-week-7)
+* [12월 09일 스크럼 미팅](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-4%5D-Scrum-Meeting-Log#1209-mon-testing-week-8)
+
+<br/>
+
+### 리팩토링 공유 내용 종합 (스프린트 4)
+#### 12/09 (Mon) Refactoring Week 13
+* "exe나 Web으로 플레이 가능 형태 파일을 export하기"
+* Refactoring
+    * A change made to the internal structure of software to make it easier to understand and cheaper to modify without changing its observable behavior 
+        * 리팩토링은 기능을 수정해서는 안된다. 본래 구현 내용이 통과한 것과 동일하게 테스트를 통과해야 한다.
+    * Refactoring is for an economic purpose, not for moral reasons
+        * 기능 개발의 재사용성 향상 및 가독성 향상을 통한 생산성 향상, 이익 및 시장 평판의 향상.
+
+<br/>
+
+#### 12/11 (Wed) Refactoring Week 13
+* When to Refactor?
+    * Rule of Three: 3번 이상 반복되는 경우 재사용이 가능하게 변경
+    * Preparatory refactoring: 신규 개발 전 기존 코드 사용성 개선용 리팩토링
+    * Comprehension refactoring: 타인의 코드를 이해하기 위한 리팩토링(위험)
+    * Litter-pickup refactoring: 비효율성 개선용 리팩토링. 기능 개발과 동시 진행 시 위험.
+* When Not to Refactor
+    * Even though it is complicated, you are using it like an external API (black box)
+        * 남의 코드는 깊게 이해할 생각이 아니면 웬만하면 바꾸지 않는 것이 좋다
+    * When it is easier to rewrite rather than refactor
+        * 뜯어서 재조립하기보다 처음부터 쓰는 게 더 빠를 때
+* Refactoring and Software Architecture (SKIP)
+* Refactoring and Testing (SKIP)
+* Code Smells: 코드에서 보이는 좋지 않은 징조
+    * Duplicated Code: 재사용 가능하도록 반복 부분을 하나의 함수로
+    * Long Function: 하나에 기능 구현체를 다 때려 넣은 함수 (재사용성 및 가독성 낮음)
+    * Global Data: public static 변수는 외부에서 접근 가능. 수정용 함수 외에 접근 허용해 버그 발생 가능.
+    * Mutable Data: private한 변수를 설정해도 외부에서 변경/접근 가능하게 허용해 위험. 외부 수정 불가하게 Wrapper로 싸서 return시켜야.
+    * Shotgun Surgery: 하나를 수정하니 그 관련된 여러 개를 다 고쳐야 하는 상황. 
+    * Feature Envy: 한 클래스의 범위를 넘어서는 접근 범위를 가지게 되는 경우. (적정 선이 주관적, 모호함)
+    * Data Clumps: argument가 항상 set로 같이 다니고 많다면, 묶어서 class를 만들어 단순화하자.
+    * Primitive Obsession: 과도하게 primitive class 사용에만 집중하고 있지는 않은지, 새로운 클래스를 만들어 사용성을 개선해볼 수는 없는지.
+    * Large Class: 한 클래스에 다 때려넣지 말고 쪼개자 (유지보수 용이, 단순함 유지)
+
+* Refactoring Approaches
+    * Basic Methods: 기본 방법
+        * Basic methods involve making small, incremental changes to code that make it clearer and more efficient
+            * Extract method: 복잡한 부분을 따로 떼어내 분리해 새로운 메서드로. 재사용성, 가독성 높이기.
+            * Inline method: 너무 간단한, 의미 없는 메서드가 많을 경우 지우고 하나로 통합하기.
+            * Extract variable: 복잡하고 긴 서술을 하나의 새로운 변수로 할당해 재사용성, 가독성 높이기. 
+            * Inline variable: 지나치게 간단한 경우 굳이 변수를 따로 선언할 필요 없이 하나로 통합하기.
+            * Split phase: 큰 하나의 기능을 분리해 각각을 함수화하고 이를 부르는 식으로 재구성.
+    * Encapsulation (OOP 관련)
+        * Encapsulation enhances abstraction by hiding the internal state and shields direct access from external accesses
+            * Encapsulate variable: 외부 접근 가능성에 대한 명확한 정의 및 접근 방법(함수) 정의.
+            * Encapsulate collection: (상동) unmodifiableList Wrapper 등을 활용 가능.
+            * Replace primitive with object: 상태 등을 String과 같은 primitive 대신 맞춤 클래스 만들어 추상화.
+            * Replace parameter with query: 예시를 보면, discount 요율이 고정되느냐에 따라 필요성 달라짐에 유의.
+            * Extract class: Credentials와 같이 속성이 달라 보이는 신규 class를 따로 추가 정의
+            * Combine functions into class: 같은 구현 내용들이 있으면 독립적인 여러 함수들로 분리되어 있을 필요 업싱, 한 클래스로 통합. 
+    * Moving Features
+        * Moving features focuses on moving non-aligned features around to maintain a clean separation of concerns
+            * Move method: 클래스에 맞게 메서드를 할당. 맥락 상 메서드의 위치에 대한 고민 필요.
+            * Move field: 클래스에 맞게 Field를 할당. 맥락 상 Field의 위치에 대한 고민 필요.
+            * Split loop: 한 Loop에서 동시에 계산하면 혼동이 되니 (효율이 저하되더라도) 가독성 위해 분리하자.
+            * Replace loop with pipeline: 불필요한 Loop 대신 stream 등을 활용해 한 줄로 깔끔하게 표현.
+    * Organizing Data
+        * Organizing data makes data more coherent and easier to manage, improving maintainability
+            * Introduce parameter object: 자주 묶여 다니는 경우 하나의 클래스로 묶어 인스턴스로 넘기기
+            * Split variable: 생략된 내용을 따로 변수를 할당해 수식의 의미를 표현해 가독성을 높인다.
+            * Replace derived variable with query: 변동 가능한 변수가 잘못 고정 선언되지 않도록, 항상 올바르게 업데이트된 값을 가져올 수 있게, 변수가 아닌 쿼리 형태로 변경.
+            * Change reference to value: 변동 가능성 없는 변수라면 final로 선언을 해두기
+    * Simplifying Conditional Logic: 브랜치 관련 리팩토링
+        * Simplifying conditional logic makes conditions simple and explicit
+            * Decompose conditional: 복잡한 조건문 및 서술을 모두 다 함수로 정의해 이름만으로 이해가 되도록.
+            * Consolidate conditional expression: 불필요하게 분리된 조건 확인을 한번에 합쳐 표현하기.
+            * Replace nested conditional with guard clauses: 조건 미해당시 아무것도 하지 않는 경우, 안되는 조건을 먼저 체크해 바로 리턴시키로, 나머지를 들여쓰기 없이 정리하기.
+            * Replace conditional with polymorphism: 상위 클래스 선언 및 하위클래스별 정의를 통한 분리 구현 (OOP)
+    * Dealing with Inheritances
+        * Inheritance promotes code reuse but may lead to a hierarchy that's hard to understand
+        * The following methods clarify inheritance structures
+            * Pull up field/method: 하위 클래스가 공동으로 가진 건 상위 클래스로 옮기기.
+            * Push down field/method: 하위 클래스 개별 속성에 해당하는 경우 상위 클래스에서 하위로 내리기.
+            * Extract superclass: 구현 중에 두 클래스가 묶일 수 있어 보이면 슈퍼클래스를 만들어 통합.
+            * Collapse hierarchy: 지저분하게 남은 껍데기 과감하게 지우기.
+<br/>
+
+## 리팩토링 관련 실제 코드 반영 내용 (스프린트4)
+> 금번 스프린트에 진행된, 리팩토링 관련 내용을 정리합니다. 
+
+<br/>
+
+### 페어 당 1회 이상의 리팩토링 직접 실천 (스프린트4)
+#### P156 - Refactoring (1) Robot Contoller Script
+* 원 글 출처 (GitHub PR 코멘트): https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/49#issue-2735386594
+* 원 글 출처 (GitHub PR 코멘트 2): https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/49#issuecomment-2541430054
+
+P156 : StandingEnemyController, WorkingEnemyController, PatrolEnemyController가 동시에 상속받을 하나의 부모 클래스(EnemyController)를 만들어 코드의 재사용성 강화.
+
+##### 리팩토링 코드 구현 
+기존에 Enemy의 동작 패턴에 따라 이동을 PatrolEnemyController.cs, StandingEnemyController.cs, WorkingEnemyController.cs의 3개 코드로 나누어 관리했으나, 이들 중 동일한 내용의 코드와 Method가 많아서 이들의 상위 Class를 만들어 해당 사항들을 Generalization하는 것을 고려하였다. 이는 수업시간에 배운 Refactoring 내용 중 Pull Up Field/Method에 해당한다. 새로운 C# 코드인 EnemyController.cs를 만들어 기존 코드들이 공통적으로 가지고 있는 변수 (Line 7-26), 해당 변수들의 Getter/Setter (Line 27-70), 이외 공통된 Method(Line 72-204)를 추가하였다. <br/>
+
+Update()의 경우 전체 Logic은 같으나 이 중 호출하는 AlertZero() 함수의 동작이 Subclass마다 다르기 때문에 AlertZero() 함수를 abstract로 정의하였고 (Line 98), 이에 따라 Class 자체도 Abstract class로 정의하게 되었다. 또한, 기존의 Method들이나 변수들이 Private로 정의된 경우 subclass에서 접근이 불가하기 때문에 접근을 Protected로 변환해 주었다.<br/>
+
+<br/>
+
+#### P157 - Refactoring (2) Interaction Manager
+* 원 글 출처 (GitHub PR 코멘트): https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/45#issue-2726208819
+* 원 글 출처 (GitHub PR 코멘트 2): https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/45#issuecomment-2527126114
+
+Interaction Manager를 당초 설계 Singleton 패턴 적용했다가 수정되며 코드가 혼잡해져 리팩토링을 진행했습니다.
+
+##### 리팩토링 코드 구현 
+처음 P58(Interaction Implementation)을 구현할 때에는 상호작용이 가능한지 체크하는 부분의 코드를 추가할 때 너무 길어질 수 있을 것 같아 원래 드론 관련 스크립트인 DroneController.cs보다는 InteractionManager.cs에 새로운 코드로 작성했고, 이 부분은 디자인 패턴 강의에서 배운 내용을 반영해 게임 내내 단 하나만 존재하면 될 것으로 생각해 Singleton 패턴을 이용하여 설계하였습니다. 하지만 게임 개발이 더 진행될수록 다른 튜토리얼 맵, 메인 맵뿐만 아니라 드론이 존재하지 않는 초기 화면, 메뉴 화면 등도 생기게 되고 관련 예외 처리가 복잡해짐에 따라 싱글톤 패턴을 포기하고 각 맵에 오브젝트를 하나씩 만드는 방식으로 변경했습니다. 하지만 코드상에는 초기 싱글톤 패턴 도입 흔적이 남아 필요하지 않은 코드가 이해를 어렵게 만들었습니다. 따라서 리팩토링을 수행해 코드를 처음 보는 사람도 이해하기 쉽도록 변경하였습니다. 구체적인 변경 내용은 다음과 같습니다. <br/>
+
+- Instance 관련 property 삭제
+```
+public static InteractionManager Instance { get; private set; }
+```
+위 코드를 삭제했습니다.
+
+- Awake() 함수에서 싱글톤 패턴의 구현을 위해 static 변수인 Instance가 존재하는지 확인하고 없다면 새로 만들고, 이미 존재하는 것이 있다면 하나를 파괴하는 부분의 코드를 삭제했습니다.
+```
+private void Awake()
+{
+    if (Instance == null)
+    {
+        Instance = this;
+        // DontDestroyOnLoad(gameObject);
+        SceneManager.sceneLoaded += OnSceneLoaded;
+    }
+    else
+    {
+        Destroy(gameObject);
+    }
+}
+```
+위 코드를 삭제했습니다. <br/>
+
+- 사용하지 않는 코드 삭제
+코드 변경에 따라 사용하지 않게 된 코드를 삭제했습니다.
+```
+private void OnDestroy()
+{
+    SceneManager.sceneLoaded -= OnSceneLoaded;
+}
+public Camera GetMainCamera()
+{
+    return mainCamera;
+}
+```
+위 코드를 삭제했습니다. <br/>
+
+- OnSceneLoaded 에서 담당하는 작업을 Start 부분으로 옮기기
+ Scene을 이동할때, 초기화 작업을 매 Scene마다 수행할 것이라고 생각해 OnSceneLoaded()에서 수행하던 작업을 Start()로 옮겨 이해하기 쉽도록 변경했습니다.
+ ```
+GameObject[] interactableObjects = GameObject.FindGameObjectsWithTag("Laptop");
+for (int i = 0; i < interactableObjects.Length; i++)
+{
+    interactableObjects[i].GetComponent<Outline>().enabled = false;
+}
+interactableObjects = GameObject.FindGameObjectsWithTag("Server");
+for (int i = 0; i < interactableObjects.Length; i++)
+{
+    interactableObjects[i].GetComponent<Outline>().enabled = false;
+}
+drone = GameObject.Find("Drone");
+droneController = drone.GetComponent<DroneController>();
+droneUIManager = drone.GetComponent<DroneUIManager>();
+droneRenderer = GameObject.Find("Aircraft1").GetComponent<Renderer>();
+droneRenderer.enabled = true;
+ ```
+위 코드가 OnSceneLoaded()에서 Start()로 이동되었습니다.<br/>
 
 <br/>
