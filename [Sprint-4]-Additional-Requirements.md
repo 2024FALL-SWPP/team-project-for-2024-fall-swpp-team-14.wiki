@@ -412,78 +412,83 @@ Single Responsibility Principle (SRP)를 더 준수하도록 바꾸었습니다.
 <br/>
 
 ### 페어 당 1회 이상의 Unit Test 직접 실천 (스프린트4)
-#### P148 - 드론 데미지 효과음, NPC Shooting 관련 Unit Test
-* 원 글 출처 (GitHub PR 코멘트): https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/38#issuecomment-2510627395
+#### P177 - Unit testing on tutorial UI space key trigger
+* 원 글 출처 (GitHub PR 코멘트): https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/50#issue-2740013374
 
-**Unit test**를 진행하였다. 어떤 시나리오에서 특정 인풋을 하면 원하는 아웃풋이 나오는지 체크하는 **functional testing**을 실행하였다. 비록 사람이 테스트하는 것이긴 하지만, 최대한 **자동화** 된 테스팅 방법과 이후 코드를 바꾼다고 해도 지속가능성이 있는 테스트 코드를 짜려고 했다. 때문에 새로운 fake object, dummy object 를 사용하거나, 새로운 class 를 만들어서 필요한 기능들을 복붙해서 테스트하기보다는 이미 있는 스크립트를 불러오거나 inheritance를 사용하는 등의 방법을 사용하는 것이 더 나을 것 같다고 판단하였다.
+튜토리얼 맵에서 next 버튼 대신 스페이스바를 누르면 다음 나레이션으로 넘어가도록 수정한 P159를 테스트하기 위한 유닛 테스트를 만들었습니다.
 
 ##### 테스팅 코드 구현 
-먼저 테스트할 시나리오는: "발사된 레이저가 드론과 충돌한다면, 드론의 drone damage audio 가 잘 재생되는가? " 그리고 "NPC가 레이저를 발사할 때, enemy shooting audio 가 잘 재생되는가?" 이었다. 둘을 따로 테스트하기 위해 각 테스트마다 test object와 스크립트 하나씩 배정하였다 (DroundSoundTest, EnemySoundTest). 이걸 각자 테스트하기 위해 실제 드론과 레이저 prefab을 사용하였다 ( DroneSoundTest.cs line 7-8). 
-맵의 다른 요소들의 방해가 없게 하기 위해 조금 떨어진 곳으로 드론을 옮겼고 (DroneSoundTest.cs line 22), 로봇 레이저 prefab을 생성해서 드론의 살짝 앞에서 생성되어 드론과 충돌하도록 했다 (DroneSoundTest.cs line 22-24). 여기까지는 레이저가 방해 없이 잘 드론을 통과하고, 효과음도 잘 나는 것을 확인할 수는 있었다. 하지만 조금 더 자동화시키기 위해 DroneController.cs 와 EnemyLaserController.cs 를 살짝 수정하였다.
+Unit test와 functional testing을 진행하였습니다. 이번에 테스트할 시나리오는 "튜토리얼 맵에서 스페이스바를 누르면 안내 문구가 다음 안내 문구로 넘어가는가?" 였습니다. Rive animation 에서는 각 안내 문구마다 번호를 부여했고, 매 프레임마다 현재 디스플레이되는 안내 문구를 가져와서 narrationInt 라는 변수에 저장했습니다. 따라서 시나리오를 테스트하기 위해서 narrationInt 가 증가하는지를 확인하는 방식으로 테스트를 만들었습니다. <br/>
 
-##### Test Double: Spy
-수업 때 배운 Test Double - Spy 기법을 참고해서 (기존의 class를 상속 받거나 implement한 것은 아니지만), 실제 효과음을 재생시키는 DroneController.cs, EnemyLaserController.cs 스크립트에서 spy와 비슷하게, 소리가 잘 호출되었는지를 기록하도록 했다.
+보다 더 정확한 검증을 위해서는 스크린의 안내 문구가 실제로 바뀌었는지도 확인할 수도 있습니다. <br/>
 
-**DroneController.cs**
-```    
-private bool damageAudioWasPlayed;
-string DroneGetDamaged(int damage)
+저번과 비슷하게 튜토리얼 맵에서 "SpaceBarTest"라는 empty object를 만들고 그 위에 "TutorialSpacebarTest.cs" 스크립트를 만들어 이 테스트를 맡도록 했습니다. 
+튜토리얼 맵의 Rive animation을 담당하는 스크립트(RiveScreenTutorial.cs)에서는 스페이스바를 누르면 바로 OnSpacePressed() 함수로 가게 되어있습니다. 따라서 TutorialSpacebarTest 에서는 이 함수를 호출시켜 그 전의 narrationInt와 호출된 이후의 narrationInt를 비교하도록 했습니다 (TutorialSpacebarTest.cs lines 13-15, 27-33). <br/>
+
+```
+void Start()
     {
-        droneHp -= damage;
-        playerAudio.PlayOneShot(droneDamageAudio);
-        damageAudioWasPlayed = true;
-        if (droneHp <= 0)
+        narrationInt1 = riveScreenTutorial.narrationInt;
+        Debug.Log("Initial Narration Int: " + narrationInt1);
+        Invoke(nameof(playOnce), 1f);
+    }
+
+ void playOnce()
+    {
+        //Spacebar trigger once
+        riveScreenTutorial.OnSpacePressed();
+        narrationInt2 = riveScreenTutorial.narrationInt;
+        Debug.Log("Next Narration Int: " + narrationInt2);
+        if (narrationInt1 + 1 == narrationInt2)
         {
-            GameOver();
+            Debug.Log("Space bar trigger test 1 successful");
         }
-        return "Drone Sound Successfully played";
-    } `
+
+    }
 ```
+맨 처음에 Rive animation 을 불러오고 narrationInt 가 1로 초기화되는 것까지 조금 딜레이가 있는 것 같아 playOnce() 라는 함수를 만들어 딜레이를 준 후 함수가 호출되도록 구현했습니다. <br/>
 
-데미지를 입을 때마다 damageAudioWasPlayed boolean 이 기록되어서, DroneSoundTest 가 getter를 통해 damageAudioWasPlayed 을 가져와 실제 효과음 코드가 원활하게 돌아갔는지 체크하도록 헀다 (DroneController.cs line1 82-186). 
-EnemyLaserController.cs 또한 비슷하게 레이저를 발사할 때마다 enemyShootAudioPlayed 라는 값을 업데이트하고 기록하도록 했다. 그리고 test object의 스크린트인 EnemySoundTest에서 이 값을 가져와 실제 효과음이 잘 재생된건지 콘솔에 띄우도록 했다( EnemySoundTest.cs) lines 29-31). 
-실제 테스팅 결과 성공적으로 나왔다.<br/>
-
-#### StartMissionTest.cs 유닛 테스트
-* 원 글 출처 (GitHub PR 코멘트): https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/26#issuecomment-2508865222
-
-StartMissionTest.cs : Unit Test로 RiveAnimationManager.cs의 isMainMapMissionCleared 배열의 초기 값이 주어졌을 때 게임을 시작할 때 미션이 정상적인 순서로 등장하는지 검증하였다. 이는 이후 미션 선택 창에서 미션을 선택할 때 선택된 미션부터 게임이 진행하도록 동작하기 위함이며, 이를 검증하기 위해 StartMissionTest.cs라는 스크립트를 구현하여 해당 배열 값에 대해 RiveAnimationManager.cs의 Awake 함수 이전에 초기화가 동작하도록 Unity에서 설정하고, 실행하였다. (Line 9-13) <br/>
+테스트를 해본 결과 위 스크린샷과 같이 성공적으로 narrationInt가 올라가고, 실제 안내 문구도 두 번째 안내문구가 표시되는 것으로 확인됐습니다. <br/>
 
 <br/>
 
-### 페어 당 1회 이상의 Integrated Test 직접 실천 (스프린트3)
-#### P149 - 맵 클리어 UI 관련 Integrated Test
-* 원 글 출처 (GitHub PR 코멘트): https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/38#issuecomment-2509663608
+#### P178 - Unit testing on Map initialization
+* 원 글 출처 (GitHub PR 코멘트): https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/49#issue-2735386594
+* 원 글 출처 (GitHub PR 코멘트 2): https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/49#issuecomment-2541430054
 
-> Assets/Rive/RiveScreenTutorial의 missionBools 변수 변경에 따른 DroneController.DroneGameState, DroneUIManager.ShowMapClearScreen()의 정상 작동 확인
+P160에서 미션의 시작점에 드론이 잘 배치되었는지 확인하는 Unit Test. Unit 테스트로 P160이 정상적으로 진행되었는지 확인하기 위해, 각각의 시작 지점별로 Drone이 있어야 하는 Position와 Rotation를 비교하는 Unit test를 실행하였습니다. 각각의 코드는 Start() 함수에서 값들을 비교하며, 결과를 Debug Log로 남기도록 작성하였습니다. Main map(UnitTest_MainMapInitialization.cs), Tutorial map(UnitTest_TutorialMapInitialization.cs)에 하나씩 작성하였고, 시작 지점의 개수가 6개로 적기 때문에 직접 모든 시작 지점에 대해 정상적으로 Log가 뜨는지 확인하여 Unit Test를 진행할 수 있었습니다.
 
-`Assets/Scripts/MapClearIntegratedTest.cs`스크립트를 추가해 튜토리얼 맵에서 맵 클리어 UI가 정상 작동하는지 Integrated test를 진행했습니다.
+<br/>
 
-튜토리얼 맵에서 Rive 에셋을 이용해 게임 화면 UI를 구성하는 스크립트인 **Assets/Rive/RiveScreenTutorial.cs**에서 `missionBools`는 현재 튜토리얼 맵에서 전체 미션 중 몇 개를 클리어했는지 관리하는 변수인데 이 변수를 **Assets/Scripts/MapClearIntegratedTest.cs**에서 전부 `True`로 변경한 뒤, 이후 현재 드론에 달린 스크립트인  **Assets/Scripts/DroneController.cs**에서 현재 게임 상태를 관리하고 있는 변수인 `droneGameState`가 예상대로 `DroneController.DroneGameState.MapClear`와 일치하는지 확인했습니다.
-또한 이후 `DroneUIManager.ShowMapClearScreen()`함수가 호출되어야 하는데 이를 확인하기 위해 **Assets/Scripts/DroneUIManager.cs**에 `hasMapClearScreenShown`라는 테스트용 변수를 추가하여 테스트하려는 함수가 예상대로 잘 호출되었는지 확인했습니다.
-테스트를 위해 튜토리얼 맵에 MapClearIntegratedTest라는 Empty Object를 만들고, `Assets/Scripts/MapClearIntegratedTest.cs`스크립트를 추가해 튜토리얼 맵을 플레이하면 테스트할 수 있고, 테스트가 아닌 실제 플레이 경우 MapClearIntegratedTest를 비활성화하여 게임 플레이에 지장이 없도록 했습니다.
-위 과정에서 
+### 페어 당 1회 이상의 Integrated Test 직접 실천 (스프린트4)
+#### P176 - Integrated testing on Interaction
+* 원 글 출처 (GitHub PR 코멘트): https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/44#issuecomment-2526845779
+* 원 글 출처 (GitHub PR 코멘트 2): https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/44#issuecomment-2526845779
+
+튜토리얼 맵 마지막 노트북에서 드론의 시야 정중앙에 상호작용 가능한 물체가 있는데도 불구하고 상호작용이 불가능했던 오류를 해결하고, 관련 Integrated test를 추가했습니다. 드론의 시야 정중앙에 상호작용 가능한 물체가 있을 경우를 실제로 상호작용 가능 메시지가 뜨는지 확인하기 위해 튜토리얼 맵에 InteractionIntegratedTest라는 Empty Object를 만들고, Assets/Scripts/InteractionIntegratedTest.cs스크립트를 추가해 튜토리얼 맵을 플레이하면 테스트할 수 있고, 테스트가 아닌 실제 플레이 경우 InteractionIntegratedTest를 비활성화하여 게임 플레이에 지장이 없도록 했습니다.
+
+##### 테스팅 코드 구현 
+드론의 시야 정중앙에 상호작용 가능한 물체가 있을 경우 아직 상호작용이 완료되지 않았다면 물체에 빨간색으로 외곽선이 그려지고, 상호작용이 완료되면 초록색 외곽선이 그려지는 기능을 P58(Interaction Implementation)에서 구현했습니다. 하지만 머지 과정에서 [튜토리얼 맵에서 마지막 상호작용 미션을 수행할 수 없는 오류](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/26#issuecomment-2516202902)가 발생하여 이를 해결하고, 관련 테스트를 추가했습니다. <br/>
+
+오류를 수정하기 전에는 본 테스트에서 실패했지만, 오류를 수정한 후에는 성공하는 것을 확인했습니다. <br/>
+
+현재 구현상으로는 `Assets/Scripts/InteractionManager.cs`스크립트에서 Physics.Raycast를 이용해 상호작용이 가능한지를 판정하고, 상호작용이 가능하다면 유저에게 상호작용이 가능함을 알리기 위해 `Assets/Scripts/DroneUIManager.cs` 스크립트에서ShowPressInteractionImage(), HidePressInteractionImage()함수를 이용해 상호작용 메시지를 보여주는데 이 부분을 테스트하는 코드입니다. 튜토리얼 맵에서 InteractionIntegratedTest라는 오브젝트를 활성화한 상태로 플레이할 경우, 드론과 노트북을 특정 장소로 옮기고, 노트북을 움직여가면서 시간에 따라 상호작용이 되는지 확인합니다. 구체적으로 움직이기 시작하고 2초 뒤에는 상호작용이 불가능하고, 4초 뒤에는 상호작용이 가능하고, 6초 뒤에는 다시 불가능한지 테스트합니다. <br/>
+
+아래와 같은 코드를 추가해 예상과 다를 경우 Assert를 이용하여 오류를 발견하고, 로그를 쓰는 부분을 함수로 만들어 반복적으로 사용했습니다.
 ```
-    void checkDroneGameState(DroneController.DroneGameState expectedDroneGameState)
-    {
-        Debug.Assert(droneController.droneGameState == expectedDroneGameState);
-        Debug.Log("[checkDroneGameState] expected state: " + expectedDroneGameState + ", current state: " + droneController.droneGameState);
-    }
-    void checkMapClearScreenShowed(bool expected)
-    {
-        Debug.Assert(droneUIManager.hasMapClearScreenShown == expected);
-        Debug.Log("[checkMapClearScreenShowed] expected : " + expected + ", current : " + droneUIManager.hasMapClearScreenShown);
-    }
+void checkPressInteractionMessageEnabled(bool expected)
+{
+    Debug.Assert(pressInteractionMessage.enabled == expected);
+    Debug.Log("[checkPressInteractionMessageEnabled] expected : " + expected + ", current : " + pressInteractionMessage.enabled);
+}
 ```
-`checkDroneGameState()`, `checkMapClearScreenShowed()` 두 함수를 만들어 변수를 바꾸기 전과 바꾼 후, 각각 예상한 상태와 맞는지 확인했습니다.
-또한 현재 **Assets/Rive/RiveScreenTutorial.cs** 코드 상 바로 맵 클리어 UI가 나타나지 않고, 5초간 기다린 뒤 실행되기 때문에 테스트할 때 충분한 시간을 기다렸다가 확인하도록 했습니다. 
 
-테스트 결과 예상대로 잘 작동하는 것을 확인했습니다. <br/>
+<br/>
 
-#### P147 Integrated testing on HP Ingame UI
-* 원 글 출처 (GitHub PR 코멘트): https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/26#issuecomment-2508865222
+#### P179 - Integrated testing on Exiting
+* 원 글 출처 (GitHub PR 코멘트): https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/51#issuecomment-2547359645
 
-HPIntegrateTest.cs : Integrate Test로 Rive를 사용한 UI와 Drone 내부의 변수 값이 잘 동기화되는지 확인하기 위해 DroneController.cs 쪽의 drone HP 변수를 조작하고, RiveAnimationManager.cs 쪽의 UI value가 정상적으로 나오는지 검증하는 스크립트인 HPIntegrateTest.cs를 작성하였다. 이는 매 Update마다 Drone의 HP와 UI의 hp 변수를 비교하며 (Line 19-22), Drone의 HP가 1보다 크면 1씩 감소시키는 작업을 한다. (Line 23-26) 이를 통해 1부터 100 범위의 모든 자연수에 대해 Drone의 HP가 정상적으로 동기화됨을 검증하였다. <br/>
+메인 맵의 종료 후 메인 메뉴로 돌아가서 다시 게임을 실행하는 상황을 가정하여 음악과 UI가 정상적으로 출력되는지 확인하는 Integrated Test를 시행하였습니다. 이를 위해 Main Map과 Menu Screen Scene에 각각 테스트용 Empty object를 추가하고, UIMusicIntegratedTestMainMap.cs와 UIMusicIntegratedTestMenu.cs라는 코드를 각각 추가하였습니다. 해당 코드들은 일정 시간이 지나면 자동으로 게임의 진행 상황이 다음으로 넘어가도록 하며, Debug.Log를 사용하여 현재 재생 중인 audioSource를 확인하고, Rive object의 state machine이 존재하는지 확인하였습니다. (UIMusicIntegratedTestMainMap.cs, Line 19, 26, 32) <br/>
 
 <br/>
 
@@ -491,48 +496,6 @@ HPIntegrateTest.cs : Integrate Test로 Rive를 사용한 UI와 Drone 내부의 �
 
 <br/>
 
-# 리팩토링 (스프린트 4~)
-스프린트 3에서는 해당 사항 없음.
+# 리팩토링 (스프린트 4)
 
 <br/>
-
------------------------
-
-<br/>
-
-# 그외
-## Linter 및 PR Template
-수업 중에 진행된 실습 내용을 실제 개발 프로젝트에 적용하고자 노력하였습니다. <br/>
-
-<br/>
-
-* 11월 20일 PR 템플릿 내용 반영 커밋
-    * [Create pull_request_template.md](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/commit/c895227f75cf2afd2d139142ba2b3a21ae9108bc)
-    * [Fix: update pull_request_template.md](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/commit/137c545080b68456d650576ced6d1d827a94e17e)
-* 11월 23일 Linter 추가 커밋
-    * [Create linter.yml](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/commit/4166a5392ea8cff38ade5ffee5e6b08453d18116)
-    * [Update linter.yml](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/commit/cce3e4ca68ec87dc26275949251d40dc74f3db81)
-* 11월 25일 Linter 수정 커밋
-    * [Fix: Add Linter Fix Setting](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/commit/2a6ac38101e4d3eceec140a696cad53f60eb0a8f)
-    * [Fix: Add Linter Fix Settings](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/commit/7d829ea9a317d7acb540cfd1ca1f2cb86fc5fac8)
-* 12월 1일 Linter 재수정 커밋
-    * [린터가 C#만 확인하도록 변경](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/commit/d33a7e827cd622f41646aeee250faf8950ac468b)
-    * [Fix: 린터 오류 수정](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/commit/29cc1e602b84b040e7ef2aa86cbdec5f9695d99c)
-
-<br/>
-
-상기 지속적인 수정 과정은 아래와 같은 팀 논의를 통해 진행되었습니다. 
-* 킥오프 미팅 직전 스프린트3 기간에 관련 내용 수업 실습 진행
-    * [킥오프 미팅 때 논의 후 해당 백로그 할당 및 즉시 반영 진행 결정](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-3%5D-Kickoff-Meeting#%ED%85%8C%EC%8A%A4%ED%8A%B8)
-* 11/21 PR 템플릿만 반영되고 Linter 반영이 되지 않음이 스크럼 미팅 때에 확인됨
-    * [11/21 스크럼 미팅 때에 추가 요청 진행](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-3%5D-Scrum-Meeting-Log#pair-1%EC%98%A4%ED%95%98%EC%A4%80-%ED%8E%B8%EC%98%88%EB%B9%88-%EC%9E%91%EC%97%85-%EB%82%B4%EC%9A%A9-%EA%B3%B5%EC%9C%A0)
-    * 11월 23일 커밋 반영
-* 11/23 Linter 추가 커밋 내 오류 확인되어 스크럼 미팅 공유
-    * [11/23 스크럼 미팅 때에 수정 요청 진행](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-3%5D-Scrum-Meeting-Log#pair-1%EC%98%A4%ED%95%98%EC%A4%80-%ED%8E%B8%EC%98%88%EB%B9%88-%EC%9E%91%EC%97%85-%EB%82%B4%EC%9A%A9-%EA%B3%B5%EC%9C%A0-1)
-    * 11월 23일 수정 커밋 반영
-* 11/25 스크럼 미팅 때 Linter의 자동 변경 기능 도입 여부 논의
-    * [11/25 미팅 결과](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-3%5D-Scrum-Meeting-Log#%EA%B8%B0%ED%83%80-%EB%85%BC%EC%9D%98-%ED%95%84%EC%9A%94-%EC%82%AC%ED%95%AD-2) 도입하기로 결정
-    * 11월 25일 업데이트 커밋 진행
-* 11/28 스크럼 미팅 때에 Linter의 관할 범위를 Csharp로 한정 수정 논의
-    * [11/25 미팅 결과](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-3%5D-Scrum-Meeting-Log#%EA%B8%B0%ED%83%80-%EB%85%BC%EC%9D%98-%ED%95%84%EC%9A%94-%EC%82%AC%ED%95%AD-3) 수정 필요성 공감하여 수정 작업 진행
-    * 12월 1일 수정 커밋 진행
