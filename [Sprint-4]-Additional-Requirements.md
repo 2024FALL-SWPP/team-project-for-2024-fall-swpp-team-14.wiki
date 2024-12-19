@@ -509,6 +509,8 @@ void checkPressInteractionMessageEnabled(bool expected)
 |개인|이민재|P98 | Mission Test (3) Map2 Mission 3 |12.16.|12.17.| 1 |중간| 맵2 미션 3 수행 플레이 테스트를 진행합니다.
 |개인|이민재|P99 | Mission Test (4) Map2 Mission 4 |12.16.|12.17.| 1 |높음| 맵2 미션 4 수행 플레이 테스트를 진행합니다.
 
+<br/>
+
 ### 실제 테스트 결과 및 보고서
 테스팅 관련 보고서는 [[Sprint 4] End‐to‐End Testing Note](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-4%5D-End%E2%80%90to%E2%80%90End-Testing-Note)에서 확인 가능합니다. 보고서는 아래와 같은 요소로 구성되었습니다. 
 
@@ -544,6 +546,8 @@ void checkPressInteractionMessageEnabled(bool expected)
     2. 테스트 대상 포인트 정리
     3. 포인트별 테스트 결과 확인 (및 증빙 이미지 첨부)
     4. 테스트 결과 정리
+
+<br/>
 
 -----------------------
 
