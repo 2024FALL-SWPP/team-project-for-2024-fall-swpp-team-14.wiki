@@ -462,7 +462,7 @@ P160에서 미션의 시작점에 드론이 잘 배치되었는지 확인하는 
 
 ### 페어 당 1회 이상의 Integrated Test 직접 실천 (스프린트4)
 #### P176 - Integrated testing on Interaction
-* 원 글 출처 (GitHub PR 코멘트): https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/44#issuecomment-2526845779
+* 원 글 출처 (GitHub PR 코멘트): https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/44#issue-2725906861
 * 원 글 출처 (GitHub PR 코멘트 2): https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/44#issuecomment-2526845779
 
 튜토리얼 맵 마지막 노트북에서 드론의 시야 정중앙에 상호작용 가능한 물체가 있는데도 불구하고 상호작용이 불가능했던 오류를 해결하고, 관련 Integrated test를 추가했습니다. 드론의 시야 정중앙에 상호작용 가능한 물체가 있을 경우를 실제로 상호작용 가능 메시지가 뜨는지 확인하기 위해 튜토리얼 맵에 InteractionIntegratedTest라는 Empty Object를 만들고, Assets/Scripts/InteractionIntegratedTest.cs스크립트를 추가해 튜토리얼 맵을 플레이하면 테스트할 수 있고, 테스트가 아닌 실제 플레이 경우 InteractionIntegratedTest를 비활성화하여 게임 플레이에 지장이 없도록 했습니다.
