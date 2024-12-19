@@ -76,9 +76,19 @@ P169 | Export (2) Export and Build | 2 | 높음 | 최종적으로 제출할 게�
 
 ## 스프린트 진행 중 백로그 조정 사항
 ### 신규 태스크 신설
-* P149 Integrated UI 신규 태스크 신설
-    * 태스크 소요 시간 / 우선 순위: 1 / 낮음
-    * 태스크 내용: 
+* P154 Debugging (2-1) Tutorial UI Revision - Interaction Sight Error 신규 태스크 신설
+    * 태스크 소요 시간 / 우선 순위: 2 / 높음
+    * 태스크 내용: 상호작용 후 시선 아래 이동에 대한 시선 변동 수정.
+    * 태스크 추가 시점: [11월 28일 스크럼 미팅](https://github.com/)
+    * 태스크 추가 사유: 
+* P176 Integrated testing on Interaction 신규 태스크 신설
+    * 태스크 소요 시간 / 우선 순위: 2 / 낮음
+    * 태스크 내용: 드론의 상호작용 대상이 화면 가운데에 와야 함을 테스트하기 위해, 노트북 물체를 이동시켜 상호작용 가능 메시지 뜨는 걸로 Integrated 테스트
+    * 태스크 추가 시점: [11월 28일 스크럼 미팅](https://github.com/)
+    * 태스크 추가 사유: 
+* P177 Unit testing on tutorial UI space key trigger 신규 태스크 신설
+    * 태스크 소요 시간 / 우선 순위: 3 / 낮음
+    * 태스크 내용: 튜토리얼 맵에서 스페이스 키를 눌렀을 때 제대로 다음 나레이션으로 진행되는지 확인한다 (narrationInt 가 올라가는지 확인)
     * 태스크 추가 시점: [11월 28일 스크럼 미팅](https://github.com/)
     * 태스크 추가 사유: 
 
@@ -90,7 +100,7 @@ P169 | Export (2) Export and Build | 2 | 높음 | 최종적으로 제출할 게�
 <br/>
 
 ### 소요 시간 조정
-* P76 UI Screen 소요 시간 1.5 -> 1
+* P159 Debugging (2) Tutorial UI Revision 소요 시간 8 -> 6
     * 소요 시간 조정 시점: [스크럼 미팅 (2024.11.25.)](https://github.com)
     * 소요 시간 조정 사유: 
 
