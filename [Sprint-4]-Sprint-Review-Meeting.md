@@ -91,6 +91,21 @@ P169 | Export (2) Export and Build | 2 | 높음 | 최종적으로 제출할 게�
     * 태스크 내용: 튜토리얼 맵에서 스페이스 키를 눌렀을 때 제대로 다음 나레이션으로 진행되는지 확인한다 (narrationInt 가 올라가는지 확인)
     * 태스크 추가 시점: [11월 28일 스크럼 미팅](https://github.com/)
     * 태스크 추가 사유: 
+* P178 Unit testing on Map initialization 신규 태스크 신설
+    * 태스크 소요 시간 / 우선 순위: 2 / 낮음
+    * 태스크 내용: 특정 지점 시작/재시작 시 드론 위치 의 설정이 정확하게 되는지 확인
+    * 태스크 추가 시점: [11월 28일 스크럼 미팅](https://github.com/)
+    * 태스크 추가 사유: 
+* P179 Integrated testing on Exiting 신규 태스크 신설
+    * 태스크 소요 시간 / 우선 순위: 3 / 낮음
+    * 태스크 내용: 메인 맵의 종료 후 메인 메뉴로 돌아가서 다시 게임을 실행하는 상황을 가정, 음악과 UI가 정상적으로 출력되는지 확인
+    * 태스크 추가 시점: [11월 28일 스크럼 미팅](https://github.com/)
+    * 태스크 추가 사유: 
+* P182 Debugging (8) NPC Robot Death Sound in Main Map 신규 태스크 신설
+    * 태스크 소요 시간 / 우선 순위: 1 / 높음
+    * 태스크 내용: [최종 플레이 테스트 중에 확인된 버그](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/pull/51#issuecomment-2545520742)인, 맵2(메인맵)에서 적NPC 죽음 효과음 미재생 버그를 해소합니다.
+    * 태스크 추가 시점: [11월 28일 스크럼 미팅](https://github.com/)
+    * 태스크 추가 사유: 
 
 <br/>
 
@@ -103,13 +118,6 @@ P169 | Export (2) Export and Build | 2 | 높음 | 최종적으로 제출할 게�
 * P159 Debugging (2) Tutorial UI Revision 소요 시간 8 -> 6
     * 소요 시간 조정 시점: [스크럼 미팅 (2024.11.25.)](https://github.com)
     * 소요 시간 조정 사유: 
-
-<br/>
-
-### 기타 조정
-* P145 PR template and Linter Reflection 개인 작업에서 페어 프로그래밍으로 조정
-    * [스프린트 킥오프 시점에 개인 백로그로 별도 구성함](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-3%5D-Kickoff-Meeting#%EA%B0%9C%EC%9D%B8-%EB%B0%B1%EB%A1%9C%EA%B7%B8)
-    * 그러나 [11월 28일 스크럼 미팅](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-14/wiki/%5BSprint-3%5D-Scrum-Meeting-Log#%EA%B8%B0%ED%83%80-%EB%85%BC%EC%9D%98-%ED%95%84%EC%9A%94-%EC%82%AC%ED%95%AD-3) 진행 과정에서, Linter 관련 추가 수정이 필요하다는 논의가 진행되었고, 기존 담당자인 편예빈님의 작업 로드가 많은 관계로, 동일 페어의 오하준님이 추가 태스크를 수행하기로 변경하여, 개인 태스크에서 페어 태스크로 백로그 분류를 변경해 두 페어 구성원 모두 작업에 참여하고 동일한 시간을 인정받는 것으로 변경함. 
 
 <br/>
 
