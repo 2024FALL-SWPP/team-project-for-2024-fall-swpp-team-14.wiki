@@ -179,6 +179,7 @@ P169 | Export (2) Export and Build | 2 | 높음 | 최종적으로 제출할 게�
 
 # 미팅 기록
 ![image](https://github.com/user-attachments/assets/d5ce2b30-dd3f-4a47-986d-597504ff9f33)
+** 실제 프로젝트 관련 내용은 30분 가량 토론하였으며 그외는 후일담 및 팀 회식 일정 논의 등으로 시간을 소모하여 Schedule에는 0.5시간 산입하였습니다.
 ![image](https://github.com/user-attachments/assets/d02d9a51-b8be-4396-b4fc-a546233fd597)
 
 <br/>
