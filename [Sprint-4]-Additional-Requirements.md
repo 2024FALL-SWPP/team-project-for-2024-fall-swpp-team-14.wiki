@@ -236,7 +236,7 @@ Single Responsibility Principle (SRP)를 더 준수하도록 바꾸었습니다.
 
 <br/>
 
-### 12/09 (Mon) Testing Week 8
+#### 12/09 (Mon) Testing Week 8
 * "매뉴얼 테스트의 경우에도 해당하는 유저 스토리와 실제 실행 결과를 정리해서 제출하면 좋을 것."
 * Test coverage and code quality metrics
     * Software Quality Assurance
