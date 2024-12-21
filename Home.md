@@ -13,14 +13,14 @@
 
 # Submissions
 * Sprint 4
-    * 2024.12.20. Submission
+    * 2024.12.21. Submission
         * [Sprint Review Report - Submission in Link (Google Docs)](https://docs.google.com/document/d/1qN4tzdM5PwJG0NT5f2bIhftCL9vL14-Ks9KSXU2eQ2A/edit?usp=sharing)
         * [Project Final Review Report - Submission in Link (Google Docs)](https://docs.google.com/document/d/1CKEdIplTiiRPdiEXEXGEwcNP_HU1lArhdH5m8tLI2o8/edit?usp=sharing)
         * [Game Use Guide - Submission in Link (Google Docs)](https://docs.google.com/document/d/1LbBFsj4pdiaBarc4ZO3gKSnJQ2c7rW1cNEzrNO2ajK4/edit?usp=sharing)
         * Sprint Review Report - Submission in File (PDF) : [SWPP_team14_sprint4_0_제출 통합 보고서.pdf](https://github.com/user-attachments/files/18200944/SWPP_team14_sprint4_0_.pdf)
-        * Project Final Review Report - Submission in File (PDF) : [SWPP_team14_sprint_all_스프린트 통합 프로젝트 보고서.pdf](https://github.com/user-attachments/files/18200964/SWPP_team14_sprint_all_.pdf)
+        * Project Final Review Report - Submission in File (PDF) : [SWPP_team14_sprint_all_스프린트 통합 프로젝트 보고서.pdf](https://github.com/user-attachments/files/18216556/SWPP_team14_sprint_all_.pdf)
         * Game Use Guide - Submission in File (PDF) : [SWPP_team14_sprint_all_스프린트 통합 게임 사용 설명서.pdf](https://github.com/user-attachments/files/18200968/SWPP_team14_sprint_all_.pdf)
-        * [Sprint Review Files.zip - Submission in Link (Google Drive)](https://drive.google.com/file/d/1Wf6apdxPLlfJM-Dy1J4ceJ5vXd8kp0i_/view?usp=sharing)
+        * [Sprint Review Files.zip - Submission in Link (Google Drive)](https://drive.google.com/file/d/1FgS-Dsw06dp-HNYyxY6lJ-tva0z4vC0G/view?usp=drive_link)
 * Final Presentation
     * [소개원실 기말 발표자료 (14조).pdf](https://github.com/user-attachments/files/18172724/14.pdf)
 * Sprint 3
